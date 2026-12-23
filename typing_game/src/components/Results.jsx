@@ -21,7 +21,7 @@ export default function Results({ result, best, onAgain, onMenu }) {
         <div className="eyebrow">
           {result.difficulty} rival · {margin}
         </div>
-        <h2>{won ? 'VICTORY' : 'DEFEATED'}</h2>
+        <h2>{won ? 'You won' : 'You lost'}</h2>
         {result.record && <div className="badge">New personal best · {p.wpm} wpm</div>}
 
         <table>
@@ -45,7 +45,7 @@ export default function Results({ result, best, onAgain, onMenu }) {
 
         <div className="actions">
           <button className="go" type="button" onClick={onAgain}>
-            REMATCH <kbd>Enter</kbd>
+            Rematch <kbd>Enter</kbd>
           </button>
           <button className="ghost" type="button" onClick={onMenu}>
             Garage <kbd>Esc</kbd>

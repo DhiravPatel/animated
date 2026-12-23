@@ -3,86 +3,15 @@ import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
 import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
-import { MONO, glowTex, rand } from './textures.js';
+import { MotionBlurPass } from './motionBlur.js';
+import { rand } from './textures.js';
+import { Smoke } from './smoke.js';
 import { makeVehicle, setVehicleAssets } from './vehicles.js';
-import { LANE, buildWorld } from './world.js';
+import { LANE, buildWorld } from './highway.js';
 
-// Where the sun sits relative to the road: behind the racers and off to the right, so
-// the cars are lit from behind the camera and tree shadows fall across the lanes.
-const SUN_AZIMUTH = THREE.MathUtils.degToRad(64);
-
-const hdr = (hex, k = 2) => new THREE.Color(hex).multiplyScalar(k);
-
-class Particles {
-  constructor(n, map) {
-    this.n = n;
-    this.cursor = 0;
-    this.pos = new Float32Array(n * 3).fill(-9999);
-    this.col = new Float32Array(n * 3);
-    this.base = new Float32Array(n * 3);
-    this.vel = new Float32Array(n * 3);
-    this.life = new Float32Array(n);
-    this.max = new Float32Array(n);
-    this.grav = new Float32Array(n);
-    const geo = new THREE.BufferGeometry();
-    geo.setAttribute('position', new THREE.BufferAttribute(this.pos, 3));
-    geo.setAttribute('color', new THREE.BufferAttribute(this.col, 3));
-    this.points = new THREE.Points(
-      geo,
-      new THREE.PointsMaterial({ size: 0.26, map, vertexColors: true, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, fog: false })
-    );
-    this.points.frustumCulled = false;
-  }
-
-  emit(x, y, z, { count = 10, color, speed = 6, life = 0.7, gravity = 9, bias = [0, 0, 0], spread = 0.2 }) {
-    for (let k = 0; k < count; k++) {
-      const i = this.cursor;
-      this.cursor = (this.cursor + 1) % this.n;
-      const u = Math.random() * 2 - 1;
-      const a = Math.random() * Math.PI * 2;
-      const s = Math.sqrt(1 - u * u);
-      const sp = speed * rand(0.35, 1);
-      this.pos[i * 3] = x + rand(-spread, spread);
-      this.pos[i * 3 + 1] = y + rand(-spread, spread);
-      this.pos[i * 3 + 2] = z + rand(-spread, spread);
-      this.vel[i * 3] = s * Math.cos(a) * sp + bias[0];
-      this.vel[i * 3 + 1] = u * sp + bias[1];
-      this.vel[i * 3 + 2] = s * Math.sin(a) * sp + bias[2];
-      const c = Array.isArray(color) ? color[Math.floor(Math.random() * color.length)] : color;
-      this.base[i * 3] = c.r;
-      this.base[i * 3 + 1] = c.g;
-      this.base[i * 3 + 2] = c.b;
-      this.life[i] = this.max[i] = life * rand(0.6, 1);
-      this.grav[i] = gravity;
-    }
-  }
-
-  update(dt) {
-    for (let i = 0; i < this.n; i++) {
-      if (this.life[i] <= 0) continue;
-      this.life[i] -= dt;
-      const j = i * 3;
-      if (this.life[i] <= 0) {
-        this.pos[j + 1] = -9999;
-        continue;
-      }
-      this.vel[j + 1] -= this.grav[i] * dt;
-      this.pos[j] += this.vel[j] * dt;
-      this.pos[j + 1] += this.vel[j + 1] * dt;
-      this.pos[j + 2] += this.vel[j + 2] * dt;
-      if (this.pos[j + 1] < 0.05 && this.vel[j + 1] < 0) {
-        this.pos[j + 1] = 0.05;
-        this.vel[j + 1] *= -0.4;
-      }
-      const f = this.life[i] / this.max[i];
-      this.col[j] = this.base[j] * f;
-      this.col[j + 1] = this.base[j + 1] * f;
-      this.col[j + 2] = this.base[j + 2] * f;
-    }
-    this.points.geometry.attributes.position.needsUpdate = true;
-    this.points.geometry.attributes.color.needsUpdate = true;
-  }
-}
+// Turns the photograph so the highway in it runs on from ours. That also puts its sun to
+// the right and a little behind the racers.
+const SUN_AZIMUTH = 0.36;
 
 // Frees GPU resources for a subtree, leaving anything marked as shared.
 function disposeTree(obj) {
@@ -108,7 +37,7 @@ export class RaceScene {
     this.time = 0;
     this.trackLen = 0;
     this.cars = {};
-    this.playerColor = new THREE.Color('#1f7fd6');
+    this.playerColor = new THREE.Color('#1d4f86');
     this.fireworkClock = 0;
     this.wordPop = 0;
 
@@ -117,7 +46,7 @@ export class RaceScene {
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.toneMappingExposure = 0.85;
     renderer.shadowMap.enabled = true;
-    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    renderer.shadowMap.type = THREE.PCFShadowMap;
     container.appendChild(renderer.domElement);
 
     // Real sky: the HDR lights the scene, a sharper copy of it is the backdrop. Both are
@@ -129,7 +58,7 @@ export class RaceScene {
     scene.backgroundRotation.y = turn;
     scene.environmentRotation.y = turn;
     scene.environmentIntensity = 0.72;
-    scene.fog = new THREE.FogExp2(assets.haze, 0.0026);
+    scene.fog = new THREE.FogExp2(assets.haze, 0.0007);
     const el = assets.sun.elevation;
     this.sunDir = new THREE.Vector3(Math.cos(el) * Math.cos(SUN_AZIMUTH), Math.sin(el), Math.cos(el) * Math.sin(SUN_AZIMUTH));
 
@@ -151,22 +80,18 @@ export class RaceScene {
     sun.shadow.normalBias = 0.06;
     scene.add(sun, sun.target);
 
-    this.glow = glowTex();
-    this.glow.userData.shared = true;
+    this.smoke = new Smoke(scene);
 
-    this._buildSpeedLines();
-    this.particles = new Particles(900, this.glow);
-    scene.add(this.particles.points);
-    this._buildHologram();
-
-    this.composer = new EffectComposer(renderer, new THREE.WebGLRenderTarget(4, 4, { type: THREE.HalfFloatType, samples: 4 }));
+    this.composer = new EffectComposer(renderer, new THREE.WebGLRenderTarget(4, 4, { type: THREE.HalfFloatType, samples: 4, depthTexture: new THREE.DepthTexture(4, 4, THREE.UnsignedIntType) }));
     this.composer.addPass(new RenderPass(scene, this.camera));
-    this.bloom = new UnrealBloomPass(new THREE.Vector2(4, 4), 0.07, 0.5, 1.0);
+    this.blur = new MotionBlurPass(this.camera);
+    this.composer.addPass(this.blur);
+    this.bloom = new UnrealBloomPass(new THREE.Vector2(4, 4), 0.06, 0.4, 1.0);
     this.composer.addPass(this.bloom);
     this.composer.addPass(new OutputPass());
 
     this.buildTrack(900);
-    this.setCars({ playerColor: '#1f7fd6', botColor: '#f0641e', playerName: '', botName: '', playerType: 'sports', botType: 'concept' });
+    this.setCars({ playerColor: '#1d4f86', botColor: '#b9481c', playerName: '', botName: '', playerType: 'sports', botType: 'concept' });
 
     this._resize = this._resize.bind(this);
     this.ro = new ResizeObserver(this._resize);
@@ -179,82 +104,6 @@ export class RaceScene {
   }
 
   // ---------- world ----------
-
-  _buildSpeedLines() {
-    const n = (this.slN = 90);
-    this.slData = new Float32Array(n * 3);
-    for (let i = 0; i < n; i++) {
-      const side = Math.random() < 0.5 ? -1 : 1;
-      this.slData[i * 3] = side * rand(2.5, 14);
-      this.slData[i * 3 + 1] = rand(0.2, 7);
-      this.slData[i * 3 + 2] = rand(-80, 10);
-    }
-    const geo = new THREE.BufferGeometry();
-    geo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(n * 6), 3));
-    this.speedLines = new THREE.LineSegments(
-      geo,
-      new THREE.LineBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false, fog: false })
-    );
-    this.speedLines.frustumCulled = false;
-    this.scene.add(this.speedLines);
-  }
-
-  _buildHologram() {
-    const c = (this.holoCanvas = document.createElement('canvas'));
-    c.width = 1024;
-    c.height = 256;
-    this.holoTex = new THREE.CanvasTexture(c);
-    this.holoTex.colorSpace = THREE.SRGBColorSpace;
-    this.holo = new THREE.Sprite(new THREE.SpriteMaterial({ map: this.holoTex, transparent: true, depthWrite: false, fog: false, color: hdr('#ffffff', 1.25) }));
-    this.holo.scale.set(13, 3.25, 1);
-    this.holo.visible = false;
-    this.holo.renderOrder = 5;
-    this.scene.add(this.holo);
-  }
-
-  setWord(word, typed) {
-    const g = this.holoCanvas.getContext('2d');
-    const { width: w, height: h } = this.holoCanvas;
-    g.clearRect(0, 0, w, h);
-    if (!word) {
-      this.holoTex.needsUpdate = true;
-      return;
-    }
-    const size = Math.min(180, (w - 90) / (word.length * 0.62));
-    g.font = `700 ${size}px ${MONO}`;
-    g.textBaseline = 'middle';
-    g.textAlign = 'left';
-    const cw = g.measureText('m').width;
-    const tw = cw * word.length;
-    let x = (w - tw) / 2;
-    // dark plate so the word reads against a bright sky
-    g.fillStyle = 'rgba(8,10,20,0.6)';
-    g.beginPath();
-    g.roundRect(x - 34, h / 2 - size * 0.66, tw + 68, size * 1.32, size * 0.22);
-    g.fill();
-    const col = '#' + this.playerColor.getHexString();
-    for (let i = 0; i < word.length; i++) {
-      if (i < typed) {
-        g.shadowColor = col;
-        g.shadowBlur = 22;
-        g.fillStyle = col;
-        g.fillText(word[i], x, h / 2);
-        g.shadowBlur = 0;
-        g.fillStyle = 'rgba(255,255,255,0.55)';
-        g.fillText(word[i], x, h / 2);
-      } else {
-        g.shadowBlur = 0;
-        g.fillStyle = 'rgba(255,255,255,0.14)';
-        g.fillText(word[i], x, h / 2);
-        g.lineWidth = 4;
-        g.strokeStyle = 'rgba(255,255,255,0.9)';
-        g.strokeText(word[i], x, h / 2);
-      }
-      x += cw;
-    }
-    g.shadowBlur = 0;
-    this.holoTex.needsUpdate = true;
-  }
 
   buildTrack(len) {
     if (this.world && Math.abs(len - this.trackLen) < 1) return;
@@ -284,42 +133,19 @@ export class RaceScene {
 
   // ---------- effects ----------
 
-  sparks(who) {
-    const p = this.cars[who === 'bot' ? 'b' : 'p'].group.position;
-    this.particles.emit(p.x, 0.3, p.z + 1, {
-      count: 26,
-      color: [hdr('#ffb020', 2), hdr('#ff4a2e', 2), hdr('#ffffff', 1.5)],
-      speed: 7,
-      life: 0.6,
-      gravity: 14,
-      bias: [0, 3, 6],
-    });
+  _rear(who) {
+    return this.cars[who === 'bot' ? 'b' : 'p'].group.position;
   }
 
-  popWord() {
-    const h = this.holo.position;
-    this.wordPop = 1;
-    this.particles.emit(h.x, h.y, h.z, {
-      count: 34,
-      color: [hdr('#' + this.playerColor.getHexString(), 2), hdr('#ffffff', 1.4)],
-      speed: 9,
-      life: 0.55,
-      gravity: 4,
-      spread: 1.6,
-      bias: [0, 1, -this.view.p.vel * 0.7],
-    });
+  // A mistake locks the rear tyres for a moment.
+  skid(who) {
+    const p = this._rear(who);
+    for (const s of [-0.75, 0.75]) this.smoke.emit(p.x + s, 0.2, p.z + 1.4, { count: 4, size: 0.7, grow: 2.6, life: 0.9, alpha: 0.4 });
   }
 
-  nitroBurst(who) {
-    const p = this.cars[who === 'bot' ? 'b' : 'p'].group.position;
-    this.particles.emit(p.x, 0.6, p.z + 2.4, {
-      count: 70,
-      color: [hdr('#4fd8ff', 2.4), hdr('#ffffff', 2), hdr('#7a6bff', 2)],
-      speed: 12,
-      life: 0.8,
-      gravity: 2,
-      bias: [0, 1, 10],
-    });
+  launch(who) {
+    const p = this._rear(who);
+    for (const s of [-0.75, 0.75]) this.smoke.emit(p.x + s, 0.2, p.z + 1.5, { count: 9, size: 0.8, grow: 3.4, life: 1.6, alpha: 0.42 });
   }
 
   // ---------- frame ----------
@@ -340,18 +166,7 @@ export class RaceScene {
 
     for (const f of car.flames) {
       f.visible = boosting;
-      if (boosting) f.scale.set(1.4, 1.4, rand(1.1, 1.8));
-    }
-    if (boosting) {
-      this.particles.emit(g.position.x, 0.4, g.position.z + 2.5, {
-        count: 2,
-        color: [hdr('#4fd8ff', 2), hdr('#ffffff', 1.6)],
-        speed: 2.5,
-        life: 0.5,
-        gravity: -1,
-        bias: [0, 0.4, 4],
-        spread: 0.3,
-      });
+      if (boosting) f.scale.set(1, 1, rand(0.6, 1.25));
     }
     if (car.tag) car.tag.visible = this.view.mode === 'finish' || (this.view.mode === 'race' && this.view.intro >= 1);
   }
@@ -362,21 +177,22 @@ export class RaceScene {
     const t = this.time;
     const p = this.cars.p.group.position;
     const k = 1 - Math.exp(-dt * 5);
-    let fov = 50;
+    let fov = 42;
 
     if (v.mode === 'race') {
       const e = THREE.MathUtils.smootherstep(v.intro, 0, 1);
       const ang = (1 - e) * 2.5; // sweep from the front quarter to behind
       const boost = v.p.nitro > 0 ? 1 : 0;
-      const dist = 8.4 + Math.min(v.p.vel, 70) * 0.03;
+      const dist = 8.2 + Math.min(v.p.vel, 70) * 0.012;
       const shake = (boost * 0.07 + (v.p.wobble || 0) * 0.1) * (v.p.vel > 2 ? 1 : 0);
       const tx = -LANE * 0.5 + Math.sin(ang) * dist + (Math.random() - 0.5) * shake;
-      const ty = 3.0 + (1 - e) * 0.6 + (Math.random() - 0.5) * shake;
+      const buzz = Math.min(v.p.vel, 70) / 70;
+      const ty = 2.05 + (1 - e) * 0.2 + (Math.sin(t * 23) + Math.sin(t * 37.3)) * 0.004 * buzz + (Math.random() - 0.5) * shake;
       cam.position.x += (tx - cam.position.x) * (e < 1 ? 1 : k);
       cam.position.y += (ty - cam.position.y) * (e < 1 ? 1 : k);
       cam.position.z = p.z + Math.cos(ang) * dist;
-      cam.lookAt(-LANE * 0.35 * e + p.x * (1 - e), 1.3, p.z - 13 * e);
-      fov = 58 + Math.min(v.p.vel, 75) * 0.3 + boost * 7;
+      cam.lookAt(-LANE * 0.35 * e + p.x * (1 - e), 1.3 - 0.35 * (1 - e), p.z - 13 * e);
+      fov = 46 + Math.min(v.p.vel, 75) * 0.2 + boost * 5;
     } else {
       // Slow showcase orbit (menu) or victory orbit (finish)
       const target = v.mode === 'finish' && v.winner === 'bot' ? this.cars.b.group.position : p;
@@ -384,7 +200,7 @@ export class RaceScene {
       const r = v.mode === 'finish' ? 9.5 : 9;
       const tx = target.x + LANE + Math.sin(a) * r;
       const tz = target.z + Math.cos(a) * r;
-      const ty = 2.3 + Math.sin(t * 0.3) * 0.5;
+      const ty = 1.45 + Math.sin(t * 0.3) * 0.35;
       const kk = this.snap ? 1 : 1 - Math.exp(-dt * 2.5);
       cam.position.x += (tx - cam.position.x) * kk;
       cam.position.y += (ty - cam.position.y) * kk;
@@ -425,55 +241,10 @@ export class RaceScene {
     this.sun.target.position.set(4, 0, sz - 38);
     this.sun.position.copy(this.sun.target.position).addScaledVector(this.sunDir, 260);
 
-    // Hologram of the word being typed, floating over the player's lane
-    const racing = v.mode === 'race' && v.intro >= 1;
-    this.holo.visible = racing;
-    if (racing) {
-      this.wordPop = Math.max(0, this.wordPop - dt * 5);
-      const s = 1 + this.wordPop * 0.35;
-      this.holo.scale.set(13 * s, 3.25 * s, 1);
-      this.holo.position.set(-LANE * 0.4, 5.5 + Math.sin(this.time * 2.2) * 0.1, pz - 11);
-    }
-
-    // Speed streaks
-    const sp = v.mode === 'race' ? v.p.vel : 0;
-    const arr = this.speedLines.geometry.attributes.position.array;
-    const lenK = 0.04 + (v.p.nitro > 0 ? 0.05 : 0);
-    for (let i = 0; i < this.slN; i++) {
-      const j = i * 3;
-      this.slData[j + 2] += sp * dt * 1.4;
-      if (this.slData[j + 2] > 10) this.slData[j + 2] -= 90;
-      const x = cam.position.x + this.slData[j];
-      const z = cam.position.z + this.slData[j + 2];
-      arr[i * 6] = x;
-      arr[i * 6 + 1] = this.slData[j + 1];
-      arr[i * 6 + 2] = z;
-      arr[i * 6 + 3] = x;
-      arr[i * 6 + 4] = this.slData[j + 1];
-      arr[i * 6 + 5] = z - sp * lenK;
-    }
-    this.speedLines.geometry.attributes.position.needsUpdate = true;
-    this.speedLines.material.opacity = THREE.MathUtils.clamp((sp - 30) / 50, 0, 1) * 0.1 + (v.p.nitro > 0 ? 0.2 : 0);
-
-    // Fireworks for the winner
-    if (v.mode === 'finish') {
-      this.fireworkClock -= dt;
-      if (this.fireworkClock <= 0) {
-        this.fireworkClock = v.winner === 'player' ? 0.28 : 0.9;
-        const c = this.cars[v.winner === 'bot' ? 'b' : 'p'];
-        const hues = ['#22e3ff', '#ff3d81', '#b6ff3c', '#ffb020', '#9d6bff', '#ffffff'];
-        this.particles.emit(c.group.position.x + rand(-9, 9), rand(6, 13), c.group.position.z + rand(-9, 9), {
-          count: 46,
-          color: hdr(hues[Math.floor(Math.random() * hues.length)], 2.4),
-          speed: 8,
-          life: 1.3,
-          gravity: 3.5,
-        });
-      }
-    }
-
-    this.particles.update(dt);
-    this.bloom.strength = 0.07 + (v.p.nitro > 0 && v.mode === 'race' ? 0.22 : 0);
+    this.smoke.update(dt);
+    this.blur.setCars([this.cars.p.group.position, this.cars.b.group.position]);
+    this.blur.shutter = v.mode === 'race' && dt > 0 ? Math.min(1, 1 / 60 / dt) * 0.75 : 0;
+    this.bloom.strength = 0.06;
     this.composer.render(dt);
   }
 

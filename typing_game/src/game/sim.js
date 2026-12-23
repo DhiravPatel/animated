@@ -10,7 +10,7 @@ const NITRO_MULT = 1.75;
 const CHARGE_PER_CHAR = 1 / 26;
 const COUNTDOWN = 3.6;
 
-export const KMH = 6; // world speed -> displayed km/h
+export const KMH = 3.6; // metres per second -> km/h
 
 export const DIFFICULTIES = [
   { id: 'rookie', label: 'Rookie', wpm: 26, typo: 0.04, blurb: 'Still hunting for the home row' },

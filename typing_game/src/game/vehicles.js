@@ -164,11 +164,11 @@ export function makeVehicle(type, colorHex, name, showTag) {
     [0.42, 0.34, size.z / 2 - 0.05],
   ];
   const flames = [];
-  const flameGeo = new THREE.ConeGeometry(0.13, 1.6, 10).translate(0, 0.8, 0).rotateX(Math.PI / 2);
+  const flameGeo = new THREE.ConeGeometry(0.055, 0.6, 12, 1, true).translate(0, 0.3, 0).rotateX(Math.PI / 2);
   for (const [x, y, z] of exhaust) {
     const f = new THREE.Mesh(
       flameGeo,
-      new THREE.MeshBasicMaterial({ color: hdr('#5fd4ff', 3), transparent: true, opacity: 0.9, blending: THREE.AdditiveBlending, depthWrite: false })
+      new THREE.MeshBasicMaterial({ color: hdr('#8fb4ff', 1.6), transparent: true, opacity: 0.55, blending: THREE.AdditiveBlending, depthWrite: false })
     );
     f.position.set(x, y, z);
     f.visible = false;

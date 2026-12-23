@@ -9,11 +9,11 @@ import Hud from './components/Hud.jsx';
 import Results from './components/Results.jsx';
 
 export const COLORS = [
-  { id: 'blue', hex: '#1f7fd6', label: 'Racing Blue' },
-  { id: 'orange', hex: '#f0641e', label: 'Sunset Orange' },
-  { id: 'green', hex: '#1f9a55', label: 'Forest Green' },
-  { id: 'red', hex: '#d92b2b', label: 'Signal Red' },
-  { id: 'yellow', hex: '#f2c230', label: 'Taxi Yellow' },
+  { id: 'blue', hex: '#1d4f86', label: 'Racing Blue' },
+  { id: 'orange', hex: '#b9481c', label: 'Sunset Orange' },
+  { id: 'green', hex: '#23513a', label: 'Forest Green' },
+  { id: 'red', hex: '#9c1c1f', label: 'Signal Red' },
+  { id: 'yellow', hex: '#d3a127', label: 'Taxi Yellow' },
 ];
 
 const SAVE_KEY = 'nitro-keys.v1';
@@ -31,13 +31,6 @@ const colorHex = (id) => (COLORS.find((c) => c.id === id) || COLORS[0]).hex;
 const rivalHex = (id) => COLORS[(Math.max(0, COLORS.findIndex((c) => c.id === id)) + 1) % COLORS.length].hex;
 const vehicleId = (id) => (VEHICLES.find((v) => v.id === id) || VEHICLES[0]).id;
 const rivalVehicle = (id) => VEHICLES[(VEHICLES.findIndex((v) => v.id === vehicleId(id)) + 1) % VEHICLES.length].id;
-
-function currentWord(text, i) {
-  const start = text.lastIndexOf(' ', i - 1) + 1;
-  let end = text.indexOf(' ', start);
-  if (end === -1) end = text.length;
-  return [text.slice(start, end), Math.min(i, end) - start];
-}
 
 export default function App() {
   const mountRef = useRef(null);
@@ -138,7 +131,6 @@ export default function App() {
     live.current = { acc: 0, lead: 0, chatAt: -10, clock: 0 };
     scene.buildTrack(race.trackLen);
     scene.setCars({ playerColor: colorHex(save.color), botColor: bot.hex, playerName, botName: bot.name, playerType: vehicleId(save.vehicle), botType: bot.type });
-    scene.setWord(...currentWord(race.text, 0));
     scene.view = { mode: 'race', p: race.player, b: race.bot, intro: 0, winner: null };
     setRival(bot);
     setChat(null);
@@ -195,12 +187,16 @@ export default function App() {
       left -= h;
       const wasRacing = race.phase === 'racing';
       for (const e of step(race, h)) {
-        if (e.type === 'go') say('start', true);
+        if (e.type === 'go') {
+          say('start', true);
+          scene.launch('player');
+          scene.launch('bot');
+        }
         else if (e.type === 'botNitro') {
-          scene.nitroBurst('bot');
+          scene.launch('bot');
           say('botNitro');
         } else if (e.type === 'botSlip') {
-          scene.sparks('bot');
+          scene.skid('bot');
           if (Math.random() < 0.35) say('botSlip');
         } else if (e.type === 'finish' && e.who === 'bot' && race.player.finish == null) {
           say('botWin', true);
@@ -239,7 +235,7 @@ export default function App() {
         if (e.key === 'Enter' || e.key === 'Tab') {
           e.preventDefault();
           if (race.phase === 'racing' && fireNitro(race.player)) {
-            scene.nitroBurst('player');
+            scene.launch('player');
             say('playerNitro');
             bump();
           }
@@ -249,11 +245,7 @@ export default function App() {
         e.preventDefault();
         const res = typeChar(race, e.key);
         if (!res) return;
-        if (res === 'miss') scene.sparks('player');
-        else {
-          if (res === 'word') scene.popWord();
-          scene.setWord(...currentWord(race.text, race.i));
-        }
+        if (res === 'miss') scene.skid('player');
         bump();
       } else if (e.target.closest?.('button, input')) {
         // focused controls handle their own Enter (click / form submit)
@@ -278,7 +270,7 @@ export default function App() {
       {screen === 'results' && result && <Results result={result} best={save.best} onAgain={startRace} onMenu={goMenu} />}
       {loading != null && (
         <div className="loading">
-          <b>NITRO KEYS</b>
+          <b>Nitro Keys</b>
           {failed ? (
             <span>Could not load the game assets. Check that the dev server is running, then reload.</span>
           ) : (
@@ -286,7 +278,7 @@ export default function App() {
               <div className="bar">
                 <i style={{ width: `${Math.round(loading * 100)}%` }} />
               </div>
-              <span>Loading Sindhu Bhavan Road… {Math.round(loading * 100)}%</span>
+              <span>Loading the highway… {Math.round(loading * 100)}%</span>
             </>
           )}
         </div>

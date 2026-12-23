@@ -30,11 +30,10 @@ export default function Menu({ save, update, onStart, colors }) {
           onStart();
         }}
       >
-        <div className="eyebrow">Type to race</div>
         <h1 className="logo">
-          NITRO<span>KEYS</span>
+          Nitro Keys
         </h1>
-        <p className="tagline">Every keystroke is throttle. Race down Sindhu Bhavan Road, Ahmedabad.</p>
+        <p className="tagline">Every keystroke is throttle. Two cars, one empty highway.</p>
 
         <label className="field">
           <span>Driver name</span>
@@ -89,7 +88,7 @@ export default function Menu({ save, update, onStart, colors }) {
         </div>
 
         <button className="go" type="submit">
-          START RACE <kbd>Enter</kbd>
+          Start race <kbd>Enter</kbd>
         </button>
 
         <div className="record">

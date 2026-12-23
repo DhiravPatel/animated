@@ -2,7 +2,7 @@
 import * as THREE from 'three';
 
 export const MONO = '"JetBrains Mono", ui-monospace, Menlo, monospace';
-export const DISPLAY = '"Chakra Petch", system-ui, sans-serif';
+export const DISPLAY = '"Archivo Variable", system-ui, sans-serif';
 const GUJ = '"Noto Sans Gujarati", "Gujarati Sangam MN", "Kohinoor Gujarati", "Shruti", "Nirmala UI", sans-serif';
 
 export const rand = (a, b) => a + Math.random() * (b - a);
@@ -289,26 +289,26 @@ export function gantryTex(i) {
 }
 export const GANTRY_COUNT = GANTRIES.length;
 
+// Printed cloth banner, a bit faded and dusty.
 export function bannerTex(text) {
   return canvasTex(
-    1024,
-    128,
+    2048,
+    148,
     (g, w, h) => {
-      g.fillStyle = '#0c0d12';
+      g.fillStyle = '#dcd8ce';
       g.fillRect(0, 0, w, h);
-      const s = 32;
-      for (let x = 0; x < w / s; x++)
-        for (let y = 0; y < h / s; y++) {
-          if ((x + y) % 2 === 0 && (x < 9 || x > 22)) {
-            g.fillStyle = '#f4f4f4';
-            g.fillRect(x * s, y * s, s, s);
-          }
-        }
-      g.fillStyle = '#fff';
-      g.font = `700 92px ${DISPLAY}`;
+      g.fillStyle = '#1a1a19';
+      g.font = `800 108px ${DISPLAY}`;
       g.textAlign = 'center';
       g.textBaseline = 'middle';
-      g.fillText(text, w / 2, h / 2 + 6);
+      g.letterSpacing = '46px';
+      g.fillText(text, w / 2 + 23, h / 2 + 8);
+      speckle(g, w, h, 5000, ['rgba(120,100,70,0.10)', 'rgba(60,50,40,0.08)'], 5);
+      const grime = g.createLinearGradient(0, 0, 0, h);
+      grime.addColorStop(0.4, 'rgba(110,88,58,0)');
+      grime.addColorStop(1, 'rgba(110,88,58,0.28)');
+      g.fillStyle = grime;
+      g.fillRect(0, 0, w, h);
     },
     { aniso: 8 }
   );
@@ -324,20 +324,14 @@ export function checkerTex() {
   });
 }
 
-export function tagTex(name, colorHex) {
+export function tagTex(name) {
   return canvasTex(512, 96, (g, w, h) => {
-    g.font = `700 50px ${DISPLAY}`;
+    g.font = `650 44px ${DISPLAY}`;
     g.textAlign = 'center';
     g.textBaseline = 'middle';
-    const tw = Math.min(w - 20, g.measureText(name).width + 56);
-    g.fillStyle = 'rgba(6,8,18,0.78)';
-    g.beginPath();
-    g.roundRect((w - tw) / 2, 12, tw, h - 24, 14);
-    g.fill();
-    g.strokeStyle = colorHex;
-    g.lineWidth = 4;
-    g.stroke();
+    g.shadowColor = 'rgba(0,0,0,0.7)';
+    g.shadowBlur = 10;
     g.fillStyle = '#fff';
-    g.fillText(name, w / 2, h / 2 + 3, w - 60);
+    g.fillText(name, w / 2, h / 2 + 2, w - 40);
   });
 }

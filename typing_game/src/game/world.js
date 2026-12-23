@@ -4,7 +4,15 @@
 // stone office blocks, blade signs, hoardings, and the umbrella canopy on steel trusses.
 import * as THREE from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
-import { FACADES } from './assets.js';
+// World size in metres of one repeat of each facade texture, and how glassy it is.
+const FACADES = {
+  Facade001: { tile: 36, glass: true },
+  Facade006: { tile: 28.8, glass: true },
+  Facade023A: { tile: 29, glass: true },
+  Facade021A: { tile: 80, glass: false },
+  Facade020A: { tile: 21.6, glass: false },
+  Facade024A: { tile: 58, glass: false },
+};
 import {
   BILLBOARD_COUNT,
   GANTRY_COUNT,

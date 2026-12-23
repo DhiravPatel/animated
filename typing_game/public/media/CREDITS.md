@@ -10,3 +10,12 @@
 
 The CC BY models require this attribution to stay with the game. The sports car is a likeness of a real,
 trademarked car; replace it before any commercial release.
+
+`road/*` is the highway the game now uses. All of it is from Poly Haven, released CC0:
+
+- `sky_1k.hdr`, `sky_8k.jpg`: "Derelict Highway (Midday)"
+- `tex/`: Asphalt 02, Gravelly Sand, Withered Grass
+- Models: Concrete Road Barrier, Covered Car, Modular Electricity Poles, Namaqualand Boulders 01 (simplified)
+- `cards/`: cut-out pictures rendered from the Grass Medium 02, Shrub 02 and Wild Rooibos Bush scans
+
+`sky/*` and `tex/*` belong to the earlier Ahmedabad street (`src/game/world.js`), which is no longer loaded.

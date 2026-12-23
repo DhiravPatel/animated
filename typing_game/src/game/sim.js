@@ -42,8 +42,11 @@ function makeRacer(name) {
   };
 }
 
-export function createRace({ text, lengthChars, difficulty, playerName, botName }) {
+// With `remote`, the rival is a friend's car driven by the states their browser sends.
+export function createRace({ text, lengthChars, difficulty, playerName, botName, remote = false }) {
   return {
+    remote,
+    net: null, // last state received from the friend
     phase: 'countdown', // countdown | racing | finished
     countdown: COUNTDOWN,
     countdownTotal: COUNTDOWN,
@@ -111,8 +114,9 @@ function integrate(r, dt, race, events, who) {
   if (r.nitro > 0) r.nitro = Math.max(0, r.nitro - dt);
   if (r.wobble > 0) r.wobble = Math.max(0, r.wobble - dt * 2.4);
   if (r.finish == null && r.pos >= race.trackLen) {
-    r.finish = race.t;
-    if (!race.winner) race.winner = who;
+    // the line was crossed part-way through this step
+    r.finish = Math.max(0.01, race.t - (r.pos - race.trackLen) / Math.max(r.vel, 1));
+    if (!race.winner && !race.remote) race.winner = who;
     events.push({ type: 'finish', who });
   }
 }
@@ -143,6 +147,44 @@ function runBot(race, dt, events) {
   }
 }
 
+// Takes a state from the friend's browser. Returns what changed, for effects.
+export function applyRemote(race, s) {
+  const b = race.bot;
+  const events = [];
+  if (s.nitro > 0 && b.nitro <= 0) events.push('nitro');
+  if (s.errors > b.errors) {
+    events.push('slip');
+    b.wobble = 1;
+  }
+  if (s.finish != null && b.finish == null) events.push('finish');
+  Object.assign(b, { nitro: s.nitro, typed: s.typed, errors: s.errors, topVel: s.topVel, maxCombo: s.maxCombo, finish: s.finish });
+  race.net = { t: s.t, pos: s.pos, vel: s.vel, age: 0 };
+  return events;
+}
+
+function stepRemote(race, dt, events) {
+  const { player, bot, net } = race;
+  race.t += dt;
+  integrate(player, dt, race, events, 'player');
+  // Between states the friend's car coasts on, and eases onto where they really are.
+  if (net) {
+    net.age += dt;
+    const ahead = Math.min(net.age, 0.6);
+    const target = net.pos + (net.vel * (1 - Math.exp(-DRAG * ahead))) / DRAG;
+    bot.vel += (net.vel * Math.exp(-DRAG * net.age) - bot.vel) * Math.min(1, dt * 10);
+    bot.pos = Math.max(bot.pos, bot.pos + bot.vel * dt + (target - bot.pos) * Math.min(1, dt * 5));
+  }
+  if (bot.wobble > 0) bot.wobble = Math.max(0, bot.wobble - dt * 2.4);
+  // Both cars are timed on their own clocks, so a win only counts once the friend is known
+  // to have been still driving at that moment.
+  if (race.phase === 'racing' && player.finish != null) {
+    if (bot.finish != null) race.winner = player.finish <= bot.finish ? 'player' : 'bot';
+    else if (bot.left || (net && net.t > player.finish)) race.winner = 'player';
+    if (race.winner) race.phase = 'finished';
+  }
+  return events;
+}
+
 export function step(race, dt) {
   const events = [];
   if (race.phase === 'countdown') {
@@ -158,6 +200,7 @@ export function step(race, dt) {
     }
     return events;
   }
+  if (race.remote) return stepRemote(race, dt, events);
   if (race.phase === 'racing') {
     race.t += dt;
     runBot(race, dt, events);

@@ -23,6 +23,7 @@ export default function Hud({ race, chat, onQuit }) {
   const showGo = race.phase === 'racing' && race.t < 0.9;
   const gapM = Math.round(Math.abs(p.pos - b.pos));
 
+  const waiting = race.remote && p.finish != null && race.phase === 'racing';
   return (
     <div className={`hud${boosting ? ' boosting' : ''}`}>
       <header className="topbar">
@@ -60,6 +61,8 @@ export default function Hud({ race, chat, onQuit }) {
         </div>
       )}
       {showGo && <div className="count go">GO!</div>}
+      {b.left && b.finish == null && p.finish == null && <div className="banner">{b.name} left the race. Finish it to take the win.</div>}
+      {waiting && <div className="banner">Checking the finish…</div>}
       {b.finish != null && p.finish == null && <div className="banner">{b.name} finished — bring it home!</div>}
 
       <aside className="rivalbox">

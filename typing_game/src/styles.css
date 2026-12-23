@@ -1081,3 +1081,75 @@ kbd {
     font-size: 25px;
   }
 }
+
+/* ---------- playing with a friend ---------- */
+
+.lobby .code {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+}
+.lobby .code b {
+  padding: 10px 0;
+  border-radius: 6px;
+  background: #f3f0e8;
+  color: #14130f;
+  font-family: var(--mono);
+  font-size: 34px;
+  line-height: 1.1;
+  text-align: center;
+}
+.pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+.lobby .ghost {
+  padding: 11px;
+  letter-spacing: 0;
+}
+.note {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #f0c27a;
+}
+.results .note {
+  margin-top: 12px;
+}
+.drivers {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.drivers li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+}
+.drivers li:last-child {
+  border-bottom: 1px solid var(--line);
+}
+.drivers i {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 1.5px solid #f3f0e8;
+}
+.drivers b {
+  flex: 1;
+  font-weight: 600;
+}
+.drivers span,
+.drivers .empty b {
+  color: var(--dim);
+  font-size: 14px;
+  font-weight: 400;
+}
+.go:disabled {
+  opacity: 0.4;
+  cursor: default;
+  transform: none;
+}

@@ -1,12 +1,19 @@
+import { useState } from 'react';
+import { CODE_LENGTH, cleanCode } from '../game/net.js';
 import { DIFFICULTIES, LENGTHS } from '../game/sim.js';
 import { VEHICLES } from '../game/vehicles.js';
 
-const MODES = [
+export const MODES = [
   { id: 'words', label: 'Words', blurb: 'lowercase, no punctuation' },
   { id: 'sentences', label: 'Sentences', blurb: 'capitals and punctuation' },
 ];
 
-function Choice({ options, value, onPick, sub }) {
+const AGAINST = [
+  { id: 'computer', label: 'Computer' },
+  { id: 'friend', label: 'A friend' },
+];
+
+export function Choice({ options, value, onPick, sub }) {
   return (
     <div className="choice" style={{ '--n': options.length }}>
       {options.map((o) => (
@@ -19,7 +26,10 @@ function Choice({ options, value, onPick, sub }) {
   );
 }
 
-export default function Menu({ save, update, onStart, colors }) {
+export default function Menu({ save, update, onStart, onHost, onJoin, invite, colors }) {
+  const friend = save.against === 'friend';
+  const [code, setCode] = useState(invite);
+  const [short, setShort] = useState(false);
   const diff = DIFFICULTIES.find((d) => d.id === save.difficulty) || DIFFICULTIES[1];
   return (
     <div className="menu">
@@ -27,7 +37,10 @@ export default function Menu({ save, update, onStart, colors }) {
         className="panel"
         onSubmit={(e) => {
           e.preventDefault();
-          onStart();
+          if (!friend) onStart();
+          else if (!code) onHost();
+          else if (code.length === CODE_LENGTH) onJoin(code);
+          else setShort(true);
         }}
       >
         <h1 className="logo">
@@ -71,6 +84,31 @@ export default function Menu({ save, update, onStart, colors }) {
         </div>
 
         <div className="field">
+          <span>Race against</span>
+          <Choice options={AGAINST} value={friend ? 'friend' : 'computer'} onPick={(id) => update({ against: id })} />
+        </div>
+
+        {friend && (
+          <div className="field">
+            <span>Room code from your friend</span>
+            <input
+              className="codein"
+              value={code}
+              onChange={(e) => {
+                setShort(false);
+                setCode(cleanCode(e.target.value));
+              }}
+              placeholder="Leave empty to make a room"
+              aria-label="Room code"
+              spellCheck={false}
+              autoComplete="off"
+              autoCapitalize="characters"
+            />
+            {short && <p className="note">Room codes have {CODE_LENGTH} characters.</p>}
+          </div>
+        )}
+
+        {!friend && <><div className="field">
           <span>
             Rival <em>{diff.blurb}</em>
           </span>
@@ -85,10 +123,10 @@ export default function Menu({ save, update, onStart, colors }) {
         <div className="field">
           <span>Text</span>
           <Choice options={MODES} value={save.mode} onPick={(id) => update({ mode: id })} sub={(o) => o.blurb} />
-        </div>
+        </div></>}
 
         <button className="go" type="submit">
-          Start race <kbd>Enter</kbd>
+          {!friend ? 'Start race' : code ? 'Join room' : 'Create room'} <kbd>Enter</kbd>
         </button>
 
         <div className="record">

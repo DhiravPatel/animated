@@ -1,0 +1,316 @@
+{
+ "size": [
+  1.566,
+  1.377,
+  0.813
+ ],
+ "min": [
+  -0.721,
+  0,
+  -0.406
+ ],
+ "max": [
+  0.845,
+  1.377,
+  0.406
+ ],
+ "parts": {
+  "jaw": {
+   "pivot": [
+    0.545,
+    1.076,
+    0
+   ],
+   "in": "head"
+  },
+  "head": {
+   "pivot": [
+    0.3,
+    1.115,
+    0
+   ],
+   "in": "body"
+  },
+  "key": {
+   "pivot": [
+    -0.114,
+    1.027,
+    0
+   ],
+   "in": "body"
+  },
+  "foot_l": {
+   "pivot": [
+    0.03,
+    0.05,
+    -0.155
+   ],
+   "in": "leg_l"
+  },
+  "leg_l": {
+   "pivot": [
+    0.015,
+    0.43,
+    -0.15
+   ],
+   "in": "body"
+  },
+  "foot_r": {
+   "pivot": [
+    0.03,
+    0.05,
+    0.155
+   ],
+   "in": "leg_r"
+  },
+  "leg_r": {
+   "pivot": [
+    0.015,
+    0.43,
+    0.15
+   ],
+   "in": "body"
+  },
+  "tail": {
+   "pivot": [
+    -0.455,
+    0.785,
+    0
+   ],
+   "in": "body"
+  },
+  "wing_l": {
+   "pivot": [
+    0.165,
+    0.8,
+    -0.371
+   ],
+   "in": "body"
+  },
+  "wing_r": {
+   "pivot": [
+    0.165,
+    0.8,
+    0.371
+   ],
+   "in": "body"
+  },
+  "body": {
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "clips": [],
+ "mats": [
+  "litho",
+  "tin",
+  "eye",
+  "brass"
+ ],
+ "tris": 5742,
+ "kb": 475,
+ "notes": "Faces +x. Materials litho (painted), tin, brass, eye. Finishes: swap the map of material litho for a/c/wren_<finish>.webp (flipY false, sRGB); tin also swaps roughnessMap and metalnessMap for wren_tin_r.webp. Leave tin and brass materials alone. Angles in poses are degrees, Euler order XYZ.",
+ "axes": {
+  "key": [
+   -0.1961,
+   0.9806,
+   0
+  ],
+  "wing_r": [
+   -1,
+   0,
+   0
+  ],
+  "wing_l": [
+   1,
+   0,
+   0
+  ],
+  "head_nod": [
+   0,
+   0,
+   1
+  ],
+  "head_turn": [
+   0,
+   1,
+   0
+  ],
+  "jaw": [
+   0,
+   0,
+   -1
+  ],
+  "leg": [
+   0,
+   0,
+   1
+  ],
+  "foot": [
+   0,
+   0,
+   1
+  ],
+  "tail": [
+   0,
+   0,
+   1
+  ]
+ },
+ "limits": {
+  "head_nod": [
+   -40,
+   25
+  ],
+  "head_turn": [
+   -60,
+   60
+  ],
+  "jaw": [
+   0,
+   28
+  ],
+  "leg": [
+   -50,
+   40
+  ],
+  "foot": [
+   -40,
+   40
+  ],
+  "tail": [
+   -12,
+   32
+  ],
+  "wing": [
+   0,
+   160
+  ]
+ },
+ "poses": {
+  "fold": {},
+  "up": {
+   "wing_r": [
+    -150,
+    0,
+    0
+   ],
+   "wing_l": [
+    150,
+    0,
+    0
+   ]
+  },
+  "down": {
+   "wing_r": [
+    -60,
+    0,
+    0
+   ],
+   "wing_l": [
+    60,
+    0,
+    0
+   ]
+  },
+  "glide": {
+   "wing_r": [
+    -112,
+    14,
+    0
+   ],
+   "wing_l": [
+    112,
+    -14,
+    0
+   ],
+   "tail": [
+    0,
+    0,
+    28
+   ],
+   "head": [
+    0,
+    0,
+    -6
+   ],
+   "leg_l": [
+    0,
+    0,
+    -48
+   ],
+   "leg_r": [
+    0,
+    0,
+    -40
+   ],
+   "foot_l": [
+    0,
+    0,
+    -40
+   ],
+   "foot_r": [
+    0,
+    0,
+    -35
+   ]
+  },
+  "stride": {
+   "leg_r": [
+    0,
+    0,
+    34
+   ],
+   "leg_l": [
+    0,
+    0,
+    -34
+   ],
+   "foot_r": [
+    0,
+    0,
+    -22
+   ],
+   "foot_l": [
+    0,
+    0,
+    34
+   ],
+   "head": [
+    0,
+    0,
+    -5
+   ]
+  },
+  "sing": {
+   "jaw": [
+    0,
+    0,
+    -26
+   ],
+   "head": [
+    0,
+    0,
+    16
+   ]
+  },
+  "peck": {
+   "head": [
+    0,
+    0,
+    -38
+   ]
+  }
+ },
+ "finishes": [
+  "wren",
+  "robin",
+  "kingfisher",
+  "goldfinch",
+  "bullfinch",
+  "tin"
+ ]
+}

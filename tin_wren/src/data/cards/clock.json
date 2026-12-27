@@ -1,0 +1,294 @@
+{
+ "atlas": "a/k/clock.webp",
+ "size": [
+  2048,
+  1340
+ ],
+ "cards": {
+  "bell": {
+   "rect": [
+    1678,
+    3,
+    222,
+    505
+   ],
+   "size": [
+    6.453,
+    14.68
+   ],
+   "foot": -4.494,
+   "layer": "mid",
+   "note": "iron bell on a heavy chain and a pull chain, hang from above"
+  },
+  "drum": {
+   "rect": [
+    3,
+    406,
+    528,
+    339
+   ],
+   "size": [
+    15.349,
+    9.855
+   ],
+   "foot": 0.4,
+   "layer": "mid",
+   "note": "winding drum with gut line and a great wheel"
+  },
+  "lean": {
+   "rect": [
+    1135,
+    3,
+    537,
+    537
+   ],
+   "size": [
+    15.61,
+    15.61
+   ],
+   "foot": 0.139,
+   "layer": "mid",
+   "note": "a big wheel leaning on a post"
+  },
+  "pendulum": {
+   "rect": [
+    964,
+    3,
+    165,
+    572
+   ],
+   "size": [
+    4.797,
+    16.628
+   ],
+   "foot": -1.141,
+   "layer": "mid",
+   "note": "pendulum bob on its rod, hangs from above"
+  },
+  "stack": {
+   "rect": [
+    1135,
+    546,
+    495,
+    242
+   ],
+   "size": [
+    14.39,
+    7.035
+   ],
+   "foot": 0.075,
+   "layer": "mid",
+   "note": "loose wheels lying in a heap, one leaning"
+  },
+  "stand": {
+   "rect": [
+    537,
+    629,
+    464,
+    366
+   ],
+   "size": [
+    13.488,
+    10.64
+   ],
+   "foot": 0.215,
+   "layer": "mid",
+   "note": "a clock movement on two pillars"
+  },
+  "train": {
+   "rect": [
+    3,
+    3,
+    763,
+    397
+   ],
+   "size": [
+    22.18,
+    11.541
+   ],
+   "foot": 0.432,
+   "layer": "mid",
+   "note": "three brass wheels in mesh on an iron-strapped frame"
+  },
+  "weights": {
+   "rect": [
+    772,
+    3,
+    186,
+    620
+   ],
+   "size": [
+    5.407,
+    18.023
+   ],
+   "foot": -2.905,
+   "layer": "mid",
+   "note": "two brass weights on chains, hang from above"
+  },
+  "great": {
+   "rect": [
+    1636,
+    758,
+    392,
+    388
+   ],
+   "size": [
+    22.791,
+    22.558
+   ],
+   "foot": 0.319,
+   "layer": "far",
+   "note": "the great wheel behind a post"
+  },
+  "hoist": {
+   "rect": [
+    745,
+    1001,
+    207,
+    336
+   ],
+   "size": [
+    12.035,
+    19.535
+   ],
+   "foot": -1.971,
+   "layer": "far",
+   "note": "great weights and chains hanging"
+  },
+  "ladder": {
+   "rect": [
+    394,
+    1001,
+    345,
+    279
+   ],
+   "size": [
+    20.058,
+    16.221
+   ],
+   "foot": 0.257,
+   "layer": "far",
+   "note": "a ladder, a lit lantern on a barrel"
+  },
+  "pair": {
+   "rect": [
+    3,
+    972,
+    385,
+    313
+   ],
+   "size": [
+    22.384,
+    18.198
+   ],
+   "foot": 0.189,
+   "layer": "far",
+   "note": "two tall wheels in mesh"
+  },
+  "posts": {
+   "rect": [
+    1007,
+    794,
+    342,
+    388
+   ],
+   "size": [
+    19.884,
+    22.558
+   ],
+   "foot": 0.319,
+   "layer": "far",
+   "note": "posts and a brace"
+  },
+  "sill": {
+   "rect": [
+    1636,
+    546,
+    406,
+    206
+   ],
+   "size": [
+    23.605,
+    11.977
+   ],
+   "foot": 0.302,
+   "layer": "far",
+   "note": "heavy sill with loose wheels against it"
+  },
+  "beam": {
+   "rect": [
+    1906,
+    3,
+    88,
+    448
+   ],
+   "size": [
+    3.929,
+    20.0
+   ],
+   "foot": 5.184,
+   "layer": "fore",
+   "note": "a post, runs from bottom to top"
+  },
+  "cog": {
+   "rect": [
+    537,
+    406,
+    187,
+    175
+   ],
+   "size": [
+    8.348,
+    7.813
+   ],
+   "foot": 5.425,
+   "layer": "fore",
+   "note": "small wheel and its shaft, from the bottom edge"
+  },
+  "links": {
+   "rect": [
+    1432,
+    794,
+    108,
+    297
+   ],
+   "size": [
+    4.821,
+    13.259
+   ],
+   "foot": -4.856,
+   "layer": "fore",
+   "note": "chains, from the top edge"
+  },
+  "plumb": {
+   "rect": [
+    1355,
+    794,
+    71,
+    337
+   ],
+   "size": [
+    3.17,
+    15.045
+   ],
+   "foot": -5.028,
+   "layer": "fore",
+   "note": "weight on a chain, from the top edge"
+  },
+  "rim": {
+   "rect": [
+    3,
+    751,
+    431,
+    215
+   ],
+   "size": [
+    19.241,
+    9.598
+   ],
+   "foot": 7.193,
+   "layer": "fore",
+   "note": "teeth of a wheel, from the bottom edge"
+  }
+ }
+}

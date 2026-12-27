@@ -1,0 +1,162 @@
+{
+ "sounds": {
+  "shutter": {
+   "file": "shutter.m4a",
+   "gain": 1,
+   "loop": false,
+   "duration": 0.3
+  },
+  "shutterSlow": {
+   "file": "shutterSlow.m4a",
+   "gain": 1,
+   "loop": false,
+   "duration": 1.38,
+   "open": 0.023,
+   "close": 1.002
+  },
+  "wind": {
+   "file": "wind.m4a",
+   "gain": 0.8,
+   "loop": false,
+   "duration": 0.8
+  },
+  "detent": {
+   "file": "detent.m4a",
+   "gain": 0.6,
+   "loop": false,
+   "duration": 0.075
+  },
+  "ring": {
+   "file": "ring.m4a",
+   "gain": 0.3,
+   "loop": false,
+   "duration": 0.54
+  },
+  "door": {
+   "file": "door.m4a",
+   "gain": 0.8,
+   "loop": false,
+   "duration": 0.6
+  },
+  "rewind": {
+   "file": "rewind.m4a",
+   "gain": 0.6,
+   "loop": false,
+   "duration": 1.7
+  },
+  "shopRoom": {
+   "file": "shopRoom.m4a",
+   "gain": 1,
+   "loop": true,
+   "loopStart": 0.3,
+   "loopEnd": 17.366666666666667,
+   "duration": 17.667
+  },
+  "canal": {
+   "file": "canal.m4a",
+   "gain": 1,
+   "loop": true,
+   "loopStart": 0.3,
+   "loopEnd": 17.366666666666667,
+   "duration": 17.667
+  },
+  "snowWood": {
+   "file": "snowWood.m4a",
+   "gain": 1,
+   "loop": true,
+   "loopStart": 0.3,
+   "loopEnd": 17.366666666666667,
+   "duration": 17.667
+  },
+  "nightPark": {
+   "file": "nightPark.m4a",
+   "gain": 1,
+   "loop": true,
+   "loopStart": 0.3,
+   "loopEnd": 17.366666666666667,
+   "duration": 17.667
+  }
+ },
+ "credits": [
+  {
+   "what": "Shutter and wind lever",
+   "title": "Leica M3 Shutter sound",
+   "author": "petrich0r",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "url": "https://freesound.org/people/petrich0r/sounds/683763/"
+  },
+  {
+   "what": "Slow shutter",
+   "title": "Praktica MTL5 - Shutter long exposure",
+   "author": "NorbertBoron",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/NorbertBoron/sounds/725285/"
+  },
+  {
+   "what": "Click stops",
+   "title": "Old SLR film camera - changing aperture ring",
+   "author": "khenshom",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/khenshom/sounds/516482/"
+  },
+  {
+   "what": "Focusing ring",
+   "title": "Canonet QL17 G-III",
+   "author": "kulmajaba",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/kulmajaba/sounds/588609/"
+  },
+  {
+   "what": "Camera back",
+   "title": "Praktica MTL5 - Film container flap",
+   "author": "NorbertBoron",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/NorbertBoron/sounds/725278/"
+  },
+  {
+   "what": "Film rewind",
+   "title": "Zenit ET",
+   "author": "kulmajaba",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/kulmajaba/sounds/588610/"
+  },
+  {
+   "what": "Workshop",
+   "title": "BGSaSc Room Tone Workshop Birds Hum Clock Ticking",
+   "author": "Profispiesser",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/Profispiesser/sounds/520467/"
+  },
+  {
+   "what": "Canal",
+   "title": "Venise_small_Boat_Lapping_water",
+   "author": "nicotep",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/nicotep/sounds/843246/"
+  },
+  {
+   "what": "Snowy wood",
+   "title": "Appalachian Snowy Afternoon 1",
+   "author": "lakewoodsound",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/lakewoodsound/sounds/719851/"
+  },
+  {
+   "what": "Park at night",
+   "title": "Ambience - Park at Night",
+   "author": "Gamufreaku",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "url": "https://freesound.org/people/Gamufreaku/sounds/655232/"
+  }
+ ]
+}

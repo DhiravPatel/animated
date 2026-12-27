@@ -1,0 +1,55 @@
+{
+ "size": [
+  20,
+  20,
+  1.29
+ ],
+ "min": [
+  -10,
+  -10,
+  -0.45
+ ],
+ "max": [
+  10,
+  10,
+  0.84
+ ],
+ "parts": {
+  "face": {
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "rim": {
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "hand_hour": {
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "hand_minute": {
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "clips": [],
+ "mats": [
+  "enamel",
+  "metal"
+ ],
+ "tris": 5022,
+ "kb": 737,
+ "notes": "Faces +z, centre at the origin, 20 across. Parts: face (white enamel, radius 9.5, domed from z 0 in the middle to -0.16 at the edge, winding holes at x +-2.45, y -1.25), rim (brass bezel to radius 10, z -0.45..0.36), hand_hour (6.455 long, z 0.16..0.27) and hand_minute (8.97 long, z 0.40..0.49, nut to 0.84); both turn about z at the centre, point to XII at rest, clockwise is negative z. Roman numerals at radius 7.55, 1.8 high, standing radially; minute track 8.73..9.03; WREN & DAUGHTER arched at radius 3.72 above the middle. Materials enamel, metal."
+}

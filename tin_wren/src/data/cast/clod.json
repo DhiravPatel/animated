@@ -1,0 +1,71 @@
+{
+ "size": [
+  1.323,
+  0.883,
+  0.879
+ ],
+ "min": [
+  -0.662,
+  0,
+  -0.405
+ ],
+ "max": [
+  0.662,
+  0.883,
+  0.474
+ ],
+ "parts": {
+  "whole": {
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "shard_1": {
+   "pivot": [
+    -0.224,
+    0.558,
+    0.065
+   ]
+  },
+  "shard_2": {
+   "pivot": [
+    0.23,
+    0.508,
+    0.101
+   ]
+  },
+  "shard_3": {
+   "pivot": [
+    -0.188,
+    0.189,
+    0.054
+   ]
+  },
+  "shard_4": {
+   "pivot": [
+    0.249,
+    0.256,
+    0.036
+   ]
+  },
+  "shard_5": {
+   "pivot": [
+    -0.028,
+    0.387,
+    -0.162
+   ]
+  }
+ },
+ "clips": [],
+ "mats": [
+  "clod"
+ ],
+ "tris": 4836,
+ "kb": 176,
+ "notes": "Dry lump of earth. Show whole, hide shard_1..5; when struck swap them (pivots in their middles).",
+ "axes": {
+  "shards": "hide shard_* until it breaks, then hide whole"
+ }
+}

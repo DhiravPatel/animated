@@ -1,0 +1,40 @@
+{
+ "size": [
+  0.685,
+  0.778,
+  0.192
+ ],
+ "min": [
+  -0.343,
+  0,
+  -0.096
+ ],
+ "max": [
+  0.343,
+  0.778,
+  0.096
+ ],
+ "parts": {
+  "key": {
+   "pivot": [
+    0,
+    0.4,
+    0
+   ]
+  }
+ },
+ "clips": [],
+ "mats": [
+  "brass"
+ ],
+ "tris": 1474,
+ "kb": 66,
+ "notes": "Brass winding key standing on its barrel, ears flat in the xy plane. Pivot at half height; spin about y.",
+ "axes": {
+  "spin": [
+   0,
+   1,
+   0
+  ]
+ }
+}

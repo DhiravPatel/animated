@@ -1,0 +1,303 @@
+{
+ "about": "Working parts of cam.glb. Metres, +Y up, lens towards +Z, body standing on y = 0. Every node sits on its pivot, unrotated and unscaled. axis = turning axis (right-handed). explode = metres along +Z in the fully exploded view; iris = the same for the diaphragm that rests at z = 0.0383; mid = middle of the exploded view.",
+ "iris": 0.07363,
+ "mid": 0.097,
+ "scales": {
+  "unit": "degrees about axis from rest",
+  "apertureRing": {
+   "2": 14.9,
+   "4": 47.9,
+   "8": 82.6,
+   "11": 98.8,
+   "16": 113.2,
+   "1.4": 0,
+   "2.8": 31.2,
+   "5.6": 65.1
+  },
+  "focusRing": {
+   "1": 56.2,
+   "2": 27.2,
+   "3": 18.2,
+   "5": 11.7,
+   "infinity": 0,
+   "1.5": 36.4,
+   "1.2": 46.4,
+   "0.8": 75.1,
+   "0.7": 88
+  },
+  "speedDial": {
+   "1": -300,
+   "1/1000": 0,
+   "1/500": -30,
+   "1/250": -60,
+   "1/125": -90,
+   "1/60": -120,
+   "1/30": -150,
+   "1/15": -180,
+   "1/8": -210,
+   "1/4": -240,
+   "1/2": -270,
+   "B": -330
+  },
+  "frameCounterDial": {
+   "perFrame": 9
+  }
+ },
+ "parts": {
+  "lensMount": {
+   "pivot": [0.009923, 0.033809, 0.01737],
+   "axis": [0, 0, 1],
+   "size": [0.051, 0.051, 0.0165],
+   "note": "",
+   "explode": -0.05381
+  },
+  "lensBarrel": {
+   "pivot": [0.009923, 0.033809, 0.0179],
+   "axis": [0, 0, 1],
+   "size": [0.0434, 0.0434, 0.051],
+   "note": "",
+   "explode": -0.00421
+  },
+  "focusRing": {
+   "pivot": [0.009923, 0.033809, 0.02736],
+   "axis": [0, 0, 1],
+   "size": [0.0524, 0.0524, 0.0156],
+   "note": "Rest = infinity. +88 deg (1.536 rad) about axis brings 0.7 m to the index. Move focusTab by the same angle.",
+   "explode": -0.04462
+  },
+  "focusTab": {
+   "pivot": [0.009923, 0.033809, 0.02736],
+   "axis": [0, 0, 1],
+   "size": [0.0169, 0.0191, 0.0076],
+   "note": "Finger tab. Same pivot, axis and angle as focusRing.",
+   "explode": -0.04462
+  },
+  "apertureRing": {
+   "pivot": [0.009923, 0.033809, 0.04676],
+   "axis": [0, 0, -1],
+   "size": [0.0516, 0.0516, 0.0094],
+   "note": "Rest = f/1.4 on the orange dot. Positive turns stop down; f/16 is at 113.2 deg (see scales).",
+   "explode": 0.0802
+  },
+  "lensFront": {
+   "pivot": [0.009923, 0.033809, 0.061],
+   "axis": [0, 0, 1],
+   "size": [0.0509, 0.0509, 0.0212],
+   "note": "",
+   "explode": 0.14167
+  },
+  "lensHood": {
+   "pivot": [0.009923, 0.033809, 0.06198],
+   "axis": [0, 0, 1],
+   "size": [0.0523, 0.0523, 0.0163],
+   "note": "Sliding hood, moves with lensFront.",
+   "explode": 0.16686
+  },
+  "glass0": {
+   "pivot": [0.009923, 0.033809, 0.062712],
+   "axis": [0, 0, 1],
+   "size": [0.0367, 0.0369, 0.0076],
+   "note": "",
+   "explode": 0.11517
+  },
+  "lensCell0": {
+   "pivot": [0.009923, 0.033809, 0.06015],
+   "axis": [0, 0, 1],
+   "size": [0.0379, 0.0379, 0.0032],
+   "note": "",
+   "explode": 0.11517
+  },
+  "glass1": {
+   "pivot": [0.009923, 0.033809, 0.056667],
+   "axis": [0, 0, 1],
+   "size": [0.0315, 0.0317, 0.0078],
+   "note": "",
+   "explode": 0.10427
+  },
+  "lensCell1": {
+   "pivot": [0.009923, 0.033809, 0.0539],
+   "axis": [0, 0, 1],
+   "size": [0.0348, 0.0348, 0.0029],
+   "note": "",
+   "explode": 0.10427
+  },
+  "glass2": {
+   "pivot": [0.009923, 0.033809, 0.048959],
+   "axis": [0, 0, 1],
+   "size": [0.0336, 0.0338, 0.007],
+   "note": "",
+   "explode": 0.0951
+  },
+  "lensCell2": {
+   "pivot": [0.009923, 0.033809, 0.0513],
+   "axis": [0, 0, 1],
+   "size": [0.0358, 0.0358, 0.0029],
+   "note": "",
+   "explode": 0.0951
+  },
+  "glass4": {
+   "pivot": [0.009923, 0.033809, 0.035298],
+   "axis": [0, 0, 1],
+   "size": [0.0263, 0.0264, 0.0063],
+   "note": "Cemented to glass5: always move them together.",
+   "explode": 0.06324
+  },
+  "glass5": {
+   "pivot": [0.009923, 0.033809, 0.029881],
+   "axis": [0, 0, 1],
+   "size": [0.0262, 0.0264, 0.0067],
+   "note": "Cemented to glass4.",
+   "explode": 0.06324
+  },
+  "lensCell4": {
+   "pivot": [0.009923, 0.033809, 0.0333],
+   "axis": [0, 0, 1],
+   "size": [0.0308, 0.0308, 0.0082],
+   "note": "Mount of the cemented pair glass4 + glass5.",
+   "explode": 0.06324
+  },
+  "glass6": {
+   "pivot": [0.009923, 0.033809, 0.023207],
+   "axis": [0, 0, 1],
+   "size": [0.0255, 0.0257, 0.0063],
+   "note": "Cemented to glass7: always move them together.",
+   "explode": 0.05456
+  },
+  "glass7": {
+   "pivot": [0.009923, 0.033809, 0.016994],
+   "axis": [0, 0, 1],
+   "size": [0.0255, 0.0257, 0.0095],
+   "note": "Cemented to glass6.",
+   "explode": 0.05456
+  },
+  "lensCell6": {
+   "pivot": [0.009923, 0.033809, 0.018625],
+   "axis": [0, 0, 1],
+   "size": [0.03, 0.03, 0.0122],
+   "note": "Mount of the cemented pair glass6 + glass7.",
+   "explode": 0.05456
+  },
+  "glass3": {
+   "pivot": [0.009923, 0.033809, 0.0414],
+   "axis": [0, 0, 1],
+   "size": [0, 0, 0],
+   "note": "Empty on purpose: the lens has seven elements in five groups, so there is no eighth glass.",
+   "explode": 0.0951
+  },
+  "lensIrisRing": {
+   "pivot": [0.009923, 0.033809, 0.0383],
+   "axis": [0, 0, 1],
+   "size": [0.0379, 0.0379, 0.0028],
+   "note": "Housing of the diaphragm; travels with it (same explode value as iris).",
+   "explode": 0.07363
+  },
+  "frameCounterDial": {
+   "pivot": [-0.05836, 0.07155, 0.0004],
+   "axis": [0, -1, 0],
+   "size": [0.0113, 0, 0.0113],
+   "note": "Optional. 9 deg per frame: turn +0.1571 * n shows frame n at the pointer."
+  },
+  "body": {
+   "pivot": [0, 0, 0],
+   "axis": [0, 0, 1],
+   "size": [0.1473, 0.0768, 0.0374],
+   "note": ""
+  },
+  "speedDial": {
+   "pivot": [-0.017846, 0.07193, 0.001462],
+   "axis": [0, -1, 0],
+   "size": [0.0174, 0.0058, 0.0174],
+   "note": "Rest = 1/1000 on the index at the front. Twelve clicks of 30 deg: turn -0.5236 * n for speed n (0 = 1/1000 ... 10 = 1 s, 11 = B)."
+  },
+  "advanceLever": {
+   "pivot": [-0.043696, 0.0735, 0.005805],
+   "axis": [0, -1, 0],
+   "size": [0.0399, 0.0033, 0.0323],
+   "note": "Stroke: turn 0 to -1.9 rad about axis (tip sweeps out behind the camera, as with a thumb), then back."
+  },
+  "shutterCollar": {
+   "pivot": [-0.043696, 0.07193, 0.005805],
+   "axis": [0, 1, 0],
+   "size": [0.0166, 0.0056, 0.0166],
+   "note": ""
+  },
+  "shutterButton": {
+   "pivot": [-0.043696, 0.07626, 0.005805],
+   "axis": [0, 1, 0],
+   "size": [0.0073, 0.0022, 0.0073],
+   "note": "Press: move about 1 mm down along y."
+  },
+  "frameCounterGlass": {
+   "pivot": [-0.058356, 0.072649, 0.005465],
+   "axis": [0, 1, 0],
+   "size": [0.008, 0.0006, 0.008],
+   "note": ""
+  },
+  "eyepieceGlass": {
+   "pivot": [0.045656, 0.067351, -0.016727],
+   "axis": [0, 0, -1],
+   "size": [0.0107, 0.0107, 0],
+   "note": "Replace with the live finder picture."
+  },
+  "finderGlass": {
+   "pivot": [0.045514, 0.067389, 0.016397],
+   "axis": [0, 0, 1],
+   "size": [0.0184, 0.0132, 0],
+   "note": "Large finder window."
+  },
+  "rangefinderGlass": {
+   "pivot": [-0.022639, 0.067326, 0.017234],
+   "axis": [0, 0, 1],
+   "size": [0.0072, 0.0045, 0],
+   "note": "Small rangefinder window."
+  },
+  "selfTimer": {
+   "pivot": [-0.03584, 0.0272, 0.0174],
+   "axis": [0, 0, 1],
+   "size": [0.0234, 0.0103, 0.0019],
+   "note": "Rest = lever hanging left. Positive turns it down and round."
+  },
+  "frameSelector": {
+   "pivot": [-0.03584, 0.05295, 0.0166],
+   "axis": [0, 0, -1],
+   "size": [0.0061, 0.0122, 0.0021],
+   "note": "Lever with the R arrow. Positive turns push it towards the arrow."
+  },
+  "rewindKnob": {
+   "pivot": [0.06178, 0.0694, 0.000999],
+   "axis": [0, -1, 0],
+   "size": [0.0131, 0.008, 0.0131],
+   "note": "Any angle; positive turns follow the engraved arrow (clockwise from above). Can be lifted about 4 mm."
+  },
+  "hotShoe": {
+   "pivot": [0.00181, 0.072, -0.006638],
+   "axis": [0, 1, 0],
+   "size": [0.0204, 0.0055, 0.0175],
+   "note": ""
+  },
+  "eyepiece": {
+   "pivot": [0.045663, 0.067351, -0.0154],
+   "axis": [0, 0, -1],
+   "size": [0.0176, 0.0175, 0.0037],
+   "note": ""
+  },
+  "strap": {
+   "pivot": [0, 0, 0],
+   "axis": [0, 1, 0],
+   "size": [0.2139, 0.0531, 0.2628],
+   "note": "Mirror in x to throw it to the other side."
+  },
+  "strapRingL": {
+   "pivot": [-0.073185, 0.050071, 0.000866],
+   "axis": [0, 1, 0],
+   "size": [0.0082, 0.016, 0.0163],
+   "note": ""
+  },
+  "strapRingR": {
+   "pivot": [0.07382, 0.050249, 0.000902],
+   "axis": [0, 1, 0],
+   "size": [0.0091, 0.0156, 0.0163],
+   "note": ""
+  }
+ }
+}

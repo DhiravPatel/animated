@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ostra 35, a rangefinder camera you can use on this page</title>
+<meta name="description" content="Look through the finder, bring two images together and press the shutter. The Ostra 35 is a mechanical 35 mm rangefinder, and this page lets you shoot a roll with it.">
+<meta name="theme-color" content="#14120f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314120f'/%3E%3Ccircle cx='16' cy='16' r='9.5' fill='none' stroke='%23c89b45' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23c89b45'/%3E%3C/svg%3E">
+</head>
+<body>
+<canvas id="view" aria-hidden="true"></canvas>
+
+<header class="top">
+  <a class="mark" href="#focus">Ostra 35</a>
+  <nav aria-label="Chapters"><button id="here" type="button" aria-expanded="false" aria-controls="nav"><span>Focus</span></button><ol id="nav"></ol></nav>
+  <div class="tools">
+    <button id="sound" type="button" aria-pressed="true">Sound on</button>
+    <a id="counter" href="#sheet"><span class="vh">Frames taken: </span><b>0</b> of 12</a>
+  </div>
+</header>
+
+<div id="first" aria-hidden="true" style="background-image:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAwICQsJCAwLCgsODQwOEh4UEhEREiUbHBYeLCcuLisnKyoxN0Y7MTRCNCorPVM+QkhKTk9OLztWXFVMW0ZNTkv/2wBDAQ0ODhIQEiQUFCRLMisyS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0v/wAARCAAbADADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAABQYCAwQH/8QAKBAAAgEDAwQBBAMAAAAAAAAAAQIDAAQRBRIhEzFBYVEGFSNxJJGx/8QAFwEAAwEAAAAAAAAAAAAAAAAAAQMEAP/EABsRAAIDAQEBAAAAAAAAAAAAAAABAhExIQMi/9oADAMBAAIRAxEAPwBtS4HGI3PvFSLhsqIyGx5xxQbVMwX8Mw5G5QcsfnHbtRMRP906wUdMxbSfeaha4Vp9LJjFnBRTLxzjn1Sz9WwgSQMiBZCCGI8mmGRhHqRkPKGLGfeaFa9AL5RJuZVjycgZow0Es4I8yFZCQQcVvg1JoodkYJk7A48VsvdGlislmtlednGRgcihdhui3PIMMeMfFVRqQiTcdHvUBFdBQzEBfjzUzdPIQqEn1WVzkVbZDMrk9whI/qpkh90RvFk6QWKT8rccDOKGqpDNay3eWDAuVPbPZf3RW2O94y3JJpcidn1a7LHP8lRRj1M0vlpDeksVnbsSQEiQ5/QrntxMsk8jou1XYkCnLVmI0u+IPPSb/RSMe1M8csT7bR//2Q==)"></div>
+<p id="wait" aria-hidden="true"></p>
+<div id="deck">
+  <div id="barrel" role="slider" tabindex="0" aria-label="Focus ring"><canvas></canvas><p><span class="what"></span><span class="now"></span></p></div>
+</div>
+<button id="release" type="button" aria-label="Press the shutter"><i></i><span>Shutter</span></button>
+
+<main>
+  <section id="focus" data-name="Focus" style="--len:2.6;--paper:#c89b45">
+    <div class="stick"><div class="slip">
+      <h1><span class="rf" data-t="Make the two">Make the two</span> <span class="rf" data-t="images one">images one</span></h1>
+      <p>You’re looking through the finder of the Ostra 35, a mechanical film camera. Scroll, or turn the ring below, until the small bright patch lines up with the view around it. Then press the shutter.</p>
+      <p class="live" data-live="focus" aria-live="polite"></p>
+    </div></div>
+  </section>
+
+  <section id="camera" data-name="Camera" class="studio" style="--len:3;--paper:#c89b45">
+    <div class="stick"><div class="slip">
+      <h2><span class="rf" data-t="This is what">This is what</span> <span class="rf" data-t="you were holding">you were holding</span></h2>
+      <p>A 35&nbsp;mm rangefinder with a 50&nbsp;mm f/1.4 lens. Brass under black paint, cloth curtains, a clockwork shutter. It has no screen and no battery, and it opens at the bottom.</p>
+    </div></div>
+  </section>
+
+  <section id="controls" data-name="Controls" class="studio" style="--len:2.8;--paper:#c89b45">
+    <div class="stick"><div class="slip">
+      <h2><span class="rf" data-t="Everything on it">Everything on it</span> <span class="rf" data-t="moves">moves</span></h2>
+      <p>Press a part, on the camera or here. Drag to look around.</p>
+      <ul id="parts" class="parts"></ul>
+      <p class="live" data-live="part" aria-live="polite"></p>
+    </div></div>
+  </section>
+
+  <section id="aperture" data-name="Aperture" style="--len:3;--paper:#93a9b0">
+    <div class="stick"><div class="slip">
+      <h2><span class="rf" data-t="Ten blades choose">Ten blades choose</span> <span class="rf" data-t="what stays sharp">what stays sharp</span></h2>
+      <p>Wide open, one thing is in focus and every lamp behind it melts into a disc. Close the blades and the street comes back.</p>
+      <p class="live" data-live="stop"></p>
+    </div></div>
+  </section>
+
+  <section id="shutter" data-name="Shutter" style="--len:3.2;--paper:#97462e;--on:#fdf4e8">
+    <div class="stick"><div class="slip">
+      <h2><span class="rf" data-t="Hold the curtain">Hold the curtain</span> <span class="rf" data-t="open longer">open longer</span></h2>
+      <p>One step across a street, at every speed on the dial. Each picture is built from the same second of real footage.</p>
+      <p class="live" data-live="speed"></p>
+    </div></div>
+  </section>
+
+  <section id="glass" data-name="Lens" class="studio" style="--len:3.4;--paper:#93a9b0">
+    <div class="stick"><div class="slip">
+      <h2><span class="rf" data-t="Seven pieces of glass">Seven pieces of glass</span> <span class="rf" data-t="in a brass tube">in a brass tube</span></h2>
+      <p class="swap"><span>Pull the lens apart and it’s mostly air. Each element bends the light a little, and each one undoes some of the damage done by the last.</span><span>These rays are traced through a real lens design, patented in 1966. Keep turning and watch where they meet: in front of the film, on it, or behind.</span></p>
+      <p class="live" data-live="glass"></p>
+    </div></div>
+  </section>
+
+  <section id="film" data-name="Film" style="--len:1.4;--paper:#c89b45">
+    <div class="stick"><div class="slip">
+      <h2><span class="rf" data-t="Pick the film">Pick the film</span> <span class="rf" data-t="for your roll">for your roll</span></h2>
+      <p>The same wall in Venice on three films. Whichever you load is the one your pictures come back on.</p>
+      <div id="films" class="films" role="radiogroup" aria-label="Film"></div>
+    </div></div>
+  </section>
+
+  <section id="walk" data-name="Shoot" style="--len:1.4;--paper:#c89b45">
+    <div class="stick"><div class="slip">
+      <h2><span class="rf" data-t="Go and shoot">Go and shoot</span></h2>
+      <p>Drag to look around and tap something to focus on it. We’ll work out the shutter speed until you set one yourself.</p>
+      <div id="places" class="films" role="radiogroup" aria-label="Place"></div>
+      <div id="tabs" class="tabs" role="radiogroup" aria-label="What the ring turns"></div>
+      <p class="live" data-live="meter"></p>
+    </div></div>
+  </section>
+
+  <section id="sheet" data-name="Contact sheet">
+    <div class="wrap">
+      <div class="say">
+        <h2>Your contact sheet</h2>
+        <p id="sheetline">Pictures you take on this page are printed here, on this device only. Move the loupe over a frame to look closer, and click the keepers.</p>
+        <div class="acts"><button type="button" id="save">Save the sheet</button><button type="button" id="again" class="quiet">Load a new roll</button></div>
+      </div>
+      <div class="print"><canvas id="contact" width="2400" height="1760" aria-hidden="true"></canvas><div id="cells" role="group" aria-label="Your frames. Press one to mark it as a keeper."></div><div id="loupe" hidden><canvas width="520" height="520"></canvas></div></div>
+    </div>
+    <div class="spec">
+      <h2>Ostra 35</h2>
+      <dl id="spec"></dl>
+    </div>
+    <footer>
+      <p>The Ostra 35 is an imagined camera, made to show how a real one works. It isn’t for sale.</p>
+      <details><summary>Photographs, footage, sound and model credits</summary><ul id="credits"></ul></details>
+    </footer>
+  </section>
+</main>
+
+<div id="flash" aria-hidden="true"></div>
+<p id="status" class="vh" role="status"></p>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,324 @@
+{
+ "atlas": "a/k/kitchen.webp",
+ "size": [
+  1536,
+  1792
+ ],
+ "cards": {
+  "bake": {
+   "rect": [
+    3,
+    315,
+    662,
+    244
+   ],
+   "size": [
+    16.55,
+    6.1
+   ],
+   "foot": 0.08,
+   "layer": "mid",
+   "note": "cake, croissants, a white jug"
+  },
+  "basket": {
+   "rect": [
+    314,
+    1575,
+    497,
+    145
+   ],
+   "size": [
+    12.425,
+    3.625
+   ],
+   "foot": 0.057,
+   "layer": "mid",
+   "note": "basket of apples and pears"
+  },
+  "bottles": {
+   "rect": [
+    671,
+    515,
+    578,
+    273
+   ],
+   "size": [
+    14.45,
+    6.825
+   ],
+   "foot": 0.025,
+   "layer": "mid",
+   "note": "bottles, a board, lemons"
+  },
+  "copper": {
+   "rect": [
+    703,
+    257,
+    658,
+    252
+   ],
+   "size": [
+    16.45,
+    6.3
+   ],
+   "foot": 0.041,
+   "layer": "mid",
+   "note": "brass and copper pans"
+  },
+  "crock": {
+   "rect": [
+    3,
+    3,
+    694,
+    306
+   ],
+   "size": [
+    17.35,
+    7.65
+   ],
+   "foot": 0.065,
+   "layer": "mid",
+   "note": "stone crock, jug with wooden spoons"
+  },
+  "kettle": {
+   "rect": [
+    3,
+    852,
+    541,
+    280
+   ],
+   "size": [
+    13.525,
+    7.0
+   ],
+   "foot": 0.106,
+   "layer": "mid",
+   "note": "kettle, cup, sugar pot"
+  },
+  "larder": {
+   "rect": [
+    570,
+    794,
+    712,
+    214
+   ],
+   "size": [
+    17.8,
+    5.35
+   ],
+   "foot": 0.095,
+   "layer": "mid",
+   "note": "tins, milk, a salt box"
+  },
+  "roots": {
+   "rect": [
+    703,
+    3,
+    676,
+    248
+   ],
+   "size": [
+    16.9,
+    6.2
+   ],
+   "foot": 0.038,
+   "layer": "mid",
+   "note": "milk can, bowl of onions and roots, a crock"
+  },
+  "chair": {
+   "rect": [
+    3,
+    1138,
+    415,
+    299
+   ],
+   "size": [
+    20.75,
+    14.95
+   ],
+   "foot": 0.27,
+   "layer": "far",
+   "note": "painted chair, bucket, broom"
+  },
+  "dresser": {
+   "rect": [
+    1003,
+    1014,
+    415,
+    300
+   ],
+   "size": [
+    20.75,
+    15.0
+   ],
+   "foot": 0.212,
+   "layer": "far",
+   "note": "painted cupboard, pots on top"
+  },
+  "oven": {
+   "rect": [
+    424,
+    1313,
+    438,
+    256
+   ],
+   "size": [
+    21.9,
+    12.8
+   ],
+   "foot": 0.105,
+   "layer": "far",
+   "note": "small oven, basket and bowls on top"
+  },
+  "plant": {
+   "rect": [
+    3,
+    1443,
+    305,
+    318
+   ],
+   "size": [
+    15.25,
+    15.9
+   ],
+   "foot": 0.148,
+   "layer": "far",
+   "note": "tall pot plant"
+  },
+  "plates": {
+   "rect": [
+    550,
+    1014,
+    447,
+    293
+   ],
+   "size": [
+    22.35,
+    14.65
+   ],
+   "foot": 0.216,
+   "layer": "far",
+   "note": "small shelf of crockery"
+  },
+  "stove": {
+   "rect": [
+    868,
+    1320,
+    363,
+    275
+   ],
+   "size": [
+    18.15,
+    13.75
+   ],
+   "foot": 0.246,
+   "layer": "far",
+   "note": "cooker with a kettle and a pan"
+  },
+  "vases": {
+   "rect": [
+    3,
+    565,
+    561,
+    281
+   ],
+   "size": [
+    28.05,
+    14.05
+   ],
+   "foot": 0.227,
+   "layer": "far",
+   "note": "white jars and a pot plant"
+  },
+  "globe": {
+   "rect": [
+    1288,
+    515,
+    195,
+    426
+   ],
+   "size": [
+    8.705,
+    19.018
+   ],
+   "foot": -7.064,
+   "layer": "fore",
+   "note": "ceiling lamp, hangs from the top edge"
+  },
+  "leaves": {
+   "rect": [
+    1237,
+    1320,
+    245,
+    253
+   ],
+   "size": [
+    10.938,
+    11.295
+   ],
+   "foot": 7.183,
+   "layer": "fore",
+   "note": "leaves of a pot plant, from the bottom edge"
+  },
+  "necks": {
+   "rect": [
+    1385,
+    206,
+    94,
+    175
+   ],
+   "size": [
+    4.196,
+    7.813
+   ],
+   "foot": 5.186,
+   "layer": "fore",
+   "note": "bottle necks, from the bottom edge"
+  },
+  "panlid": {
+   "rect": [
+    817,
+    1601,
+    218,
+    183
+   ],
+   "size": [
+    9.732,
+    8.17
+   ],
+   "foot": 5.933,
+   "layer": "fore",
+   "note": "pan with its lid, from the bottom edge"
+  },
+  "pans": {
+   "rect": [
+    1237,
+    1579,
+    193,
+    210
+   ],
+   "size": [
+    8.616,
+    9.375
+   ],
+   "foot": -6.605,
+   "layer": "fore",
+   "note": "copper pans hung from the top edge"
+  },
+  "spoons": {
+   "rect": [
+    1385,
+    3,
+    142,
+    197
+   ],
+   "size": [
+    6.339,
+    8.795
+   ],
+   "foot": 5.47,
+   "layer": "fore",
+   "note": "wooden spoons in a jug, from the bottom edge"
+  }
+ }
+}

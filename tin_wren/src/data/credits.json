@@ -1,0 +1,205 @@
+[
+ {
+  "title": "Music",
+  "items": [
+   {
+    "name": "Clarinet Trio in A minor, Op. 114, III. Andantino grazioso (Johannes Brahms)",
+    "by": "Michael Arnold (clarinet), Bang-Eun Lee (cello), Paul Pitman (piano), Musopen",
+    "link": "https://commons.wikimedia.org/wiki/File:Brahms_Clarinet_Trio_3.oga",
+    "licence": "CC0 1.0"
+   },
+   {
+    "name": "String Quartet in D major, Op. 64 No. 5 \"The Lark\", I. Allegro moderato (Joseph Haydn)",
+    "by": "Musopen String Quartet, Musopen",
+    "link": "https://archive.org/details/MusopenCollectionAsFlac",
+    "licence": "public domain"
+   },
+   {
+    "name": "Piano Sonata in A major, D. 664, III. Allegro (Franz Schubert)",
+    "by": "Musopen",
+    "link": "https://archive.org/details/MusopenCollectionAsFlac",
+    "licence": "public domain"
+   },
+   {
+    "name": "String Quartet No. 12 in F major, Op. 96 \"American\", III. Molto vivace (Antonín Dvořák)",
+    "by": "Musopen String Quartet, Musopen",
+    "link": "https://archive.org/details/MusopenCollectionAsFlac",
+    "licence": "public domain"
+   },
+   {
+    "name": "Danse sacrée, L. 103 (Claude Debussy)",
+    "by": "U.S. Marine Chamber Orchestra, Maj. Jason K. Fettig (conductor), MSgt Karen Grimsey (harp)",
+    "link": "https://commons.wikimedia.org/wiki/File:Danse_Sacr%C3%A9e.ogg",
+    "licence": "public domain (work of the U.S. federal government)"
+   },
+   {
+    "name": "Mazurka in A minor, Op. 17 No. 4 (Frédéric Chopin)",
+    "by": "Musopen",
+    "link": "https://archive.org/details/musopen-chopin",
+    "licence": "CC0 1.0"
+   },
+   {
+    "name": "Symphony No. 101 in D major \"The Clock\", II. Andante (Joseph Haydn)",
+    "by": "The Geneva Camerata",
+    "link": "https://commons.wikimedia.org/wiki/File:The_Geneva_Camerata_-_Haydn%27s_Symphony_No.101_in_D_major_(The_Clock),_Hob.I-101_-_II._Andante.ogg",
+    "licence": "CC BY 3.0"
+   },
+   {
+    "name": "String Quartet No. 6 in F minor, Op. 80, II. Allegro assai (Felix Mendelssohn)",
+    "by": "Musopen String Quartet, Musopen",
+    "link": "https://archive.org/details/MusopenCollectionAsFlac",
+    "licence": "public domain"
+   },
+   {
+    "name": "String Quartet in D major, Op. 64 No. 5 \"The Lark\", IV. Finale: Vivace (Joseph Haydn)",
+    "by": "Musopen String Quartet, Musopen",
+    "link": "https://archive.org/details/MusopenCollectionAsFlac",
+    "licence": "public domain"
+   }
+  ]
+ },
+ {
+  "title": "Sounds",
+  "note": "Cut, filtered and mixed for the game. Collected in FSD50K.",
+  "items": [
+   {
+    "name": "20060524.hawkmoth",
+    "by": "dobroide",
+    "link": "https://freesound.org/people/dobroide/sounds/19502/",
+    "licence": "CC BY 3.0"
+   },
+   {
+    "name": "Kukuklok 1 slag",
+    "by": "HerbertBoland",
+    "link": "https://freesound.org/people/HerbertBoland/sounds/28113/",
+    "licence": "CC BY 3.0"
+   },
+   {
+    "name": "crystal_glass",
+    "by": "reinsamba",
+    "link": "https://freesound.org/people/reinsamba/sounds/35631/",
+    "licence": "CC BY 3.0"
+   },
+   {
+    "name": "md02",
+    "by": "lsprice",
+    "link": "https://freesound.org/people/lsprice/sounds/89805/",
+    "licence": "CC BY 3.0"
+   },
+   {
+    "name": "old 8mm Bell & Howell film camera",
+    "by": "Jude13",
+    "link": "https://freesound.org/people/Jude13/sounds/157613/",
+    "licence": "CC BY 3.0"
+   },
+   {
+    "name": "clockwork 06",
+    "by": "klankbeeld",
+    "link": "https://freesound.org/people/klankbeeld/sounds/169116/",
+    "licence": "CC BY 3.0"
+   },
+   {
+    "name": "clockwork 09",
+    "by": "klankbeeld",
+    "link": "https://freesound.org/people/klankbeeld/sounds/169119/",
+    "licence": "CC BY 3.0"
+   },
+   {
+    "name": "Sugar Sachet Shaker",
+    "by": "TheEffectedCollection",
+    "link": "https://freesound.org/people/TheEffectedCollection/sounds/254659/",
+    "licence": "CC BY 3.0"
+   },
+   {
+    "name": "Door handle spring",
+    "by": "Jagadamba",
+    "link": "https://freesound.org/people/Jagadamba/sounds/257050/",
+    "licence": "CC BY 3.0"
+   },
+   {
+    "name": "Putting metal cup on table",
+    "by": "JakLocke",
+    "link": "https://freesound.org/people/JakLocke/sounds/261383/",
+    "licence": "CC BY 3.0"
+   },
+   {
+    "name": "wind indoors 001 150823_0735",
+    "by": "klankbeeld",
+    "link": "https://freesound.org/people/klankbeeld/sounds/320693/",
+    "licence": "CC BY 3.0"
+   },
+   {
+    "name": "Käkikello kukkuu, lyö / Cuckoo clock strikes 12, both chiming and cuckooing, a close sound",
+    "by": "YleArkisto",
+    "link": "https://freesound.org/people/YleArkisto/sounds/329981/",
+    "licence": "CC BY 3.0"
+   },
+   {
+    "name": "FSD50K: an open dataset of human-labeled sound events",
+    "by": "E. Fonseca, X. Favory, J. Pons, F. Font, X. Serra",
+    "link": "https://zenodo.org/record/4060432",
+    "licence": "CC BY 4.0"
+   },
+   {
+    "name": "Other recordings",
+    "by": "batchku, qubodup, ra_gun, uwesoundboiz, kbnevel, Erik Pritzens, Zabuhailo, Adam_N, thedogryan420, baujahr66, timgormly, Yoyodaman234, OrbitalChiller, toiletrolltube, corkscr3w, JarredGibb, michaeljblake, tcrocker68, spectral9, Kane53126, nicktermer, aglinder, jemburyturner, dslrguide, Glitchedtones, Reitanna, miekyj, aerror, newagesoup, Anthousai, Kinoton, ReiyaManor, Sojan, chrillz3r, Samulis, monotraum, 13FPanska_Cerny_Jan, Tumbleweed3288, bbrocer, Davor, ldezem, AlanCat, megashroom, nickyg11p, Alexbuk, waxsocks, davidh4976, Yin_Yang_Jake007, SoundsForHim, Link-Boy, KieranKeegan, JoanaP_130315021, gis_sweden, Clurky, zembacraftworks, 0b111, jodybruchon",
+    "licence": "CC0"
+   }
+  ]
+ },
+ {
+  "title": "Scanned things, rooms and surfaces",
+  "note": "Trimmed, recoloured and resized for the game.",
+  "items": [
+   {
+    "name": "Poly Haven",
+    "by": "Rico Cilliers, James Ray Cock, Rob Tuytel, Kuutti Siitonen, Amal Kumar, Yann Kervran, Jenelle van Heerden, Satyaki Mandal, Kirill Sannikov, Mateusz Sadek, Greg Zaal, Ulan Cabanilla, Dario Barresi, Jurita Burger, Dimitrios Savva, PierreB3D, BKS, Josh Dean, Oliver Harries, Rahul Chaudhary, Rajil Jose Macatangay, Riley Queen, Tina, Alexander Shulha, Aron Łyczek, Balen, Benny Weimer, Bhargav Kubal, Charlotte Baglioni, Gabriel Radić, Jan Martens, John Hutcheson, Kless Gyzen, Adam Nekola, Adrian C, Antanas Kep, Anzor Lezhava, Benjamin McDonnell, Blemonade, Charles Nderitu, DaDrood, Dylan Detwiller, GreenPixel, John Malcolm, Jorge Camacho, Joseph Burgan, Konrad Szałankiewicz, Kosan Aziz, L, Luis José Fernández Rodríguez, Maximilian Schuster, Mia Pecina Zorko, Monsta3D, Nazar Borodavka, Nicolò Zubbini, Niklas, PeterM, Prabhjinder Singh, Raven van de Werken, Ronnie Barter, Sean Buckley, Sergej Majboroda, Sofia Pahaoja, SV Garip, Tics, Tom Phillips, Adrian Kubasa, colormass, Dabou Master, Desktoy, elli moeller, eye-candy.xyz, Grzegorz Wronkowski, Harsh Vardhan Singh, Jiří Ptáček, Joe Seabuhr, Lukas Walzer, Luke, Maxim Domnin, Michał Wiśniewski, Miroslav Turura, Oday Abuzaeed, Oliksiy Yakovlyev, Plat251, ProgrammerOnCoffee, Rohit Seervi, Serhii Khromov, Tal Swicegood, Thomas Paul Mouilleron, Timothy3D, Will Evarts",
+    "link": "https://polyhaven.com",
+    "licence": "CC0"
+   },
+   {
+    "name": "ambientCG",
+    "by": "Lennart Demes",
+    "link": "https://ambientcg.com",
+    "licence": "CC0"
+   }
+  ]
+ },
+ {
+  "title": "Made with",
+  "items": [
+   {
+    "name": "three.js",
+    "by": "the three.js authors",
+    "link": "https://threejs.org",
+    "licence": "MIT"
+   },
+   {
+    "name": "meshoptimizer",
+    "by": "Arseny Kapoulkine",
+    "link": "https://meshoptimizer.org",
+    "licence": "MIT"
+   },
+   {
+    "name": "Caprasimo",
+    "by": "The Caprasimo Project Authors",
+    "link": "https://github.com/docrepair-fonts/caprasimo-fonts",
+    "licence": "SIL OFL 1.1"
+   },
+   {
+    "name": "Familjen Grotesk",
+    "by": "The Familjen Grotesk Project Authors",
+    "link": "https://github.com/Familjen-Sthlm/Familjen-Grotesk",
+    "licence": "SIL OFL 1.1"
+   }
+  ]
+ },
+ {
+  "title": "The tin toys, the clockwork, the Cuckoo, the levels and the rules",
+  "items": [
+   {
+    "name": "Made for this game"
+   }
+  ]
+ }
+]

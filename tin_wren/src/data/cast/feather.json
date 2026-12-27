@@ -1,0 +1,40 @@
+{
+ "size": [
+  0.335,
+  0.897,
+  0.065
+ ],
+ "min": [
+  -0.167,
+  0,
+  -0.016
+ ],
+ "max": [
+  0.167,
+  0.897,
+  0.05
+ ],
+ "parts": {
+  "feather": {
+   "pivot": [
+    0,
+    0.448,
+    0
+   ]
+  }
+ },
+ "clips": [],
+ "mats": [
+  "tin"
+ ],
+ "tris": 476,
+ "kb": 40,
+ "notes": "Stamped tin feather with worn blue paint, standing on its quill. Pivot at half height; spin about y.",
+ "axes": {
+  "spin": [
+   0,
+   1,
+   0
+  ]
+ }
+}

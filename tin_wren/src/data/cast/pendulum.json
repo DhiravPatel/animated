@@ -1,0 +1,40 @@
+{
+ "size": [
+  3,
+  15.78,
+  0.79
+ ],
+ "min": [
+  -1.5,
+  -15.8,
+  -0.395
+ ],
+ "max": [
+  1.5,
+  -0.02,
+  0.395
+ ],
+ "parts": {
+  "rod": {
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "bob": {
+   "pivot": [
+    0,
+    -14,
+    0
+   ]
+  }
+ },
+ "clips": [],
+ "mats": [
+  "clock_brass"
+ ],
+ "tris": 3326,
+ "kb": 113,
+ "notes": "Two separate parts. rod: origin at the point of suspension, hangs straight down 14 units: brass cock, steel spring, brass chops, varnished wooden rod, brass ferrule, steel flat. bob: origin at its own centre, stands at y -14; brass faced lens 3.0 wide, 0.79 thick, rating nut below, box symmetric about the centre. Swings about z. Material clock_brass."
+}

@@ -1,0 +1,339 @@
+{
+ "atlas": "a/k/attic.webp",
+ "size": [
+  2048,
+  1968
+ ],
+ "cards": {
+  "cameras": {
+   "rect": [
+    3,
+    919,
+    689,
+    283
+   ],
+   "size": [
+    17.475,
+    7.175
+   ],
+   "foot": 0.082,
+   "layer": "mid",
+   "note": "old cameras, hat, a case"
+  },
+  "candles": {
+   "rect": [
+    732,
+    657,
+    712,
+    314
+   ],
+   "size": [
+    18.075,
+    7.975
+   ],
+   "foot": 0.293,
+   "layer": "mid",
+   "note": "candlesticks, goblet, books"
+  },
+  "cases": {
+   "rect": [
+    3,
+    3,
+    958,
+    410
+   ],
+   "size": [
+    24.325,
+    10.4
+   ],
+   "foot": 0.244,
+   "layer": "mid",
+   "note": "two suitcases and a hat"
+  },
+  "chess": {
+   "rect": [
+    967,
+    3,
+    884,
+    296
+   ],
+   "size": [
+    22.425,
+    7.5
+   ],
+   "foot": 0.34,
+   "layer": "mid",
+   "note": "chessboard on a box, mantel clock"
+  },
+  "chest": {
+   "rect": [
+    698,
+    977,
+    688,
+    340
+   ],
+   "size": [
+    20.529,
+    10.147
+   ],
+   "foot": 0.346,
+   "layer": "mid",
+   "note": "travelling chest, candlestick"
+  },
+  "frames": {
+   "rect": [
+    967,
+    305,
+    788,
+    346
+   ],
+   "size": [
+    20.0,
+    8.775
+   ],
+   "foot": 0.332,
+   "layer": "mid",
+   "note": "picture frames leaning on a box"
+  },
+  "ship": {
+   "rect": [
+    1450,
+    657,
+    589,
+    414
+   ],
+   "size": [
+    16.611,
+    11.667
+   ],
+   "foot": 0.113,
+   "layer": "mid",
+   "note": "model of a sailing ship"
+  },
+  "wireless": {
+   "rect": [
+    3,
+    419,
+    723,
+    494
+   ],
+   "size": [
+    20.389,
+    13.944
+   ],
+   "foot": 0.359,
+   "layer": "mid",
+   "note": "radio set on a box"
+  },
+  "armchair": {
+   "rect": [
+    3,
+    1509,
+    394,
+    296
+   ],
+   "size": [
+    20.0,
+    15.0
+   ],
+   "foot": 0.244,
+   "layer": "far",
+   "note": "grey armchair"
+  },
+  "commode": {
+   "rect": [
+    944,
+    1608,
+    364,
+    309
+   ],
+   "size": [
+    18.5,
+    15.7
+   ],
+   "foot": 0.262,
+   "layer": "far",
+   "note": "carved chest of drawers, a bust on top"
+  },
+  "greenchair": {
+   "rect": [
+    403,
+    1615,
+    332,
+    349
+   ],
+   "size": [
+    16.85,
+    17.7
+   ],
+   "foot": 0.225,
+   "layer": "far",
+   "note": "green chair, a standing clock"
+  },
+  "ladder": {
+   "rect": [
+    1370,
+    1330,
+    403,
+    319
+   ],
+   "size": [
+    20.45,
+    16.2
+   ],
+   "foot": 0.303,
+   "layer": "far",
+   "note": "step ladder, a box and a hat"
+  },
+  "mirror": {
+   "rect": [
+    944,
+    1323,
+    420,
+    279
+   ],
+   "size": [
+    21.3,
+    14.15
+   ],
+   "foot": 0.254,
+   "layer": "far",
+   "note": "gilt mirror leaning on a trunk"
+  },
+  "pile": {
+   "rect": [
+    3,
+    1208,
+    485,
+    295
+   ],
+   "size": [
+    24.6,
+    14.95
+   ],
+   "foot": 0.365,
+   "layer": "far",
+   "note": "a pile of trunks and boxes"
+  },
+  "rocker": {
+   "rect": [
+    1314,
+    1655,
+    344,
+    266
+   ],
+   "size": [
+    17.45,
+    13.5
+   ],
+   "foot": 0.139,
+   "layer": "far",
+   "note": "rocking chair, basket"
+  },
+  "telly": {
+   "rect": [
+    1392,
+    1077,
+    524,
+    247
+   ],
+   "size": [
+    26.6,
+    12.55
+   ],
+   "foot": 0.375,
+   "layer": "far",
+   "note": "television on a trunk"
+  },
+  "wheel": {
+   "rect": [
+    494,
+    1323,
+    444,
+    286
+   ],
+   "size": [
+    22.55,
+    14.5
+   ],
+   "foot": 0.246,
+   "layer": "far",
+   "note": "spinning wheel"
+  },
+  "candle": {
+   "rect": [
+    732,
+    419,
+    129,
+    207
+   ],
+   "size": [
+    5.848,
+    9.375
+   ],
+   "foot": 6.693,
+   "layer": "fore",
+   "note": "candelabrum, from the bottom edge"
+  },
+  "chandelier": {
+   "rect": [
+    1761,
+    305,
+    280,
+    287
+   ],
+   "size": [
+    12.679,
+    12.991
+   ],
+   "foot": -6.147,
+   "layer": "fore",
+   "note": "chandelier, hangs from the top edge"
+  },
+  "corner": {
+   "rect": [
+    1664,
+    1655,
+    271,
+    234
+   ],
+   "size": [
+    12.277,
+    10.625
+   ],
+   "foot": 7.167,
+   "layer": "fore",
+   "note": "suitcase corner, from the bottom edge"
+  },
+  "gilt": {
+   "rect": [
+    1779,
+    1330,
+    258,
+    224
+   ],
+   "size": [
+    11.696,
+    10.134
+   ],
+   "foot": 7.171,
+   "layer": "fore",
+   "note": "corner of a gilt frame, from the bottom edge"
+  },
+  "neck": {
+   "rect": [
+    1857,
+    3,
+    129,
+    212
+   ],
+   "size": [
+    5.848,
+    9.598
+   ],
+   "foot": 7.168,
+   "layer": "fore",
+   "note": "ukulele neck, from the bottom edge"
+  }
+ }
+}

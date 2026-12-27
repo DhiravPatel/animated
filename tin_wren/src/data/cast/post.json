@@ -1,0 +1,49 @@
+{
+ "size": [
+  1.324,
+  2.178,
+  1.324
+ ],
+ "min": [
+  -0.662,
+  0,
+  -0.662
+ ],
+ "max": [
+  0.662,
+  2.178,
+  0.662
+ ],
+ "parts": {
+  "key": {
+   "pivot": [
+    0,
+    1.44,
+    0
+   ],
+   "in": "base"
+  },
+  "base": {
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "clips": [],
+ "mats": [
+  "brass",
+  "wood"
+ ],
+ "tris": 4359,
+ "kb": 110,
+ "notes": "Winding stand. base stays; key (with its ratchet wheel) turns about y at its pivot. Ears are flat in the xy plane at rest: stop at whole half turns to show them broadside.",
+ "axes": {
+  "key": [
+   0,
+   1,
+   0
+  ]
+ }
+}

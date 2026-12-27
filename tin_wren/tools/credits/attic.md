@@ -1,0 +1,44 @@
+# Attic things: sources
+All are models from Poly Haven, licence CC0 (https://polyhaven.com/license, checked there on 2026-12-27). Each file is in public/a/p/ under the name after the licence; what was changed follows it. All were set to the scale of the game (1 unit is 5 cm); where a thing was made smaller or larger than life the factor is given.
+- Baseball 01, Rico Cilliers, https://polyhaven.com/a/baseball_01, CC0: baseball.glb; fewer triangles, smaller pictures
+- Boombox, Thomas Paul Mouilleron, https://polyhaven.com/a/boombox, CC0: boombox.glb; fewer triangles, smaller pictures, aerial folded in
+- Brass Candleholders, Tina, https://polyhaven.com/a/brass_candleholders, CC0: brass_candles.glb; fewer triangles, smaller pictures, painted flames taken off
+- Camera 01, Rajil Jose Macatangay, https://polyhaven.com/a/Camera_01, CC0: film_camera.glb; fewer triangles, smaller pictures, new glass
+- Carved Wooden Elephant, Greg Zaal, https://polyhaven.com/a/carved_wooden_elephant, CC0: wooden_elephant.glb; fewer triangles, smaller pictures
+- Cash Register 01, Joe Seabuhr, https://polyhaven.com/a/CashRegister_01, CC0: cash_register.glb; fewer triangles, smaller pictures, unseen back in low detail
+- Cassette Player, Oday Abuzaeed, https://polyhaven.com/a/cassette_player, CC0: cassette_player.glb; fewer triangles, smaller pictures
+- Chess Set, Riley Queen, https://polyhaven.com/a/chess_set, CC0: chess.glb; fewer triangles, smaller pictures, board and one of each piece
+- Dartboard, Satyaki Mandal, https://polyhaven.com/a/dartboard, CC0: dartboard.glb; fewer triangles, smaller pictures
+- Dirty Football, Rohit Seervi, https://polyhaven.com/a/dirty_football, CC0: leather_ball.glb; its scanned skin laid over a lighter ball, darkened a little
+- Dutch Ship Medium, James Ray Cock (model, textures, cleanup), Rico Cilliers (sails model, textures), Nicolò Zubbini (original model), https://polyhaven.com/a/dutch_ship_medium, CC0: ship.glb; fewer triangles, smaller pictures, made into a model ship (x .0365), many small ropes left out
+- Fancy Picture Frame 01, Rob Tuytel (scan & painting), Rico Cilliers (modeling), https://polyhaven.com/a/fancy_picture_frame_01, CC0: painting.glb; fewer triangles, smaller pictures
+- Fancy Picture Frame 02, Rob Tuytel (scan & painting), Rico Cilliers (modeling), https://polyhaven.com/a/fancy_picture_frame_02, CC0: painting_town.glb; fewer triangles, smaller pictures
+- Filmstrip Projector 8mm, PeterM, https://polyhaven.com/a/filmstrip_projector_8mm, CC0: projector.glb; fewer triangles, smaller pictures, cable and film left out, red reel darkened
+- Fishermans Hat, PierreB3D, https://polyhaven.com/a/fishermans_hat, CC0: old_hat.glb; fewer triangles, smaller pictures
+- Hanging Industrial Lamp, Kuutti Siitonen, https://polyhaven.com/a/hanging_industrial_lamp, CC0: hanging_lamp.glb; fewer triangles, smaller pictures
+- Hanging Picture Frame 03, James Ray Cock, https://polyhaven.com/a/hanging_picture_frame_03, CC0: oval_portrait.glb; fewer triangles, smaller pictures, new glass
+- Horse Statue 01, Rico Cilliers, https://polyhaven.com/a/horse_statue_01, CC0: china_horse.glb; fewer triangles, smaller pictures
+- Ornate Mirror 01, James Ray Cock, https://polyhaven.com/a/ornate_mirror_01, CC0: old_mirror.glb; fewer triangles, smaller pictures
+- Rockingchair 01, Jorge Camacho, https://polyhaven.com/a/Rockingchair_01, CC0: rocking_chair.glb; fewer triangles, smaller pictures
+- Round Spectacles, Sean Buckley, https://polyhaven.com/a/round_spectacles, CC0: spectacles.glb; fewer triangles, smaller pictures, new glass
+- Rubber Duck Toy, Plat251, https://polyhaven.com/a/rubber_duck_toy, CC0: rubber_duck.glb; fewer triangles, smaller pictures, x .55, faded and dusted
+- Seadogs Compass, Benny Weimer, https://polyhaven.com/a/seadogs_compass, CC0: compass.glb; fewer triangles, smaller pictures
+- Spinning Wheel 01, Sofia Pahaoja, https://polyhaven.com/a/spinning_wheel_01, CC0: spinning_wheel.glb; fewer triangles, smaller pictures
+- Standing Picture Frame 01, James Ray Cock, https://polyhaven.com/a/standing_picture_frame_01, CC0: small_photo.glb; fewer triangles, smaller pictures, new glass
+- Sungka Board, Ulan Cabanilla, https://polyhaven.com/a/sungka_board, CC0: seed_board.glb; fewer triangles, smaller pictures
+- Television 02, Benny Weimer, https://polyhaven.com/a/television_02, CC0: television.glb; fewer triangles, smaller pictures
+- Throw Pillows 01, Serhii Khromov, https://polyhaven.com/a/throw_pillows_01, CC0: cushion.glb; fewer triangles, smaller pictures, one cushion, laid flat, colours faded
+- Treasure Chest, Rico Cilliers, https://polyhaven.com/a/treasure_chest, CC0: treasure_chest.glb; fewer triangles, smaller pictures
+- Ukulele 01, Joseph Burgan, https://polyhaven.com/a/Ukulele_01, CC0: ukulele.glb; fewer triangles, smaller pictures
+- Vintage Binoculars, Luke, https://polyhaven.com/a/vintage_binocular, CC0: binoculars.glb; fewer triangles, smaller pictures
+- Vintage Crutches 01, James Ray Cock, https://polyhaven.com/a/vintage_crutches_01, CC0: crutch.glb; fewer triangles, smaller pictures, one of the two
+- Vintage Microscope, Luis José Fernández Rodríguez, https://polyhaven.com/a/vintage_microscope, CC0: microscope.glb; fewer triangles, smaller pictures
+- Vintage Radio Transceiver, Mateusz Sadek, https://polyhaven.com/a/vintage_radio_transceiver, CC0: radio.glb; fewer triangles, smaller pictures, cables and aerial left out
+- Vintage Suitcase, Maximilian Schuster, https://polyhaven.com/a/vintage_suitcase, CC0: suitcases.glb; fewer triangles, smaller pictures, one of the two dyed brown, a stack of both
+- Vintage Telephone Wall Clock, Adrian C, https://polyhaven.com/a/vintage_telephone_wall_clock, CC0: wall_phone.glb; fewer triangles, smaller pictures, new glass, colour calmed
+- Vintage Video Camera, James Ray Cock (textures), Jenelle van Heerden (photography & model), https://polyhaven.com/a/vintage_video_camera, CC0: cine_camera.glb; fewer triangles, smaller pictures, new glass
+- Wooden Candlestick, Josh Dean, https://polyhaven.com/a/wooden_candlestick, CC0: wooden_candlestick.glb; fewer triangles, smaller pictures
+- Wooden Crate 01, James Ray Cock, https://polyhaven.com/a/wooden_crate_01, CC0: rope_crate.glb; fewer triangles, smaller pictures, unseen back left out
+- Wooden Crate 02, James Ray Cock (modeling), Jurita Burger (graphic design), https://polyhaven.com/a/wooden_crate_02, CC0: sea_chest.glb; fewer triangles, smaller pictures, unseen back left out
+- Wooden Military Crate, Prabhjinder Singh, https://polyhaven.com/a/wooden_military_crate, CC0: long_crate.glb; fewer triangles, smaller pictures, unseen back left out
+- Wooden Stool 02, Kuutti Siitonen, https://polyhaven.com/a/wooden_stool_02, CC0: little_stool.glb; fewer triangles, smaller pictures

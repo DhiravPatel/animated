@@ -1,0 +1,151 @@
+# Blurred picture cards (background and foreground depth layers)
+
+Pictures rendered in Blender Cycles from scanned models, all from Poly Haven (polyhaven.com), licence CC0 1.0 (https://polyhaven.com/license). No credit is required; given with thanks. Changed: arranged in groups, lit, photographed out of focus, cut out and packed into sheets.
+
+- Alarm Clock 01, by Yann Kervran, James Ray Cock, https://polyhaven.com/a/alarm_clock_01, CC0: bench cards
+- Antique Ceramic Vase 01, by James Ray Cock, https://polyhaven.com/a/antique_ceramic_vase_01, CC0: attic, bench, kitchen cards
+- Arm Chair 01, by Kirill Sannikov, https://polyhaven.com/a/ArmChair_01, CC0: attic cards
+- Bananas, by Alexander Shulha, https://polyhaven.com/a/bananas, CC0: kitchen cards
+- Bench Vice 01, by Yann Kervran, Antanas Kep, https://polyhaven.com/a/bench_vice_01, CC0: bench cards
+- Binder Notebook, by DaDrood, https://polyhaven.com/a/binder_notebook, CC0: attic, bench cards
+- Book Encyclopedia Set 01, by John Malcolm, https://polyhaven.com/a/book_encyclopedia_set_01, CC0: attic, bench cards
+- Brass Blowtorch, by Ulan Cabanilla, https://polyhaven.com/a/brass_blowtorch, CC0: bench cards
+- Brass Candleholders, by Tina, https://polyhaven.com/a/brass_candleholders, CC0: attic cards
+- Brass Diya Lantern, by Bhargav Kubal, https://polyhaven.com/a/brass_diya_lantern, CC0: night cards
+- Brass Goblets, by Tina, https://polyhaven.com/a/brass_goblets, CC0: attic, kitchen cards
+- Brass Pan 01, by Rico Cilliers, https://polyhaven.com/a/brass_pan_01, CC0: kitchen cards
+- Brass Pot 01, by Rico Cilliers, https://polyhaven.com/a/brass_pot_01, CC0: kitchen cards
+- Brass Pot 02, by Rico Cilliers, https://polyhaven.com/a/brass_pot_02, CC0: kitchen cards
+- Brass Vase 03, by Rico Cilliers, https://polyhaven.com/a/brass_vase_03, CC0: bench cards
+- Brass Vase 04, by Rico Cilliers, https://polyhaven.com/a/brass_vase_04, CC0: bench cards
+- Bull Head, by Tina, https://polyhaven.com/a/bull_head, CC0: attic cards
+- Camera 01, by Rajil Jose Macatangay, https://polyhaven.com/a/Camera_01, CC0: attic cards
+- Can Rusted, by Rahul Chaudhary, https://polyhaven.com/a/can_rusted, CC0: bench cards
+- Cardboard Box 01, by Rahul Chaudhary, https://polyhaven.com/a/cardboard_box_01, CC0: attic, bench, kitchen cards
+- Carrot Cake, by Greg Zaal, James Ray Cock, https://polyhaven.com/a/carrot_cake, CC0: kitchen cards
+- Celandine 01, by Rob Tuytel, Rico Cilliers, https://polyhaven.com/a/celandine_01, CC0: garden cards
+- Ceramic Pot, by Aron Łyczek, https://polyhaven.com/a/ceramic_pot, CC0: kitchen cards
+- Ceramic Vase 02, by James Ray Cock, https://polyhaven.com/a/ceramic_vase_02, CC0: bench, kitchen cards
+- Ceramic Vase 04, by James Ray Cock, https://polyhaven.com/a/ceramic_vase_04, CC0: attic, bench, kitchen cards
+- Chandelier 01, by Kirill Sannikov, https://polyhaven.com/a/Chandelier_01, CC0: attic cards
+- CheeseBox_01, by Gabriel Radić, https://polyhaven.com/a/CheeseBox_01, CC0: attic cards
+- Chemistry Set, by Jiří Ptáček, https://polyhaven.com/a/chemistry_set, CC0: bench cards
+- Chess Set, by Riley Queen, https://polyhaven.com/a/chess_set, CC0: attic cards
+- Cleaner Tin 01, by Tom Phillips, https://polyhaven.com/a/cleaner_tin_01, CC0: bench cards
+- Compost Bag 02, by Satyaki Mandal, https://polyhaven.com/a/compost_bag_02, CC0: garden cards
+- Concrete Cat Statue, by Rico Cilliers, Riley Queen, https://polyhaven.com/a/concrete_cat_statue, CC0: garden cards
+- Croissant, by Greg Zaal, Dario Barresi, https://polyhaven.com/a/croissant, CC0: kitchen cards
+- Cross Pein Hammer, by Tics, https://polyhaven.com/a/cross_pein_hammer, CC0: bench cards
+- Dandelion 01, by Rob Tuytel, Rico Cilliers, https://polyhaven.com/a/dandelion_01, CC0: garden cards
+- Desk Lamp Arm 01, by Yann Kervran, Kuutti Siitonen, https://polyhaven.com/a/desk_lamp_arm_01, CC0: bench cards
+- Dutch Ship Medium, by James Ray Cock, Rico Cilliers, Nicolò Zubbini, https://polyhaven.com/a/dutch_ship_medium, CC0: attic cards
+- Electric Stove, by Kuutti Siitonen, https://polyhaven.com/a/electric_stove, CC0: kitchen cards
+- Fancy Picture Frame 01, by Rob Tuytel, Rico Cilliers, https://polyhaven.com/a/fancy_picture_frame_01, CC0: attic cards
+- Fancy Picture Frame 02, by Rob Tuytel, Rico Cilliers, https://polyhaven.com/a/fancy_picture_frame_02, CC0: attic cards
+- Fern 02, by Rob Tuytel, Rico Cilliers, https://polyhaven.com/a/fern_02, CC0: garden, night cards
+- Filmstrip Projector 8mm, by PeterM, https://polyhaven.com/a/filmstrip_projector_8mm, CC0: attic cards
+- Fir Sapling, by Rob Tuytel, Rico Cilliers, https://polyhaven.com/a/fir_sapling, CC0: garden cards
+- Fishermans Hat, by PierreB3D, https://polyhaven.com/a/fishermans_hat, CC0: attic, bench cards
+- Flathead Screwdriver, by Dylan Detwiller, https://polyhaven.com/a/flathead_screwdriver, CC0: bench cards
+- Food Apple 01, by Oliver Harries, https://polyhaven.com/a/food_apple_01, CC0: kitchen cards
+- Pears Asian 01, by Amal Kumar, https://polyhaven.com/a/food_pears_asian_01, CC0: kitchen cards
+- Garden Gloves 01, by Satyaki Mandal, https://polyhaven.com/a/garden_gloves_01, CC0: garden cards
+- Gothic Commode 01, by Kirill Sannikov, https://polyhaven.com/a/GothicCommode_01, CC0: attic cards
+- Grass Medium 01, by Rob Tuytel, Rico Cilliers, https://polyhaven.com/a/grass_medium_01, CC0: garden, night cards
+- Green Chair 01, by Kirill Sannikov, https://polyhaven.com/a/GreenChair_01, CC0: attic cards
+- Hand Plane No4, by Satyaki Mandal, https://polyhaven.com/a/hand_plane_no4, CC0: bench cards
+- Handsaw Wood, by Konrad Szałankiewicz, https://polyhaven.com/a/handsaw_wood, CC0: bench cards
+- Hanging Industrial Lamp, by Kuutti Siitonen, https://polyhaven.com/a/hanging_industrial_lamp, CC0: bench cards
+- Hanging Picture Frame 03, by James Ray Cock, https://polyhaven.com/a/hanging_picture_frame_03, CC0: attic cards
+- Horse Statue 01, by Rico Cilliers, https://polyhaven.com/a/horse_statue_01, CC0: attic cards
+- Industrial Microscope, by Lukas Walzer, https://polyhaven.com/a/industrial_microscope, CC0: bench cards
+- Jug 01, by Kuutti Siitonen, https://polyhaven.com/a/jug_01, CC0: kitchen cards
+- Lantern 01, by Rajil Jose Macatangay, https://polyhaven.com/a/Lantern_01, CC0: clock, night cards
+- Lemon, by Kuutti Siitonen, https://polyhaven.com/a/lemon, CC0: kitchen cards
+- Lightbulb 01, by Josh Dean, https://polyhaven.com/a/lightbulb_01, CC0: bench cards
+- Long Life Food, by Mia Pecina Zorko, https://polyhaven.com/a/long_life_food, CC0: kitchen cards
+- Magnifying Glass 01, by Nazar Borodavka, https://polyhaven.com/a/magnifying_glass_01, CC0: bench cards
+- Mantel Clock 01, by Yann Kervran, Rico Cilliers, https://polyhaven.com/a/mantel_clock_01, CC0: attic, bench cards
+- Marble Bust 01, by Rico Cilliers, https://polyhaven.com/a/marble_bust_01, CC0: attic cards
+- Metal Jerrycan Green, by Ulan Cabanilla, https://polyhaven.com/a/metal_jerrycan_green, CC0: bench cards
+- Metal Jug, by Anzor Lezhava, https://polyhaven.com/a/metal_jug, CC0: bench, kitchen cards
+- Metal Tool Chest, by Yann Kervran, John Hutcheson, https://polyhaven.com/a/metal_tool_chest, CC0: bench cards
+- Metal Toolbox, by Mateusz Sadek, https://polyhaven.com/a/metal_toolbox, CC0: bench cards
+- Modern Ceiling Lamp 01, by James Ray Cock, https://polyhaven.com/a/modern_ceiling_lamp_01, CC0: kitchen cards
+- Namaqualand Stones 01, by Greg Zaal, Jenelle van Heerden, https://polyhaven.com/a/namaqualand_stones_01, CC0: garden cards
+- Nettle Plant, by Rob Tuytel, Rico Cilliers, https://polyhaven.com/a/nettle_plant, CC0: garden, night cards
+- Oil Tin, by Niklas, https://polyhaven.com/a/oil_tin, CC0: bench cards
+- Old Drill Press, by Harsh Vardhan Singh, https://polyhaven.com/a/old_drill_press, CC0: bench cards
+- Ornate Mirror 01, by James Ray Cock, https://polyhaven.com/a/ornate_mirror_01, CC0: attic cards
+- Pachira Aquatica 01, by Rob Tuytel, Rico Cilliers, https://polyhaven.com/a/pachira_aquatica_01, CC0: garden cards
+- Painted Wooden Cabinet, by Kirill Sannikov, https://polyhaven.com/a/painted_wooden_cabinet, CC0: kitchen cards
+- Painted Wooden Chair 02, by Kirill Sannikov, https://polyhaven.com/a/painted_wooden_chair_02, CC0: kitchen cards
+- Painted Wooden Shelves, by Kirill Sannikov, https://polyhaven.com/a/painted_wooden_shelves, CC0: bench, kitchen cards
+- Periwinkle Plant, by Amal Kumar, https://polyhaven.com/a/periwinkle_plant, CC0: garden cards
+- Planter Box 02, by James Ray Cock, https://polyhaven.com/a/planter_box_02, CC0: garden cards
+- Planter Pot Clay, by Amal Kumar, https://polyhaven.com/a/planter_pot_clay, CC0: garden, night cards
+- Pliers, by PierreB3D, https://polyhaven.com/a/pliers, CC0: bench cards
+- Potted Plant 01, by Rico Cilliers, https://polyhaven.com/a/potted_plant_01, CC0: kitchen cards
+- Potted Plant 02, by Rico Cilliers, https://polyhaven.com/a/potted_plant_02, CC0: garden, kitchen cards
+- Potted Plant 04, by James Ray Cock, https://polyhaven.com/a/potted_plant_04, CC0: garden cards
+- Rock Moss Set 01, by Kless Gyzen, https://polyhaven.com/a/rock_moss_set_01, CC0: garden, night cards
+- Rock Moss Set 02, by Kless Gyzen, https://polyhaven.com/a/rock_moss_set_02, CC0: garden, night cards
+- Rockingchair 01, by Jorge Camacho, https://polyhaven.com/a/Rockingchair_01, CC0: attic cards
+- Rubber Boots, by L, https://polyhaven.com/a/rubber_boots, CC0: garden cards
+- Russian Food Cans 01, by Kosan Aziz, https://polyhaven.com/a/russian_food_cans_01, CC0: bench, kitchen cards
+- Rusted Spade 01, by Blemonade, https://polyhaven.com/a/rusted_spade_01, CC0: garden cards
+- Screwdrivers 02, by BKS, https://polyhaven.com/a/screwdrivers_02, CC0: bench cards
+- Seadogs Compass, by Benny Weimer, https://polyhaven.com/a/seadogs_compass, CC0: attic cards
+- Searsia Lucida, by James Ray Cock, Jenelle van Heerden, https://polyhaven.com/a/searsia_lucida, CC0: garden cards
+- Seedling Tray 01, by Satyaki Mandal, https://polyhaven.com/a/seeding_tray_01, CC0: garden cards
+- Shrub 03, by Rico Cilliers, https://polyhaven.com/a/shrub_03, CC0: garden cards
+- Side Table Tall 01, by James Ray Cock, https://polyhaven.com/a/side_table_tall_01, CC0: attic cards
+- Small Oil Can 01, by Raven van de Werken, https://polyhaven.com/a/small_oil_can_01, CC0: bench cards
+- Spinning Wheel 01, by Sofia Pahaoja, https://polyhaven.com/a/spinning_wheel_01, CC0: attic cards
+- Stationery Supplies, by Mateusz Sadek, https://polyhaven.com/a/stationery_supplies, CC0: bench cards
+- Stone 01, by Dario Barresi, Rico Cilliers, https://polyhaven.com/a/stone_01, CC0: garden cards
+- Sweet Potato, by Jan Martens, https://polyhaven.com/a/sweet_potato, CC0: kitchen cards
+- Tea Set 01, by James Ray Cock, Rico Cilliers, Jurita Burger, https://polyhaven.com/a/tea_set_01, CC0: kitchen cards
+- Television 01, by Gabriel Radić, https://polyhaven.com/a/Television_01, CC0: attic, bench cards
+- Treasure Chest, by Rico Cilliers, https://polyhaven.com/a/treasure_chest, CC0: attic cards
+- Tree Stump 01, by Rob Tuytel, https://polyhaven.com/a/tree_stump_01, CC0: garden cards
+- Trowel 01, by Satyaki Mandal, https://polyhaven.com/a/trowel_01, CC0: garden cards
+- Ukulele 01, by Joseph Burgan, https://polyhaven.com/a/Ukulele_01, CC0: attic cards
+- Vintage Electric Kettle, by SV Garip, https://polyhaven.com/a/vintage_electric_kettle, CC0: kitchen cards
+- Vintage Grandfather Clock 01, by Yann Kervran, James Ray Cock, https://polyhaven.com/a/vintage_grandfather_clock_01, CC0: attic cards
+- Vintage Hand Drill, by Yann Kervran, Benjamin McDonnell, https://polyhaven.com/a/vintage_hand_drill, CC0: bench cards
+- Vintage Microscope, by Luis José Fernández Rodríguez, https://polyhaven.com/a/vintage_microscope, CC0: bench cards
+- Vintage Microwave, by Adam Nekola, https://polyhaven.com/a/vintage_microwave, CC0: kitchen cards
+- Vintage Oil Lamp, by Monsta3D, https://polyhaven.com/a/vintage_oil_lamp, CC0: attic cards
+- Vintage Radio Transceiver, by Mateusz Sadek, https://polyhaven.com/a/vintage_radio_transceiver, CC0: attic, bench cards
+- Vintage Suitcase, by Maximilian Schuster, https://polyhaven.com/a/vintage_suitcase, CC0: attic cards
+- Vintage Telephone Wall Clock, by Adrian C, https://polyhaven.com/a/vintage_telephone_wall_clock, CC0: bench cards
+- Vintage Video Camera, by James Ray Cock, Jenelle van Heerden, https://polyhaven.com/a/vintage_video_camera, CC0: attic cards
+- Vintage Wooden Drawer 01, by James Ray Cock, https://polyhaven.com/a/vintage_wooden_drawer_01, CC0: bench cards
+- Watering Can Metal 01, by Charles Nderitu, https://polyhaven.com/a/watering_can_metal_01, CC0: garden, night cards
+- Weed Plant 02, by Rob Tuytel, Rico Cilliers, https://polyhaven.com/a/weed_plant_02, CC0: garden cards
+- Wicker Basket 01, by Kuutti Siitonen, https://polyhaven.com/a/wicker_basket_01, CC0: attic, kitchen cards
+- Wicker Basket 02, by Kuutti Siitonen, https://polyhaven.com/a/wicker_basket_02, CC0: attic, bench, kitchen cards
+- Wine Barrel 01, by James Ray Cock, https://polyhaven.com/a/wine_barrel_01, CC0: clock, garden, night cards
+- Wine Bottles 01, by Rico Cilliers, Jurita Burger, https://polyhaven.com/a/wine_bottles_01, CC0: kitchen cards
+- Wooden Bowl 01, by Oliver Harries, https://polyhaven.com/a/wooden_bowl_01, CC0: kitchen cards
+- Wooden Bowl 02, by Kuutti Siitonen, https://polyhaven.com/a/wooden_bowl_02, CC0: kitchen cards
+- Wooden Broom, by Balen, https://polyhaven.com/a/wooden_broom, CC0: kitchen cards
+- Wooden Bucket 01, by James Ray Cock, https://polyhaven.com/a/wooden_bucket_01, CC0: attic, garden, kitchen cards
+- Wooden Bucket 02, by James Ray Cock, https://polyhaven.com/a/wooden_bucket_02, CC0: garden, kitchen cards
+- Wooden Candlestick, by Josh Dean, https://polyhaven.com/a/wooden_candlestick, CC0: attic cards
+- Wooden Crate 01, by James Ray Cock, https://polyhaven.com/a/wooden_crate_01, CC0: attic, bench, garden, night cards
+- Wooden Crate 02, by James Ray Cock, Jurita Burger, https://polyhaven.com/a/wooden_crate_02, CC0: attic, bench cards
+- Wooden Cutting Board, by Kuutti Siitonen, https://polyhaven.com/a/wooden_cutting_board, CC0: kitchen cards
+- Wooden Hammer 01, by James Ray Cock, https://polyhaven.com/a/wooden_hammer_01, CC0: bench cards
+- Wooden Ladder, by Miroslav Turura, https://polyhaven.com/a/wooden_ladder, CC0: attic, clock cards
+- Wooden Lantern 01, by James Ray Cock, https://polyhaven.com/a/wooden_lantern_01, CC0: night cards
+- Wooden Military Crate, by Prabhjinder Singh, https://polyhaven.com/a/wooden_military_crate, CC0: attic, bench cards
+- Wooden Spoon, by Ronnie Barter, https://polyhaven.com/a/wooden_spoon, CC0: kitchen cards
+- Wooden Stool 01, by Kuutti Siitonen, https://polyhaven.com/a/wooden_stool_01, CC0: garden, night cards
+- Yellow Onion, by Kuutti Siitonen, https://polyhaven.com/a/yellow_onion, CC0: kitchen cards
+- Rough Wood, by Rob Tuytel, https://polyhaven.com/a/rough_wood, CC0: timber of the clock posts, recoloured
+- Metal Plate 02, by Rob Tuytel, https://polyhaven.com/a/metal_plate_02, CC0: brass of the made clock wheels (through brassplate), recoloured
+- Rusty Metal 04, by Amal Kumar, https://polyhaven.com/a/rusty_metal_04, CC0: iron of chains and shafts, recoloured
+- Clock wheels, pinions, bells, weights, chains, drum, pendulum and timbers in the clock cards were modelled for this game.
+- Light: the room panoramas listed in rooms.md.

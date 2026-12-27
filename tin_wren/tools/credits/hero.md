@@ -1,0 +1,11 @@
+- Metal 007, by ambientCG (Lennart Demes), https://ambientcg.com/a/Metal007, CC0 1.0: its colour variation drives the tarnish on all brass parts (wren key, spare_key, post, wheel_1 to wheel_4, screw plate, jewel ring).
+- Painted Metal 002, by ambientCG (Lennart Demes), https://ambientcg.com/a/PaintedMetal002, CC0 1.0: opacity map used to shape the chips in the lacquer (wren and its finishes, feather, screw).
+- Scratches 001, by ambientCG (Lennart Demes), https://ambientcg.com/a/Scratches001, CC0 1.0: fine scratches, recoloured and rescaled.
+- Scratches 002, by ambientCG (Lennart Demes), https://ambientcg.com/a/Scratches002, CC0 1.0: scratches, recoloured and rescaled.
+- Scratches 004, by ambientCG (Lennart Demes), https://ambientcg.com/a/Scratches004, CC0 1.0: fine scratches, recoloured and rescaled.
+- Scratches 005, by ambientCG (Lennart Demes), https://ambientcg.com/a/Scratches005, CC0 1.0: scratches, recoloured and rescaled.
+- Surface Imperfections 003, by ambientCG (Lennart Demes), https://ambientcg.com/a/SurfaceImperfections003, CC0 1.0: smears in the roughness.
+- Surface Imperfections 015, by ambientCG (Lennart Demes), https://ambientcg.com/a/SurfaceImperfections015, CC0 1.0: spots of tarnish and dirt.
+- Walnut Veneer, by Jenelle van Heerden (Poly Haven), https://polyhaven.com/a/walnut_veneer, CC0 1.0: wood of the winding stand's foot, darkened.
+- Shapes, bird prints, lettering, embossing, dents and wear of the wren, jewel, feather, keys, winding stand, clock wheels and screw: made for this game with our own scripts, no outside source.
+- Files these lines belong to: wren.glb and its coats wren_wren, wren_robin, wren_kingfisher, wren_goldfinch, wren_bullfinch, wren_tin and wren_tin_r (.webp), jewel.glb, feather.glb, spare_key.glb, post.glb, wheel_1.glb, wheel_2.glb, wheel_3.glb, wheel_4.glb, screw.glb.

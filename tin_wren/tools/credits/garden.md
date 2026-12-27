@@ -1,0 +1,42 @@
+# Garden things: sources
+All are models from Poly Haven, licence CC0 (https://polyhaven.com/license, checked there on 2026-12-27). Each file is in public/a/p/ under the name after the licence; what was changed follows it. All were set to the scale of the game (1 unit is 5 cm); where a thing was made smaller or larger than life the factor is given.
+- Bark Debris 01, Greg Zaal (photography), Jenelle van Heerden (modeling), https://polyhaven.com/a/bark_debris_01, CC0: bark.glb; fewer triangles, smaller pictures, four pieces
+- Celandine 01, Rob Tuytel (photography), Rico Cilliers (modeling), https://polyhaven.com/a/celandine_01, CC0: wild.glb; fewer leaves, one shared picture, colours calmed, set in clumps
+- Compost Bag 02, Satyaki Mandal, https://polyhaven.com/a/compost_bag_02, CC0: compost_bag.glb; fewer triangles, smaller pictures
+- Concrete Cat Statue, Rico Cilliers (guidance), Riley Queen, https://polyhaven.com/a/concrete_cat_statue, CC0: stone_cat.glb; fewer triangles, smaller pictures
+- Dandelion 01, Rob Tuytel (photography), Rico Cilliers (modeling), https://polyhaven.com/a/dandelion_01, CC0: wild.glb; fewer leaves, one shared picture, colours calmed, set in clumps
+- Dead Tree Trunk, Rob Tuytel, https://polyhaven.com/a/dead_tree_trunk, CC0: dead_trunk.glb; fewer triangles, smaller pictures
+- Dry Branches Medium 01, Rico Cilliers, https://polyhaven.com/a/dry_branches_medium_01, CC0: branches.glb; fewer triangles, smaller pictures, three branches
+- Fern 02, Rob Tuytel (scanning), Rico Cilliers (modeling), https://polyhaven.com/a/fern_02, CC0: fern.glb; fewer leaves, one shared picture, colours calmed, set in clumps
+- Folding Wooden Stool, Ulan Cabanilla, https://polyhaven.com/a/folding_wooden_stool, CC0: potting_stool.glb; fewer triangles, smaller pictures
+- Garden Gloves 01, Satyaki Mandal, https://polyhaven.com/a/garden_gloves_01, CC0: gloves.glb; fewer triangles, smaller pictures
+- Garden Gnome, Bhargav Kubal, https://polyhaven.com/a/garden_gnome, CC0: gnome.glb; fewer triangles, smaller pictures, colours faded and dirtied
+- Garden Hose Wall Mounted 01, Kuutti Siitonen, https://polyhaven.com/a/garden_hose_wall_mounted_01, CC0: garden_hose.glb; fewer triangles, smaller pictures, only the coiled hose
+- Garden Sprinkler 01, Amal Kumar, https://polyhaven.com/a/garden_sprinkler_01, CC0: sprinkler.glb; fewer triangles, smaller pictures
+- Grass Bermuda 01, Rico Cilliers, https://polyhaven.com/a/grass_bermuda_01, CC0: grass.glb; dense stand of the scanned blades photographed onto cards, colours calmed
+- Grass Medium 01, Rob Tuytel (photography), Rico Cilliers (modeling), https://polyhaven.com/a/grass_medium_01, CC0: grass.glb; dense stand of the scanned blades photographed onto cards, colours calmed
+- Grass Medium 02, Rico Cilliers, https://polyhaven.com/a/grass_medium_02, CC0: grass.glb; dense stand of the scanned blades photographed onto cards, colours calmed
+- Lantern 01, Rajil Jose Macatangay, https://polyhaven.com/a/Lantern_01, CC0: storm_lantern.glb; fewer triangles, smaller pictures, new glass, handle folded back
+- Modular Metal Gutter, Maxim Domnin, https://polyhaven.com/a/modular_metal_gutter, CC0: gutter.glb; fewer triangles, smaller pictures, x .6, four of its pieces
+- Modular Pipes, Kuutti Siitonen, https://polyhaven.com/a/modular_pipes, CC0: standpipe.glb; fewer triangles, smaller pictures, pipe, valve and bends put together as a garden tap
+- Moss 01, Rob Tuytel, https://polyhaven.com/a/moss_01, CC0: moss.glb; strands set anew over low cushions, colours calmed
+- Namaqualand Stones 01, Greg Zaal (photography), Jenelle van Heerden (modeling), https://polyhaven.com/a/namaqualand_stones_01, CC0: stones.glb; fewer triangles, smaller pictures, five of the stones, undersides cut
+- Nettle Plant, Rob Tuytel (photography), Rico Cilliers (modeling), https://polyhaven.com/a/nettle_plant, CC0: wild.glb; fewer leaves, one shared picture, colours calmed, set in clumps
+- Periwinkle Plant, Amal Kumar, https://polyhaven.com/a/periwinkle_plant, CC0: flowers.glb; fewer leaves, one shared picture, colours calmed, set in clumps
+- Planter Box 01, James Ray Cock, https://polyhaven.com/a/planter_box_01, CC0: planter_low.glb; fewer triangles, smaller pictures, filled with earth, unseen back left out
+- Planter Box 02, James Ray Cock, https://polyhaven.com/a/planter_box_02, CC0: planter_long.glb; fewer triangles, smaller pictures, filled with earth, unseen back left out
+- Planter Box 03, James Ray Cock, https://polyhaven.com/a/planter_box_03, CC0: planter_legs.glb; fewer triangles, smaller pictures, filled with earth, unseen back left out
+- Planter Pot Clay, Amal Kumar, https://polyhaven.com/a/planter_pot_clay, CC0: pots.glb; fewer triangles, smaller pictures, made in two sizes (x 1.13 and x .87), one filled with earth, turned over and lying
+- Rock Moss Set 02, Kless Gyzen, https://polyhaven.com/a/rock_moss_set_02, CC0: rocks.glb; fewer triangles, smaller pictures, six of the rocks made much smaller (x .2 to .34)
+- Rubber Boots, L, https://polyhaven.com/a/rubber_boots, CC0: boots.glb; fewer triangles, smaller pictures, dusted, one single boot
+- Rusted Spade 01, Blemonade, https://polyhaven.com/a/rusted_spade_01, CC0: spade.glb; fewer triangles, smaller pictures, lying, as a ramp, and cut off where it is stuck in the earth
+- Seedling Tray 01, Satyaki Mandal, https://polyhaven.com/a/seeding_tray_01, CC0: seed_tray.glb; fewer triangles, smaller pictures, turned over and filled with earth
+- Shrub Sorrel 01, Rico Cilliers, https://polyhaven.com/a/shrub_sorrel_01, CC0: flowers.glb; fewer leaves, one shared picture, colours calmed, set in clumps
+- Tree Stump 01, Rob Tuytel, https://polyhaven.com/a/tree_stump_01, CC0: stump.glb; fewer triangles, smaller pictures, x .88, half as deep, ground around it cut away
+- Tree Stump 02, Rob Tuytel, https://polyhaven.com/a/tree_stump_02, CC0: stump_low.glb; fewer triangles, smaller pictures, x .88, half as deep, ground around it cut away
+- Trowel 01, Satyaki Mandal, https://polyhaven.com/a/trowel_01, CC0: trowel.glb; fewer triangles, smaller pictures, lying, and cut off where it is stuck in the earth
+- Watering Can Metal 01, Charles Nderitu, https://polyhaven.com/a/watering_can_metal_01, CC0: watering_can.glb; fewer triangles, smaller pictures
+- Weed Plant 02, Rob Tuytel (photography), Rico Cilliers (modeling), https://polyhaven.com/a/weed_plant_02, CC0: wild.glb; fewer leaves, one shared picture, colours calmed, set in clumps
+- Wooden Axe, Ulan Cabanilla, https://polyhaven.com/a/wooden_axe, CC0: axe.glb; fewer triangles, smaller pictures, lying, as a ramp, and cut off where it is struck in
+- Wooden Lantern 01, James Ray Cock, https://polyhaven.com/a/wooden_lantern_01, CC0: wood_lantern.glb; fewer triangles, smaller pictures, new glass, handle folded back
+- Farm Soil (ground picture), Amal Kumar, https://polyhaven.com/a/farm_soil, CC0: planter_low.glb, planter_long.glb, planter_legs.glb, pots.glb, seed_tray.glb; cut out and darkened for the earth

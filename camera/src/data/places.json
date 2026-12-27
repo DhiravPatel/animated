@@ -1,0 +1,248 @@
+[
+ {
+  "id": "canal",
+  "name": "A Venice canal",
+  "where": "San Giuseppe bridge, Venice, Italy",
+  "light": "November sun, late morning",
+  "role": "",
+  "sound": "canal",
+  "yaw0": -80,
+  "yaw1": 80,
+  "pitch0": -45,
+  "pitch1": 35,
+  "width": 6144,
+  "height": 3072,
+  "maxStops": 4.6,
+  "invMax": 1.6,
+  "ev": 14.3,
+  "start": {
+   "yaw": -30.75,
+   "pitch": -13.3,
+   "focus": 7.59
+  },
+  "subjects": [
+   {
+    "yaw": -30.75,
+    "pitch": -13.3,
+    "dist": 7.59,
+    "what": "a mooring pole beside the wall"
+   },
+   {
+    "yaw": -36.95,
+    "pitch": -17.6,
+    "dist": 5.9,
+    "what": "the nearer mooring pole"
+   },
+   {
+    "yaw": -49,
+    "pitch": -23,
+    "dist": 4.43,
+    "what": "a brick pier"
+   },
+   {
+    "yaw": -22,
+    "pitch": -19,
+    "dist": 5.69,
+    "what": "a boat under its cover"
+   },
+   {
+    "yaw": -18.3,
+    "pitch": -10.6,
+    "dist": 15.94,
+    "what": "a blue boat"
+   },
+   {
+    "yaw": 66.3,
+    "pitch": -28,
+    "dist": 1.25,
+    "what": "the stone post of the bridge"
+   },
+   {
+    "yaw": 2.6,
+    "pitch": -15.5,
+    "dist": 10.62,
+    "what": "a boat with a green cover"
+   },
+   {
+    "yaw": 38.5,
+    "pitch": -1.5,
+    "dist": 15.94,
+    "what": "the church door"
+   }
+  ]
+ },
+ {
+  "id": "studio",
+  "name": "An artist’s studio",
+  "where": "",
+  "light": "Window light, overcast",
+  "role": "",
+  "sound": "shopRoom",
+  "yaw0": -80,
+  "yaw1": 80,
+  "pitch0": -50,
+  "pitch1": 30,
+  "width": 6144,
+  "height": 3072,
+  "maxStops": 4.6,
+  "invMax": 1.6,
+  "ev": 8,
+  "start": {
+   "yaw": -2.3,
+   "pitch": -15.8,
+   "focus": 1.4
+  },
+  "subjects": [
+   {
+    "yaw": -2.3,
+    "pitch": -15.8,
+    "dist": 1.4,
+    "what": "a wooden drawing figure"
+   },
+   {
+    "yaw": -24,
+    "pitch": -24,
+    "dist": 0.72,
+    "what": "the wheel of the press"
+   },
+   {
+    "yaw": -38.5,
+    "pitch": -17.5,
+    "dist": 1.61,
+    "what": "a kettle"
+   },
+   {
+    "yaw": 12.5,
+    "pitch": -9,
+    "dist": 1.94,
+    "what": "a plant pot in the window"
+   },
+   {
+    "yaw": 58,
+    "pitch": -21,
+    "dist": 1.9,
+    "what": "a puppet on a chair"
+   },
+   {
+    "yaw": 3,
+    "pitch": -26,
+    "dist": 1.32,
+    "what": "a worn poster book"
+   }
+  ]
+ },
+ {
+  "id": "wood",
+  "name": "A snowy path",
+  "where": "",
+  "light": "Low winter sun",
+  "role": "film",
+  "sound": "snowWood",
+  "yaw0": -80,
+  "yaw1": 80,
+  "pitch0": -40,
+  "pitch1": 40,
+  "width": 6144,
+  "height": 3072,
+  "maxStops": 4.6,
+  "invMax": 0.7,
+  "ev": 13.5,
+  "start": {
+   "yaw": 16.8,
+   "pitch": -1,
+   "focus": 4.29
+  },
+  "subjects": [
+   {
+    "yaw": 16.8,
+    "pitch": -1,
+    "dist": 4.29,
+    "what": "the trunk of an old tree"
+   },
+   {
+    "yaw": 24.6,
+    "pitch": -2,
+    "dist": 4.09,
+    "what": "the tree beside it"
+   },
+   {
+    "yaw": 10.7,
+    "pitch": 0,
+    "dist": 11.75,
+    "what": "a pair of trees"
+   },
+   {
+    "yaw": -57.5,
+    "pitch": -3,
+    "dist": 3.72,
+    "what": "a tree on the left"
+   },
+   {
+    "yaw": 60,
+    "pitch": -6,
+    "dist": 2.91,
+    "what": "a big tree with snow on one side"
+   },
+   {
+    "yaw": -26.6,
+    "pitch": 2,
+    "dist": 21.43,
+    "what": "a tree by the path"
+   }
+  ]
+ },
+ {
+  "id": "night",
+  "name": "A park at dusk",
+  "where": "Viale Giuseppe Garibaldi, Venice, Italy",
+  "light": "Street lamps and the last blue light",
+  "role": "night",
+  "sound": "nightPark",
+  "yaw0": -80,
+  "yaw1": 80,
+  "pitch0": -45,
+  "pitch1": 35,
+  "width": 6144,
+  "height": 3072,
+  "maxStops": 4.6,
+  "invMax": 0.95,
+  "ev": 3.6,
+  "start": {
+   "yaw": 28.3,
+   "pitch": -3.2,
+   "focus": 2.22
+  },
+  "subjects": [
+   {
+    "yaw": 28.3,
+    "pitch": -3.2,
+    "dist": 2.22,
+    "what": "the point of an iron fence"
+   },
+   {
+    "yaw": -19.7,
+    "pitch": -5.5,
+    "dist": 1.45,
+    "what": "the nearest fence post"
+   },
+   {
+    "yaw": -10,
+    "pitch": 3,
+    "dist": 8.39,
+    "what": "a statue in the fountain rock"
+   },
+   {
+    "yaw": 62,
+    "pitch": -1.5,
+    "dist": 22.37,
+    "what": "a red bench"
+   },
+   {
+    "yaw": 17,
+    "pitch": -1,
+    "dist": 53.68,
+    "what": "the lit shop fronts"
+   }
+  ]
+ }
+]

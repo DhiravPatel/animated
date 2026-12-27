@@ -1,0 +1,33 @@
+{
+ "size": [
+  1.51,
+  0.234,
+  0.993
+ ],
+ "min": [
+  -0.757,
+  -0.002,
+  -0.495
+ ],
+ "max": [
+  0.753,
+  0.232,
+  0.498
+ ],
+ "parts": {
+  "biscuit": {
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "clips": [],
+ "mats": [
+  "biscuit"
+ ],
+ "tris": 2932,
+ "kb": 143,
+ "notes": "Tea biscuit lying flat, stand height 0.185. Scalloped edge, docking holes, loose crumbs on top."
+}

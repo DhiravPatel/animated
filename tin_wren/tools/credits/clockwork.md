@@ -1,0 +1,14 @@
+- Street Rat, by Sean Buckley (Poly Haven), https://polyhaven.com/a/street_rat, CC0 1.0: the rat; reduced to about 6,000 triangles, new eyes, whiskers and guard hairs added, coat colour toned, rigged and animated by us.
+- White Maple Veneer, by Jenelle van Heerden (Poly Haven), https://polyhaven.com/a/white_maple_veneer, CC0 1.0: wood of the cuckoo, its board and its arm, varnished and worn by our own painting.
+- Plywood, by Rob Tuytel (Poly Haven), https://polyhaven.com/a/plywood, CC0 1.0: fine grain of the cuckoo.
+- Wood Table Worn, by Dimitrios Savva and Rico Cilliers (Poly Haven), https://polyhaven.com/a/wood_table_worn, CC0 1.0: uneven varnish of the cuckoo.
+- Lacquered Cherry Wood, by Jenelle van Heerden and Rico Cilliers (Poly Haven), https://polyhaven.com/a/lacquered_cherry_wood, CC0 1.0: grain of the pendulum rod, recoloured and stretched.
+- Metal 007, by ambientCG (Lennart Demes), https://ambientcg.com/a/Metal007, CC0 1.0: its colour variation drives the tarnish on the brass of gears, dial, pendulum, weight, bell and striker.
+- Painted Metal 002, by ambientCG (Lennart Demes), https://ambientcg.com/a/PaintedMetal002, CC0 1.0: opacity map used to shape the chips in the cuckoo's paint.
+- Scratches 001, by ambientCG (Lennart Demes), https://ambientcg.com/a/Scratches001, CC0 1.0: fine scratches, recoloured and rescaled.
+- Scratches 002, by ambientCG (Lennart Demes), https://ambientcg.com/a/Scratches002, CC0 1.0: scratches, recoloured and rescaled.
+- Scratches 004, by ambientCG (Lennart Demes), https://ambientcg.com/a/Scratches004, CC0 1.0: fine scratches, recoloured and rescaled.
+- Scratches 005, by ambientCG (Lennart Demes), https://ambientcg.com/a/Scratches005, CC0 1.0: scratches, recoloured and rescaled.
+- Surface Imperfections 003, by ambientCG (Lennart Demes), https://ambientcg.com/a/SurfaceImperfections003, CC0 1.0: smears in the roughness.
+- Surface Imperfections 015, by ambientCG (Lennart Demes), https://ambientcg.com/a/SurfaceImperfections015, CC0 1.0: spots of tarnish and dirt.
+- Shapes of the wheels, dial, hands, pendulum, weight, chain, bell, striker and cuckoo, the numerals and lettering, all wear and all movements of the rat: made for this game with our own scripts, no outside source.

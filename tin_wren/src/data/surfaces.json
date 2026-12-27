@@ -1,0 +1,131 @@
+{
+ "bench": {
+  "size": 17.77,
+  "rough": 1,
+  "tint": "#ffffff",
+  "normal": 1.0,
+  "note": "old workbench top, boards along x, saw marks and paint drips",
+  "bump": 1.0
+ },
+ "bench_edge": {
+  "size": 11.0,
+  "rough": 1,
+  "tint": "#ffffff",
+  "normal": 1.2,
+  "note": "one thick front board of the bench",
+  "bump": 1.2
+ },
+ "counter": {
+  "size": 15.64,
+  "rough": 1,
+  "tint": "#ffffff",
+  "normal": 0.8,
+  "note": "oiled wooden kitchen worktop, staves along x",
+  "bump": 0.8
+ },
+ "counter_edge": {
+  "size": 10.22,
+  "rough": 1,
+  "tint": "#ffffff",
+  "normal": 0.8,
+  "note": "worktop front, for front faces",
+  "bump": 0.8
+ },
+ "lino": {
+  "size": 19.9,
+  "rough": 1,
+  "tint": "#ffffff",
+  "normal": 0.8,
+  "note": "old patterned kitchen linoleum, walked on",
+  "bump": 0.8
+ },
+ "hob": {
+  "size": 20.0,
+  "rough": 1,
+  "tint": "#ffffff",
+  "normal": 0.9,
+  "note": "white stove enamel, chipped and stained",
+  "bump": 0.9
+ },
+ "turf": {
+  "size": 20.0,
+  "rough": 1,
+  "tint": "#ffffff",
+  "normal": 1.2,
+  "note": "short grass, moss and dead leaves",
+  "bump": 1.2
+ },
+ "soil": {
+  "size": 20.0,
+  "rough": 1,
+  "tint": "#ffffff",
+  "normal": 0.9,
+  "note": "crumbly garden soil; also for the cut front of beds",
+  "bump": 0.9
+ },
+ "paving": {
+  "size": 20.0,
+  "rough": 1,
+  "tint": "#ffffff",
+  "normal": 0.8,
+  "note": "old garden stone with moss and grass in the joints",
+  "bump": 0.8
+ },
+ "potting": {
+  "size": 20.0,
+  "rough": 1,
+  "tint": "#ffffff",
+  "normal": 1.1,
+  "note": "grey weathered garden table, planks along x with open gaps",
+  "bump": 1.1
+ },
+ "potting_edge": {
+  "size": 10.0,
+  "rough": 1,
+  "tint": "#ffffff",
+  "normal": 1.0,
+  "note": "grey weathered table rail, for front faces",
+  "bump": 1.0
+ },
+ "boards": {
+  "size": 16.43,
+  "rough": 1,
+  "tint": "#ffffff",
+  "normal": 1.1,
+  "note": "attic floorboards along x, dust lying unevenly",
+  "bump": 1.1
+ },
+ "boards_edge": {
+  "size": 10.0,
+  "rough": 1,
+  "tint": "#ffffff",
+  "normal": 1.0,
+  "note": "split old joist, for front faces",
+  "bump": 1.0
+ },
+ "oak": {
+  "size": 20.0,
+  "rough": 1,
+  "tint": "#ffffff",
+  "normal": 0.9,
+  "note": "dark polished clock case wood, grain along x",
+  "bump": 0.9
+ },
+ "brassplate": {
+  "size": 16.0,
+  "rough": 1,
+  "tint": "#ffffff",
+  "normal": 0.7,
+  "metal": 1,
+  "note": "tarnished brass clock plate, fine lines along x",
+  "bump": 0.7
+ },
+ "felt": {
+  "size": 5.48,
+  "rough": 1,
+  "tint": "#ffffff",
+  "normal": 0.9,
+  "note": "green baize",
+  "bump": 0.9
+ }
+}

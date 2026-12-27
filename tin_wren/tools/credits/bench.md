@@ -1,0 +1,48 @@
+# Workbench things: sources
+All are models from Poly Haven, licence CC0 (https://polyhaven.com/license, checked there on 2026-12-27). Each file is in public/a/p/ under the name after the licence; what was changed follows it. All were resized to the scale of the game (1 unit is 5 cm).
+- Adjustable Wrench, Mateusz Sadek, https://polyhaven.com/a/adjustable_wrench, CC0: adjustable_wrench.glb; fewer triangles, smaller pictures
+- Alarm Clock 01, Yann Kervran (rigging), James Ray Cock (modeling & texturing), https://polyhaven.com/a/alarm_clock_01, CC0: alarm_clock.glb; fewer triangles, smaller pictures, new glass material
+- Bench Vice 01, Yann Kervran (rigging), Antanas Kep (modeling & texturing), https://polyhaven.com/a/bench_vice_01, CC0: bench_vice.glb; fewer triangles, smaller pictures
+- Binder Notebook, DaDrood, https://polyhaven.com/a/binder_notebook, CC0: notebooks.glb; fewer triangles, smaller pictures
+- Book Encyclopedia Set 01, John Malcolm, https://polyhaven.com/a/book_encyclopedia_set_01, CC0: books.glb; fewer triangles, smaller pictures, volumes taken apart
+- Brass Blowtorch, Ulan Cabanilla, https://polyhaven.com/a/brass_blowtorch, CC0: blowtorch.glb; fewer triangles, smaller pictures
+- Can Rusted, Rahul Chaudhary, https://polyhaven.com/a/can_rusted, CC0: rusted_can.glb; fewer triangles, smaller pictures
+- Cardboard Box 01, Rahul Chaudhary, https://polyhaven.com/a/cardboard_box_01, CC0: cardboard_box.glb; fewer triangles, smaller pictures
+- CheeseBox_01, Gabriel Radić, https://polyhaven.com/a/CheeseBox_01, CC0: cheese_box.glb; fewer triangles, smaller pictures
+- Cigarette Case, Michał Wiśniewski, https://polyhaven.com/a/cigarette_case, CC0: silver_case.glb; fewer triangles, smaller pictures
+- Cleaner Tin 01, Tom Phillips, https://polyhaven.com/a/cleaner_tin_01, CC0: cleaner_tin.glb; fewer triangles, smaller pictures
+- Clipboard, ProgrammerOnCoffee, https://polyhaven.com/a/clipboard, CC0: clipboard.glb; fewer triangles, smaller pictures
+- Combination Wrench, BKS, https://polyhaven.com/a/combination_wrench, CC0: wrench.glb; fewer triangles, smaller pictures
+- Cross Pein Hammer, Tics, https://polyhaven.com/a/cross_pein_hammer, CC0: hammer.glb; fewer triangles, smaller pictures
+- Decorative Book Set 01, James Ray Cock, https://polyhaven.com/a/decorative_book_set_01, CC0: old_books.glb; fewer triangles, smaller pictures, six of the books, their materials baked to pictures from the source file
+- Desk Lamp Arm 01, Yann Kervran (rigging), Kuutti Siitonen (modeling & texturing), https://polyhaven.com/a/desk_lamp_arm_01, CC0: desk_lamp.glb; fewer triangles, smaller pictures
+- Flathead Screwdriver, Dylan Detwiller, https://polyhaven.com/a/flathead_screwdriver, CC0: screwdriver_red.glb; fewer triangles, smaller pictures
+- Hand Plane No4, Satyaki Mandal, https://polyhaven.com/a/hand_plane_no4, CC0: hand_plane.glb; fewer triangles, smaller pictures
+- Handsaw Wood, Konrad Szałankiewicz, https://polyhaven.com/a/handsaw_wood, CC0: handsaw.glb; fewer triangles, smaller pictures
+- Lightbulb 01, Josh Dean, https://polyhaven.com/a/lightbulb_01, CC0: bulb.glb; fewer triangles, smaller pictures, new glass material
+- Lubricant Spray, James Ray Cock, https://polyhaven.com/a/lubricant_spray, CC0: spray_oil.glb; fewer triangles, smaller pictures
+- Magnifying Glass 01, Nazar Borodavka, https://polyhaven.com/a/magnifying_glass_01, CC0: magnifier.glb; fewer triangles, smaller pictures, new glass material
+- Mantel Clock 01, Yann Kervran (rigging), Rico Cilliers (modeling & texturing), https://polyhaven.com/a/mantel_clock_01, CC0: mantel_clock.glb; fewer triangles, smaller pictures, new glass material
+- Measuring Tape 01, Kuutti Siitonen, https://polyhaven.com/a/measuring_tape_01, CC0: tape_measure.glb; fewer triangles, smaller pictures
+- Metal Tool Chest, Yann Kervran (rigging), John Hutcheson (modeling & texturing), https://polyhaven.com/a/metal_tool_chest, CC0: tool_chest.glb; fewer triangles, smaller pictures, lid and body as parts
+- Metal Toolbox, Mateusz Sadek, https://polyhaven.com/a/metal_toolbox, CC0: toolbox.glb; fewer triangles, smaller pictures, shut and open
+- Mousetrap, GreenPixel, https://polyhaven.com/a/mousetrap, CC0: also the moving trap public/a/c/mousetrap.glb; split into plate, bar and holding wire
+- Mousetrap, GreenPixel, https://polyhaven.com/a/mousetrap, CC0: mousetrap.glb; fewer triangles, smaller pictures
+- Office Notepads, Ulan Cabanilla, https://polyhaven.com/a/office_notepads, CC0: papers.glb; fewer triangles, smaller pictures, pads and piles as single things
+- Oil Tin, Niklas, https://polyhaven.com/a/oil_tin, CC0: oil_tin.glb; fewer triangles, smaller pictures
+- Pipe Wrench, Will Evarts, https://polyhaven.com/a/pipe_wrench, CC0: pipe_wrench.glb; fewer triangles, smaller pictures
+- Pliers, PierreB3D, https://polyhaven.com/a/pliers, CC0: pliers.glb; fewer triangles, smaller pictures
+- Ratchet Wrench, John Hutcheson, https://polyhaven.com/a/ratchet_wrench, CC0: ratchet.glb; fewer triangles, smaller pictures
+- Retro Multimeter, elli moeller, https://polyhaven.com/a/retro_multimeter, CC0: multimeter.glb; fewer triangles, smaller pictures, meter and leads apart
+- Rusted Hacksaw, Dabou Master, https://polyhaven.com/a/rusted_hacksaw, CC0: hacksaw.glb; fewer triangles, smaller pictures
+- Screwdrivers 02, BKS, https://polyhaven.com/a/screwdrivers_02, CC0: screwdrivers.glb; fewer triangles, smaller pictures
+- Small Oil Can 01, Raven van de Werken, https://polyhaven.com/a/small_oil_can_01, CC0: oil_can.glb; fewer triangles, smaller pictures
+- Spray Paint Bottles, James Ray Cock, https://polyhaven.com/a/spray_paint_bottles, CC0: spray_paint.glb; fewer triangles, smaller pictures, two of the cans
+- Stationery Supplies, Mateusz Sadek, https://polyhaven.com/a/stationery_supplies, CC0: pencils.glb; fewer triangles, smaller pictures, pencils, pens, eraser and cup as single things
+- Tongue & Groove Pliers, BKS, https://polyhaven.com/a/tongue_groove_pliers, CC0: pliers_black.glb; fewer triangles, smaller pictures
+- Vintage Hand Drill, Yann Kervran (rigging), Benjamin McDonnell (modeling & texturing), https://polyhaven.com/a/vintage_hand_drill, CC0: hand_drill.glb; fewer triangles, smaller pictures
+- Vintage Oil Lamp, Monsta3D, https://polyhaven.com/a/vintage_oil_lamp, CC0: oil_lamp.glb; fewer triangles, smaller pictures, new glass material
+- Vintage Pocket Watch, Tal Swicegood, https://polyhaven.com/a/vintage_pocket_watch, CC0: pocket_watch.glb; fewer triangles, smaller pictures, new glass material
+- Vintage Stapler, Mateusz Sadek, https://polyhaven.com/a/vintage_stapler, CC0: stapler.glb; fewer triangles, smaller pictures
+- Vintage Wooden Drawer 01, James Ray Cock, https://polyhaven.com/a/vintage_wooden_drawer_01, CC0: cabinet.glb; fewer triangles, smaller pictures, carcass and one drawer as parts
+- Wooden Hammer 01, James Ray Cock, https://polyhaven.com/a/wooden_hammer_01, CC0: claw_hammer.glb; fewer triangles, smaller pictures

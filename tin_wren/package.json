@@ -1,0 +1,26 @@
+{
+  "name": "tin-wren",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node tools/pars.mjs && vite build",
+    "preview": "vite preview",
+    "prove": "node tools/prove.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/familjen-grotesk": "^6.0.0",
+    "@fontsource/caprasimo": "^6.0.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "meshoptimizer": "^1.3.0",
+    "playwright-core": "^1.66.1",
+    "sharp": "^0.35.6",
+    "vite": "^8.4.6"
+  }
+}

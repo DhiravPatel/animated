@@ -1,0 +1,33 @@
+{
+ "size": [
+  1.6,
+  4.115,
+  1.6
+ ],
+ "min": [
+  -0.8,
+  -2.06,
+  -0.8
+ ],
+ "max": [
+  0.8,
+  2.055,
+  0.8
+ ],
+ "parts": {
+  "weight": {
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "clips": [],
+ "mats": [
+  "clock_brass"
+ ],
+ "tris": 3188,
+ "kb": 115,
+ "notes": "One part weight, origin at its centre: brass shell full of lead, 1.60 wide, 4.1 high, turned knob below, iron eye and S hook above; the line meets the hook at y +2.05. Material clock_brass."
+}

@@ -1,0 +1,42 @@
+{
+ "size": [
+  6,
+  0.131,
+  0.822
+ ],
+ "min": [
+  -3,
+  0,
+  -0.411
+ ],
+ "max": [
+  3,
+  0.131,
+  0.411
+ ],
+ "parts": {
+  "ruler": {
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "clips": [],
+ "mats": [
+  "ruler"
+ ],
+ "tris": 722,
+ "kb": 141,
+ "notes": "Boxwood ruler, 30 cm = 6 units (one centimetre mark every 0.2), brass ends, stand height 0.115. Pivot is the bottom middle: seesaw by turning about z.",
+ "axes": {
+  "ruler": {
+   "seesaw": [
+    0,
+    0,
+    1
+   ]
+  }
+ }
+}

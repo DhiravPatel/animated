@@ -1,0 +1,41 @@
+{
+ "size": [
+  2.399,
+  2.399,
+  0.736
+ ],
+ "min": [
+  -1.199,
+  0.001,
+  -0.44
+ ],
+ "max": [
+  1.199,
+  2.399,
+  0.296
+ ],
+ "parts": {
+  "wheel": {
+   "pivot": [
+    0,
+    1.2,
+    0
+   ]
+  }
+ },
+ "clips": [],
+ "mats": [
+  "brass",
+  "steel"
+ ],
+ "tris": 4590,
+ "kb": 150,
+ "notes": "Ratchet wheel, 40 saw teeth, six round holes. Stands in the xy plane, pivot at its centre; roll or spin about z. Steel arbor sticks out to z +0.30 and -0.44.",
+ "axes": {
+  "wheel": [
+   0,
+   0,
+   1
+  ]
+ }
+}

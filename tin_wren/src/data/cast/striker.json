@@ -1,0 +1,33 @@
+{
+ "size": [
+  1.624,
+  3.562,
+  1.32
+ ],
+ "min": [
+  -1.009,
+  -0.602,
+  -0.62
+ ],
+ "max": [
+  0.615,
+  2.96,
+  0.7
+ ],
+ "parts": {
+  "striker": {
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "clips": [],
+ "mats": [
+  "clock_brass"
+ ],
+ "tris": 1714,
+ "kb": 73,
+ "notes": "One part striker, origin on its arbor, which lies along z. Stands upright at rest, stem 2.4, hammer head along x at y 2.60 with its face at x +0.62, small lifting tail to x -1.0. Turn about z: at 0 the hammer touches, draw it back with +20..+45 deg and let it fall to 0. To strike the bell on its left side put the arbor at bell x -2.37, y -5.62. Materials clock_brass."
+}

@@ -1,0 +1,77 @@
+{
+ "size": [
+  1.244,
+  0.861,
+  1.224
+ ],
+ "min": [
+  -0.572,
+  0.005,
+  -0.611
+ ],
+ "max": [
+  0.672,
+  0.866,
+  0.612
+ ],
+ "parts": {
+  "body": {
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "leg_r": {
+   "pivot": [
+    -0.27,
+    0.275,
+    0.33
+   ]
+  },
+  "leg_l": {
+   "pivot": [
+    -0.27,
+    0.275,
+    -0.33
+   ]
+  },
+  "key": {
+   "pivot": [
+    -0.13,
+    0.62,
+    0
+   ]
+  }
+ },
+ "clips": [],
+ "mats": [
+  "frog"
+ ],
+ "tris": 4482,
+ "kb": 189,
+ "notes": "Jumping tin frog, faces +x. leg_r (near, z+) and leg_l turn about z at the hip rivet: 0 folded, -75 stretched back in the leap. key turns about y.",
+ "axes": {
+  "key": [
+   0,
+   1,
+   0
+  ],
+  "leg_r": {
+   "kick": [
+    0,
+    0,
+    1
+   ],
+   "deg": -75
+  },
+  "leg_l": {
+   "kick": [
+    0,
+    0,
+    1
+   ],
+   "deg": -75
+  }
+ }
+}

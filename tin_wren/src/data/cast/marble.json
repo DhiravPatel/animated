@@ -1,0 +1,43 @@
+{
+ "size": [
+  0.9,
+  0.9,
+  0.9
+ ],
+ "min": [
+  -0.45,
+  0,
+  -0.45
+ ],
+ "max": [
+  0.45,
+  0.9,
+  0.45
+ ],
+ "parts": {
+  "marble": {
+   "pivot": [
+    0,
+    0.45,
+    0
+   ]
+  }
+ },
+ "clips": [],
+ "mats": [
+  "marble"
+ ],
+ "tris": 768,
+ "kb": 29,
+ "notes": "Agate glass marble, oxblood, cream and green. Pivot is its centre, radius 0.45, root at the floor.",
+ "axes": {
+  "marble": {
+   "roll": [
+    0,
+    0,
+    1
+   ],
+   "radius": 0.45
+  }
+ }
+}

@@ -1,0 +1,42 @@
+# Kitchen things: sources
+All are models from Poly Haven, licence CC0 (https://polyhaven.com/license, checked there on 2026-12-27). Each file is in public/a/p/ under the name after the licence; what was changed follows it. All were resized to the scale of the game (1 unit is 5 cm).
+- Bananas, Alexander Shulha, https://polyhaven.com/a/bananas, CC0: bananas.glb; fewer triangles, smaller pictures, bunch and one single banana
+- Brass Pan 01, Rico Cilliers, https://polyhaven.com/a/brass_pan_01, CC0: frying_pan.glb; fewer triangles, smaller pictures
+- Brass Pot 01, Rico Cilliers, https://polyhaven.com/a/brass_pot_01, CC0: brass_pot.glb; fewer triangles, smaller pictures
+- Brass Pot 02, Rico Cilliers, https://polyhaven.com/a/brass_pot_02, CC0: brass_pot_low.glb; fewer triangles, smaller pictures, a surface of water added
+- Carrot Cake, Greg Zaal (photography), James Ray Cock (processing), https://polyhaven.com/a/carrot_cake, CC0: carrot_cake.glb; fewer triangles, smaller pictures
+- Carved Wooden Plate, Jan Martens, https://polyhaven.com/a/carved_wooden_plate, CC0: wooden_plate.glb; fewer triangles, smaller pictures
+- Ceramic Pot, Aron Łyczek, https://polyhaven.com/a/ceramic_pot, CC0: clay_pot.glb; fewer triangles, smaller pictures, resized to 60 %
+- Croissant, Greg Zaal (processing), Dario Barresi (scanning), https://polyhaven.com/a/croissant, CC0: croissant.glb; fewer triangles, smaller pictures
+- Dining Table, Aron Łyczek, https://polyhaven.com/a/dining_table, CC0: kitchen_table.glb; fewer triangles, smaller pictures
+- Dustpan, Balen, https://polyhaven.com/a/dustpan, CC0: dustpan.glb; fewer triangles, smaller pictures
+- Electric Stove, Kuutti Siitonen, https://polyhaven.com/a/electric_stove, CC0: stove.glb; fewer triangles, smaller pictures
+- Fish Knife, Mateusz Sadek, https://polyhaven.com/a/fish_knife, CC0: fish_knife.glb; fewer triangles, smaller pictures
+- Food Apple 01, Oliver Harries, https://polyhaven.com/a/food_apple_01, CC0: apple.glb; fewer triangles, smaller pictures
+- Hamburger Buns, Alexander Shulha, https://polyhaven.com/a/hamburger_buns, CC0: buns.glb; fewer triangles, smaller pictures
+- Jug 01, Kuutti Siitonen, https://polyhaven.com/a/jug_01, CC0: flower_jug.glb; fewer triangles, smaller pictures
+- Lemon, Kuutti Siitonen, https://polyhaven.com/a/lemon, CC0: lemon.glb; fewer triangles, smaller pictures
+- Long Life Food, Mia Pecina Zorko, https://polyhaven.com/a/long_life_food, CC0: larder.glb; fewer triangles, smaller pictures, carton and tins as single things
+- Metal Jug, Anzor Lezhava, https://polyhaven.com/a/metal_jug, CC0: milk_churn.glb; fewer triangles, smaller pictures
+- Painted Wooden Chair 02, Kirill Sannikov, https://polyhaven.com/a/painted_wooden_chair_02, CC0: blue_chair.glb; fewer triangles, smaller pictures, resized to 80 %
+- Painted Wooden Stool, Kirill Sannikov, https://polyhaven.com/a/painted_wooden_stool, CC0: painted_stool.glb; fewer triangles, smaller pictures
+- Pears Asian 01, Amal Kumar, https://polyhaven.com/a/food_pears_asian_01, CC0: pears.glb; fewer triangles, smaller pictures
+- Plastic Container, PierreB3D, https://polyhaven.com/a/plastic_container, CC0: storage_box.glb; fewer triangles, smaller pictures
+- Pot Enamel 01, Kuutti Siitonen, https://polyhaven.com/a/pot_enamel_01, CC0: enamel.glb; fewer triangles, smaller pictures, pot and lid as parts
+- Russian Food Cans 01, Kosan Aziz, https://polyhaven.com/a/russian_food_cans_01, CC0: pantry_old.glb; fewer triangles, smaller pictures, tins and box as single things, resized to 200 %
+- Strawberry Chocolate Cake, Kuutti Siitonen, https://polyhaven.com/a/strawberry_chocolate_cake, CC0: strawberry_cake.glb; fewer triangles, smaller pictures
+- Sweet Potato, Jan Martens, https://polyhaven.com/a/sweet_potato, CC0: sweet_potato.glb; fewer triangles, smaller pictures
+- Tea Set 01, James Ray Cock (texturing), Rico Cilliers (modeling), Jurita Burger (graphic design), https://polyhaven.com/a/tea_set_01, CC0: tea_set.glb; fewer triangles, smaller pictures, pieces as single things, a surface of tea added
+- Vintage Electric Kettle, SV Garip, https://polyhaven.com/a/vintage_electric_kettle, CC0: kettle.glb; fewer triangles, smaller pictures
+- Vintage Microwave, Adam Nekola, https://polyhaven.com/a/vintage_microwave, CC0: microwave.glb; fewer triangles, smaller pictures
+- Wicker Basket 01, Kuutti Siitonen, https://polyhaven.com/a/wicker_basket_01, CC0: wicker_basket.glb; fewer triangles, smaller pictures
+- Wicker Basket 02, Kuutti Siitonen, https://polyhaven.com/a/wicker_basket_02, CC0: bamboo_basket.glb; fewer triangles, smaller pictures, lid put on
+- Wine Bottles 01, Rico Cilliers (modeling), Jurita Burger (graphic design), https://polyhaven.com/a/wine_bottles_01, CC0: wine_bottles.glb; fewer triangles, smaller pictures, three bottles, new glass material
+- Wooden Bowl 01, Oliver Harries, https://polyhaven.com/a/wooden_bowl_01, CC0: bowl_rough.glb; fewer triangles, smaller pictures
+- Wooden Bowl 02, Kuutti Siitonen, https://polyhaven.com/a/wooden_bowl_02, CC0: bowl_small.glb; fewer triangles, smaller pictures
+- Wooden Broom, Balen, https://polyhaven.com/a/wooden_broom, CC0: broom.glb; fewer triangles, smaller pictures
+- Wooden Bucket 01, James Ray Cock, https://polyhaven.com/a/wooden_bucket_01, CC0: bucket.glb; fewer triangles, smaller pictures, handle folded back, a surface of water added
+- Wooden Bucket 02, James Ray Cock, https://polyhaven.com/a/wooden_bucket_02, CC0: wash_tub.glb; fewer triangles, smaller pictures, a surface of water added
+- Wooden Cutting Board, Kuutti Siitonen, https://polyhaven.com/a/wooden_cutting_board, CC0: cutting_board.glb; fewer triangles, smaller pictures
+- Wooden Spoon, Ronnie Barter, https://polyhaven.com/a/wooden_spoon, CC0: wooden_spoon.glb; fewer triangles, smaller pictures
+- Yellow Onion, Kuutti Siitonen, https://polyhaven.com/a/yellow_onion, CC0: onion.glb; fewer triangles, smaller pictures

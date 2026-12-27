@@ -1,0 +1,94 @@
+{
+ "size": [
+  11.04,
+  11.04,
+  1.49
+ ],
+ "min": [
+  -5.52,
+  -5.52,
+  -0.7
+ ],
+ "max": [
+  5.52,
+  5.52,
+  0.79
+ ],
+ "parts": {
+  "gear_l": {
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "gear_m": {
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "gear_s": {
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "pinion": {
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "escape": {
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "clips": [],
+ "mats": [
+  "plain_brass",
+  "clockwork"
+ ],
+ "tris": 16070,
+ "kb": 661,
+ "notes": "Module 0.08 (pitch radius = teeth x 0.04), teeth 0.172 deep, 0.08 above the pitch line, wheels 0.5 thick (z +-0.25), arbors z -0.70..0.79, all centred on the axle, turning about z. gear_l 136 teeth, pitch radius 5.44, tip 5.52, 6 arms. gear_m 74 teeth, 2.96, tip 3.04, 5 arms. gear_s 36 teeth, 1.44, tip 1.52, 4 arms. pinion 18 teeth, 0.72, tip 0.80, solid. escape 40 raked saw teeth, tip 2.50, 5 arms, does not mesh. Centre distances: L+M 8.40, L+S 6.88, L+pinion 6.16, M+S 4.40, M+pinion 3.68, S+pinion 2.16. Speeds go as -teeth/teeth. Every wheel has a tooth on +x at rest; a mate standing to the right of it (on +x) must first be turned by 180/its own teeth degrees. For a mate at angle b seen from wheel A (turned by a): turn B = 180 + b + 180/zB + (b - a) x zA/zB degrees. Triangles each: 6378, 3954, 2226, 894, escape 2618; take only the parts you need. Materials plain_brass (first in pinion: a turned brass disc, picture centre is the axle, good for other small brass things), clockwork.",
+ "module": 0.08,
+ "wheels": {
+  "gear_l": {
+   "teeth": 136,
+   "pitch": 5.44,
+   "tip": 5.52,
+   "arms": 6
+  },
+  "gear_m": {
+   "teeth": 74,
+   "pitch": 2.96,
+   "tip": 3.04,
+   "arms": 5
+  },
+  "gear_s": {
+   "teeth": 36,
+   "pitch": 1.44,
+   "tip": 1.52,
+   "arms": 4
+  },
+  "pinion": {
+   "teeth": 18,
+   "pitch": 0.72,
+   "tip": 0.8,
+   "arms": 0
+  },
+  "escape": {
+   "teeth": 40,
+   "tip": 2.5,
+   "arms": 5
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "size": [
+  2.008,
+  0.359,
+  1.1
+ ],
+ "min": [
+  -1.004,
+  0,
+  -0.55
+ ],
+ "max": [
+  1.004,
+  0.359,
+  0.55
+ ],
+ "parts": {
+  "rod": {
+   "pivot": [
+    0.936,
+    0.143,
+    0
+   ]
+  },
+  "plate": {
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "bar": {
+   "pivot": [
+    -0.041,
+    0.139,
+    0
+   ]
+  }
+ },
+ "clips": [],
+ "mats": [
+  "mousetrap"
+ ],
+ "tris": 2710,
+ "kb": 113,
+ "notes": "Lies along x, bait at -x (left, the side you come from), cocked bar at +x. bar: rotation.z 0 = set, +3.02 (about 173 degrees, over the top) = shut on the bait side; snap it in about 0.05 s with a small bounce back of 0.12. rod: the thin holding wire, pivot at its far end (+x); on release turn rotation.z from 0 to about -2.9 so that it lies down past the end, or hide it. plate never moves. Top of the wood 0.10, stand box x -1..1, y 0..0.2"
+}

@@ -1,0 +1,41 @@
+{
+ "size": [
+  0.446,
+  0.448,
+  0.144
+ ],
+ "min": [
+  -0.221,
+  0.001,
+  -0.072
+ ],
+ "max": [
+  0.225,
+  0.449,
+  0.072
+ ],
+ "parts": {
+  "jewel": {
+   "pivot": [
+    0,
+    0.225,
+    0
+   ]
+  }
+ },
+ "clips": [],
+ "mats": [
+  "brass",
+  "ruby"
+ ],
+ "tris": 238,
+ "kb": 20,
+ "notes": "Ruby bearing in a brass ring, both faces alike. Flat in the xy plane; spin about y through the pivot (its centre).",
+ "axes": {
+  "spin": [
+   0,
+   1,
+   0
+  ]
+ }
+}

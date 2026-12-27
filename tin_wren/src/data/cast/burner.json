@@ -1,0 +1,44 @@
+{
+ "size": [
+  3.604,
+  0.324,
+  3.604
+ ],
+ "min": [
+  -1.796,
+  -0.001,
+  -1.798
+ ],
+ "max": [
+  1.808,
+  0.323,
+  1.806
+ ],
+ "parts": {
+  "pan": {
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "ring": {
+   "pivot": [
+    0,
+    0.128,
+    0
+   ]
+  }
+ },
+ "clips": [],
+ "mats": [
+  "burner",
+  "hot"
+ ],
+ "tris": 4088,
+ "kb": 182,
+ "notes": "Electric hob ring in a steel drip pan, 3.6 across, coil top at y=0.29. ring uses its own material hot (dark iron picture): glow it with emissive #ff3206 and emissiveMap set to its own map, strength 0 to about 7. pan uses material burner.",
+ "axes": {
+  "ring": "material \"hot\": set emissive"
+ }
+}

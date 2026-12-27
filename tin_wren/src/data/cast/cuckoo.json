@@ -1,0 +1,209 @@
+{
+ "size": [
+  5.258,
+  2.141,
+  1.754
+ ],
+ "min": [
+  -2.618,
+  -0.868,
+  -0.877
+ ],
+ "max": [
+  2.64,
+  1.274,
+  0.877
+ ],
+ "parts": {
+  "body": {
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "head": {
+   "pivot": [
+    0.92,
+    0.52,
+    0
+   ],
+   "in": "body"
+  },
+  "wing_l": {
+   "pivot": [
+    0.2,
+    0.52,
+    -0.6
+   ],
+   "in": "body"
+  },
+  "wing_r": {
+   "pivot": [
+    0.2,
+    0.52,
+    0.6
+   ],
+   "in": "body"
+  },
+  "tail": {
+   "pivot": [
+    -1.36,
+    0.15,
+    0
+   ],
+   "in": "body"
+  },
+  "beak_top": {
+   "pivot": [
+    1.84,
+    0.53,
+    0
+   ],
+   "in": "head"
+  },
+  "beak_low": {
+   "pivot": [
+    1.84,
+    0.53,
+    0
+   ],
+   "in": "head"
+  },
+  "arm": {
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "clips": [],
+ "mats": [
+  "limewood",
+  "carving"
+ ],
+ "tris": 6222,
+ "kb": 590,
+ "notes": "Carved limewood cuckoo, 5.2 long, faces +x, origin inside the body (belly peg at x -0.10, y -0.83 is where the arm takes hold). Parts: body, head, beak_top, beak_low, wing_l (z<0), wing_r (z>0), tail; arm stands alone at the root, take it off the bird. Turns (radians or degrees, right handed): wings lift with wing_l.x POSITIVE and wing_r.x NEGATIVE, folded 0, level about 75 deg, up to 130 deg; beak opens with beak_low.z 0..-32 deg and beak_top.z 0..+14 deg; head.z nods -25..+25 deg, head.y turns +-35 deg; tail.z -20..+25 deg. arm: one cell of the lazy tongs, a flat X in the xy plane, repeat length 1.40 along x, 1.74 high, pins at y +-0.72, 0.41 deep; half pins at the sides close with the next cell; scale x and y to fold or stretch. Materials: limewood (first in body: a plain varnished board, picture 0..1 is a panel 2.25 wide and 4.5 high with upright grain and a scratched moulding, right for the little doors), carving.",
+ "axes": {
+  "wing_l": [
+   1,
+   0,
+   0
+  ],
+  "wing_r": [
+   -1,
+   0,
+   0
+  ],
+  "beak_low": [
+   0,
+   0,
+   -1
+  ],
+  "beak_top": [
+   0,
+   0,
+   1
+  ],
+  "head_nod": [
+   0,
+   0,
+   1
+  ],
+  "head_turn": [
+   0,
+   1,
+   0
+  ],
+  "tail": [
+   0,
+   0,
+   1
+  ]
+ },
+ "limits": {
+  "wing": [
+   0,
+   130
+  ],
+  "beak_low": [
+   0,
+   32
+  ],
+  "beak_top": [
+   0,
+   14
+  ],
+  "head_nod": [
+   -25,
+   25
+  ],
+  "head_turn": [
+   -35,
+   35
+  ],
+  "tail": [
+   -20,
+   25
+  ]
+ },
+ "armRepeat": 1.4,
+ "poses": {
+  "fold": {},
+  "up": {
+   "wing_l": [
+    115,
+    0,
+    0
+   ],
+   "wing_r": [
+    -115,
+    0,
+    0
+   ]
+  },
+  "level": {
+   "wing_l": [
+    75,
+    0,
+    0
+   ],
+   "wing_r": [
+    -75,
+    0,
+    0
+   ]
+  },
+  "call": {
+   "beak_low": [
+    0,
+    0,
+    -28
+   ],
+   "beak_top": [
+    0,
+    0,
+    11
+   ],
+   "head": [
+    0,
+    0,
+    10
+   ]
+  },
+  "strike": {
+   "head": [
+    0,
+    0,
+    -14
+   ],
+   "tail": [
+    0,
+    0,
+    16
+   ]
+  }
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "size": [
+  1.413,
+  1.175,
+  1.408
+ ],
+ "min": [
+  -0.705,
+  0.021,
+  -0.706
+ ],
+ "max": [
+  0.708,
+  1.196,
+  0.702
+ ],
+ "parts": {
+  "coil": {
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "cap": {
+   "pivot": [
+    0,
+    1.1,
+    0
+   ]
+  }
+ },
+ "clips": [],
+ "mats": [
+  "spring"
+ ],
+ "tris": 2494,
+ "kb": 104,
+ "notes": "Steel compression spring. coil: pivot at y=0, stretch with scale.y; cap (brass plate): pivot at 1.10, keep it at 1.10 times the stretch, stand height 0.09 above its pivot.",
+ "axes": {
+  "coil": {
+   "stretch": "scale.y about y=0"
+  },
+  "cap": {
+   "move": "y = 1.10 * coil scale.y"
+  }
+ }
+}

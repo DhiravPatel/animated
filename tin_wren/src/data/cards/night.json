@@ -1,0 +1,339 @@
+{
+ "atlas": "a/k/night.webp",
+ "size": [
+  1536,
+  1480
+ ],
+ "cards": {
+  "can": {
+   "rect": [
+    3,
+    743,
+    602,
+    185
+   ],
+   "size": [
+    17.706,
+    5.441
+   ],
+   "foot": 0.068,
+   "layer": "mid",
+   "note": "zinc watering can, gloves, trowel"
+  },
+  "cat": {
+   "rect": [
+    611,
+    743,
+    453,
+    230
+   ],
+   "size": [
+    13.324,
+    6.765
+   ],
+   "foot": 0.087,
+   "layer": "mid",
+   "note": "stone cat, ivy"
+  },
+  "dandelions": {
+   "rect": [
+    574,
+    1252,
+    415,
+    145
+   ],
+   "size": [
+    12.206,
+    4.265
+   ],
+   "foot": 0.015,
+   "layer": "mid",
+   "note": "dandelions and grass"
+  },
+  "ferns": {
+   "rect": [
+    504,
+    540,
+    584,
+    197
+   ],
+   "size": [
+    17.176,
+    5.794
+   ],
+   "foot": 0.354,
+   "layer": "mid",
+   "note": "ferns"
+  },
+  "grass": {
+   "rect": [
+    3,
+    369,
+    495,
+    248
+   ],
+   "size": [
+    14.559,
+    7.294
+   ],
+   "foot": 0.038,
+   "layer": "mid",
+   "note": "long grass and weeds"
+  },
+  "hanging": {
+   "rect": [
+    376,
+    1153,
+    192,
+    323
+   ],
+   "size": [
+    5.647,
+    9.5
+   ],
+   "foot": -6.007,
+   "layer": "mid",
+   "note": "small brass lantern on a chain, hangs from above"
+  },
+  "lamplight": {
+   "rect": [
+    604,
+    3,
+    472,
+    297
+   ],
+   "size": [
+    15.425,
+    9.706
+   ],
+   "foot": 0.159,
+   "layer": "mid",
+   "note": "wooden lantern alight among stones"
+  },
+  "lantern": {
+   "rect": [
+    3,
+    3,
+    595,
+    360
+   ],
+   "size": [
+    17.5,
+    10.588
+   ],
+   "foot": 0.188,
+   "layer": "mid",
+   "note": "storm lantern alight on a box"
+  },
+  "pots": {
+   "rect": [
+    604,
+    306,
+    543,
+    228
+   ],
+   "size": [
+    15.971,
+    6.706
+   ],
+   "foot": 0.112,
+   "layer": "mid",
+   "note": "clay pots, one on its side"
+  },
+  "stones": {
+   "rect": [
+    376,
+    979,
+    513,
+    168
+   ],
+   "size": [
+    15.088,
+    4.941
+   ],
+   "foot": 0.049,
+   "layer": "mid",
+   "note": "mossy stones"
+  },
+  "bush": {
+   "rect": [
+    1082,
+    3,
+    403,
+    285
+   ],
+   "size": [
+    23.706,
+    16.765
+   ],
+   "foot": 0.444,
+   "layer": "far",
+   "note": "open bush with thin branches"
+  },
+  "hedge": {
+   "rect": [
+    1070,
+    779,
+    435,
+    213
+   ],
+   "size": [
+    25.588,
+    12.529
+   ],
+   "foot": 0.299,
+   "layer": "far",
+   "note": "thick low hedge"
+  },
+  "planter": {
+   "rect": [
+    1094,
+    540,
+    416,
+    233
+   ],
+   "size": [
+    24.471,
+    13.706
+   ],
+   "foot": 0.077,
+   "layer": "far",
+   "note": "long wooden planter full of plants"
+  },
+  "post": {
+   "rect": [
+    3,
+    934,
+    367,
+    242
+   ],
+   "size": [
+    21.588,
+    14.235
+   ],
+   "foot": 0.157,
+   "layer": "far",
+   "note": "lantern on a barrel"
+  },
+  "sapling": {
+   "rect": [
+    895,
+    998,
+    308,
+    248
+   ],
+   "size": [
+    18.118,
+    14.588
+   ],
+   "foot": 0.289,
+   "layer": "far",
+   "note": "young firs in clay pots"
+  },
+  "steps": {
+   "rect": [
+    1153,
+    294,
+    358,
+    235
+   ],
+   "size": [
+    21.059,
+    13.824
+   ],
+   "foot": 0.404,
+   "layer": "far",
+   "note": "two lanterns on stones and a stool"
+  },
+  "stump": {
+   "rect": [
+    3,
+    623,
+    448,
+    114
+   ],
+   "size": [
+    26.353,
+    6.706
+   ],
+   "foot": -0.0,
+   "layer": "far",
+   "note": "old stump, ferns"
+  },
+  "blades": {
+   "rect": [
+    995,
+    1285,
+    286,
+    160
+   ],
+   "size": [
+    12.768,
+    7.143
+   ],
+   "foot": 6.581,
+   "layer": "fore",
+   "note": "grass blades, from the bottom edge"
+  },
+  "bough": {
+   "rect": [
+    1209,
+    998,
+    229,
+    281
+   ],
+   "size": [
+    10.223,
+    12.545
+   ],
+   "foot": -6.622,
+   "layer": "fore",
+   "note": "leafy branch, hangs from the top edge"
+  },
+  "fronds": {
+   "rect": [
+    3,
+    1182,
+    270,
+    218
+   ],
+   "size": [
+    12.054,
+    9.732
+   ],
+   "foot": 7.066,
+   "layer": "fore",
+   "note": "fern, from the bottom edge"
+  },
+  "nearhang": {
+   "rect": [
+    1455,
+    998,
+    72,
+    196
+   ],
+   "size": [
+    3.214,
+    8.75
+   ],
+   "foot": -5.849,
+   "layer": "fore",
+   "note": "brass lantern on a chain, from the top edge"
+  },
+  "nearlamp": {
+   "rect": [
+    1287,
+    1285,
+    162,
+    183
+   ],
+   "size": [
+    7.232,
+    8.17
+   ],
+   "foot": 2.674,
+   "layer": "fore",
+   "note": "lantern close by, from the bottom edge"
+  }
+ }
+}

@@ -1,0 +1,324 @@
+{
+ "atlas": "a/k/bench.webp",
+ "size": [
+  1792,
+  1896
+ ],
+ "cards": {
+  "chest": {
+   "rect": [
+    3,
+    3,
+    766,
+    453
+   ],
+   "size": [
+    21.278,
+    12.583
+   ],
+   "foot": 0.216,
+   "layer": "mid",
+   "note": "red tool chest"
+  },
+  "clocks": {
+   "rect": [
+    590,
+    604,
+    727,
+    217
+   ],
+   "size": [
+    18.175,
+    5.425
+   ],
+   "foot": 0.105,
+   "layer": "mid",
+   "note": "mantel clock, alarm clock, a row of books"
+  },
+  "drill": {
+   "rect": [
+    775,
+    3,
+    769,
+    331
+   ],
+   "size": [
+    19.225,
+    8.275
+   ],
+   "foot": 0.162,
+   "layer": "mid",
+   "note": "wooden box with a hand drill and hammer"
+  },
+  "scope": {
+   "rect": [
+    1154,
+    977,
+    490,
+    340
+   ],
+   "size": [
+    12.25,
+    8.5
+   ],
+   "foot": 0.054,
+   "layer": "mid",
+   "note": "brass microscope, notebooks, glass"
+  },
+  "tins": {
+   "rect": [
+    3,
+    1368,
+    536,
+    190
+   ],
+   "size": [
+    13.4,
+    4.75
+   ],
+   "foot": 0.085,
+   "layer": "mid",
+   "note": "rusty tins, pencils, a bulb"
+  },
+  "toolbox": {
+   "rect": [
+    775,
+    340,
+    727,
+    258
+   ],
+   "size": [
+    18.175,
+    6.45
+   ],
+   "foot": 0.087,
+   "layer": "mid",
+   "note": "open green toolbox, oil can, oil tin"
+  },
+  "torch": {
+   "rect": [
+    3,
+    462,
+    581,
+    391
+   ],
+   "size": [
+    14.525,
+    9.775
+   ],
+   "foot": 0.032,
+   "layer": "mid",
+   "note": "blowtorch, jerrycan, milk can"
+  },
+  "vice": {
+   "rect": [
+    3,
+    1147,
+    575,
+    215
+   ],
+   "size": [
+    14.375,
+    5.375
+   ],
+   "foot": 0.087,
+   "layer": "mid",
+   "note": "bench vice, plane, hammer"
+  },
+  "crates": {
+   "rect": [
+    3,
+    859,
+    566,
+    282
+   ],
+   "size": [
+    28.3,
+    14.1
+   ],
+   "foot": 0.228,
+   "layer": "far",
+   "note": "stacked boxes and a jerrycan"
+  },
+  "drawers": {
+   "rect": [
+    590,
+    827,
+    558,
+    344
+   ],
+   "size": [
+    27.9,
+    17.2
+   ],
+   "foot": 0.258,
+   "layer": "far",
+   "note": "cabinet of small drawers, telephone clock, tins"
+  },
+  "glass": {
+   "rect": [
+    584,
+    1323,
+    573,
+    190
+   ],
+   "size": [
+    28.65,
+    9.5
+   ],
+   "foot": 0.144,
+   "layer": "far",
+   "note": "chemist's bottles and stands"
+  },
+  "lamp": {
+   "rect": [
+    1163,
+    1323,
+    489,
+    270
+   ],
+   "size": [
+    24.45,
+    13.5
+   ],
+   "foot": 0.27,
+   "layer": "far",
+   "note": "arm lamp over a pile of books"
+  },
+  "press": {
+   "rect": [
+    3,
+    1564,
+    376,
+    291
+   ],
+   "size": [
+    18.8,
+    14.55
+   ],
+   "foot": 0.273,
+   "layer": "far",
+   "note": "drill press and boxes"
+  },
+  "shelf": {
+   "rect": [
+    1020,
+    1599,
+    347,
+    293
+   ],
+   "size": [
+    17.35,
+    14.65
+   ],
+   "foot": 0.244,
+   "layer": "far",
+   "note": "painted shelf with jars"
+  },
+  "wireless": {
+   "rect": [
+    545,
+    1519,
+    469,
+    239
+   ],
+   "size": [
+    23.45,
+    11.95
+   ],
+   "foot": 0.168,
+   "layer": "far",
+   "note": "radio set, television, clock"
+  },
+  "drivers": {
+   "rect": [
+    1323,
+    781,
+    87,
+    184
+   ],
+   "size": [
+    3.884,
+    8.214
+   ],
+   "foot": 5.508,
+   "layer": "fore",
+   "note": "screwdrivers in a tin, from the bottom edge"
+  },
+  "hammer": {
+   "rect": [
+    1323,
+    604,
+    132,
+    171
+   ],
+   "size": [
+    5.893,
+    7.634
+   ],
+   "foot": 4.655,
+   "layer": "fore",
+   "note": "hammer head, from the bottom edge"
+  },
+  "oilcan": {
+   "rect": [
+    1550,
+    3,
+    186,
+    153
+   ],
+   "size": [
+    8.304,
+    6.83
+   ],
+   "foot": 4.224,
+   "layer": "fore",
+   "note": "oil can spout, from the bottom edge"
+  },
+  "saw": {
+   "rect": [
+    1373,
+    1599,
+    324,
+    213
+   ],
+   "size": [
+    14.464,
+    9.509
+   ],
+   "foot": 6.661,
+   "layer": "fore",
+   "note": "saw handle and plane, from the bottom edge"
+  },
+  "shade": {
+   "rect": [
+    1508,
+    340,
+    276,
+    631
+   ],
+   "size": [
+    12.321,
+    28.17
+   ],
+   "foot": -7.065,
+   "layer": "fore",
+   "note": "workshop lamp, hangs from the top edge"
+  },
+  "spines": {
+   "rect": [
+    1550,
+    162,
+    165,
+    171
+   ],
+   "size": [
+    7.366,
+    7.634
+   ],
+   "foot": 5.69,
+   "layer": "fore",
+   "note": "backs of old books, from the bottom edge"
+  }
+ }
+}

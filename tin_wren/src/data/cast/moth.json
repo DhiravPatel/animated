@@ -1,0 +1,68 @@
+{
+ "size": [
+  1.102,
+  0.379,
+  1.86
+ ],
+ "min": [
+  -0.56,
+  0.002,
+  -0.93
+ ],
+ "max": [
+  0.542,
+  0.381,
+  0.93
+ ],
+ "parts": {
+  "body": {
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "wing_r": {
+   "pivot": [
+    0.05,
+    0.246,
+    0.075
+   ]
+  },
+  "wing_l": {
+   "pivot": [
+    0.05,
+    0.246,
+    -0.075
+   ]
+  }
+ },
+ "clips": [],
+ "mats": [
+  "moth",
+  "wing"
+ ],
+ "tris": 3062,
+ "kb": 240,
+ "notes": "Cloth-winged moth, faces +x, body middle at about y=0.18. Wings flat at rest, hinge along x: flap by turning about x, near wing up is negative. Roll the whole moth 20 to 35 degrees about x (top towards the player) so that the wings read from the side. Materials: moth (hair, one-sided cutout) and wing (two-sided cutout), alpha test, no blending.",
+ "axes": {
+  "wing_r": {
+   "flap": [
+    1,
+    0,
+    0
+   ],
+   "up": -1,
+   "side": "near"
+  },
+  "wing_l": {
+   "flap": [
+    1,
+    0,
+    0
+   ],
+   "up": 1,
+   "side": "far"
+  }
+ }
+}

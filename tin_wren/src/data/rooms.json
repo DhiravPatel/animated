@@ -1,0 +1,304 @@
+{
+ "bench": {
+  "bg": "a/bg/bench.webp",
+  "near": "a/bg/bench_near.webp",
+  "env": "a/env/bench.hdr",
+  "envIntensity": 0.6,
+  "sun": {
+   "dir": [
+    -0.66,
+    0.62,
+    0.42
+   ],
+   "color": "#fff1df",
+   "intensity": 7.0
+  },
+  "rim": {
+   "dir": [
+    0.35,
+    0.55,
+    -0.76
+   ],
+   "color": "#eef3f7",
+   "intensity": 0.9
+  },
+  "sky": "#a39f9b",
+  "fog": "#6d6962",
+  "floor": "#322c28",
+  "exposure": 1.0,
+  "yaw": 205,
+  "sweep": [
+   160,
+   290
+  ],
+  "lift": 5,
+  "up": 40,
+  "down": 24,
+  "tint": "soft day through two tall windows, slightly cool shade, warm wood",
+  "haze": {
+   "color": "#6d6962",
+   "shows": "#78746e",
+   "near": 34,
+   "far": 110
+  },
+  "ambient": 0.6,
+  "kick": {
+   "color": "#eef3f7",
+   "intensity": 0.9
+  },
+  "pan": 0.4583,
+  "gain": 1
+ },
+ "kitchen": {
+  "bg": "a/bg/kitchen.webp",
+  "near": "a/bg/kitchen_near.webp",
+  "env": "a/env/kitchen.hdr",
+  "envIntensity": 0.65,
+  "sun": {
+   "dir": [
+    -0.62,
+    0.66,
+    0.42
+   ],
+   "color": "#fff4e8",
+   "intensity": 7.0
+  },
+  "rim": {
+   "dir": [
+    0.4,
+    0.5,
+    -0.77
+   ],
+   "color": "#f3f4f2",
+   "intensity": 0.8
+  },
+  "sky": "#827c74",
+  "fog": "#7c7b75",
+  "floor": "#615952",
+  "exposure": 1.1,
+  "yaw": 180,
+  "sweep": [
+   75,
+   275
+  ],
+  "lift": 6,
+  "up": 40,
+  "down": 24,
+  "tint": "bright plain kitchen, white and pale wood",
+  "haze": {
+   "color": "#7c7b75",
+   "shows": "#8a8883",
+   "near": 34,
+   "far": 110
+  },
+  "ambient": 0.65,
+  "kick": {
+   "color": "#f3f4f2",
+   "intensity": 0.8
+  },
+  "pan": 0.3889,
+  "gain": 1
+ },
+ "garden": {
+  "bg": "a/bg/garden.webp",
+  "near": "a/bg/garden_near.webp",
+  "env": "a/env/garden.hdr",
+  "envIntensity": 0.8,
+  "sun": {
+   "dir": [
+    -0.55,
+    0.72,
+    0.42
+   ],
+   "color": "#ffeccb",
+   "intensity": 9.5
+  },
+  "rim": {
+   "dir": [
+    0.3,
+    0.6,
+    -0.74
+   ],
+   "color": "#dfe9f2",
+   "intensity": 0.6
+  },
+  "sky": "#b6c2cb",
+  "fog": "#494d41",
+  "floor": "#717259",
+  "exposure": 1.0,
+  "yaw": 130,
+  "sweep": [
+   95,
+   215
+  ],
+  "lift": 5,
+  "up": 40,
+  "down": 24,
+  "tint": "late morning sun with blue shade",
+  "haze": {
+   "color": "#494d41",
+   "shows": "#535549",
+   "near": 34,
+   "far": 110
+  },
+  "ambient": 0.8,
+  "kick": {
+   "color": "#dfe9f2",
+   "intensity": 0.6
+  },
+  "pan": 0.25,
+  "gain": 1
+ },
+ "night": {
+  "bg": "a/bg/night.webp",
+  "near": "a/bg/night_near.webp",
+  "env": "a/env/night.hdr",
+  "envIntensity": 0.85,
+  "sun": {
+   "dir": [
+    -0.5,
+    0.74,
+    0.45
+   ],
+   "color": "#a9bfe6",
+   "intensity": 3.4
+  },
+  "rim": {
+   "dir": [
+    0.45,
+    0.6,
+    -0.66
+   ],
+   "color": "#ffc27a",
+   "intensity": 0.5
+  },
+  "sky": "#101117",
+  "fog": "#48473d",
+  "floor": "#746b55",
+  "exposure": 1.1,
+  "yaw": 215,
+  "sweep": [
+   205,
+   340
+  ],
+  "lift": 6,
+  "up": 40,
+  "down": 24,
+  "tint": "moon from the left, warm house lamps behind; the lantern should be the warmest thing",
+  "haze": {
+   "color": "#48473d",
+   "shows": "#555248",
+   "near": 34,
+   "far": 110
+  },
+  "ambient": 0.85,
+  "kick": {
+   "color": "#ffc27a",
+   "intensity": 0.5
+  },
+  "pan": 0.5694,
+  "gain": 1,
+  "flames": 3.2,
+  "glint": 0.36
+ },
+ "attic": {
+  "bg": "a/bg/attic.webp",
+  "near": "a/bg/attic_near.webp",
+  "env": "a/env/attic.hdr",
+  "envIntensity": 0.65,
+  "sun": {
+   "dir": [
+    -0.74,
+    0.52,
+    0.42
+   ],
+   "color": "#fff0d8",
+   "intensity": 7.5
+  },
+  "rim": {
+   "dir": [
+    0.3,
+    0.5,
+    -0.81
+   ],
+   "color": "#e9eef2",
+   "intensity": 0.7
+  },
+  "sky": "#604837",
+  "fog": "#a69d92",
+  "floor": "#908c87",
+  "exposure": 0.97,
+  "yaw": 150,
+  "sweep": [
+   110,
+   255
+  ],
+  "lift": 3,
+  "up": 40,
+  "down": 24,
+  "tint": "dim, dusty, light from small windows",
+  "haze": {
+   "color": "#a69d92",
+   "shows": "#a19b94",
+   "near": 34,
+   "far": 110
+  },
+  "ambient": 0.65,
+  "kick": {
+   "color": "#e9eef2",
+   "intensity": 0.7
+  },
+  "pan": 0.3056,
+  "gain": 1
+ },
+ "clock": {
+  "bg": "a/bg/clock.webp",
+  "near": "a/bg/clock_near.webp",
+  "env": "a/env/clock.hdr",
+  "envIntensity": 0.8,
+  "sun": {
+   "dir": [
+    -0.6,
+    0.68,
+    0.42
+   ],
+   "color": "#ffd9a3",
+   "intensity": 3.2
+  },
+  "rim": {
+   "dir": [
+    0.35,
+    0.45,
+    -0.82
+   ],
+   "color": "#ffc98a",
+   "intensity": 0.45
+  },
+  "sky": "#281408",
+  "fog": "#53483d",
+  "floor": "#342519",
+  "exposure": 1.15,
+  "yaw": 0,
+  "sweep": [
+   -50,
+   65
+  ],
+  "lift": 9,
+  "up": 40,
+  "down": 24,
+  "tint": "dark warm timber, light through cracks",
+  "haze": {
+   "color": "#53483d",
+   "shows": "#64574a",
+   "near": 34,
+   "far": 110
+  },
+  "ambient": 0.8,
+  "kick": {
+   "color": "#ffc98a",
+   "intensity": 0.45
+  },
+  "pan": -0.1389,
+  "gain": 1
+ }
+}

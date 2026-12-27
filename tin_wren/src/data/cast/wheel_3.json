@@ -1,0 +1,41 @@
+{
+ "size": [
+  2.396,
+  2.396,
+  0.736
+ ],
+ "min": [
+  -1.198,
+  0.002,
+  -0.44
+ ],
+ "max": [
+  1.198,
+  2.398,
+  0.296
+ ],
+ "parts": {
+  "wheel": {
+   "pivot": [
+    0,
+    1.2,
+    0
+   ]
+  }
+ },
+ "clips": [],
+ "mats": [
+  "brass",
+  "steel"
+ ],
+ "tris": 4328,
+ "kb": 130,
+ "notes": "Escape wheel, 26 long teeth, six thin arms. Stands in the xy plane, pivot at its centre; roll or spin about z. Steel arbor sticks out to z +0.30 and -0.44.",
+ "axes": {
+  "wheel": [
+   0,
+   0,
+   1
+  ]
+ }
+}

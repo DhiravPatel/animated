@@ -1,0 +1,276 @@
+{
+ "size": [
+  8.273,
+  1.932,
+  1.92
+ ],
+ "min": [
+  -6.085,
+  -0.001,
+  -1.04
+ ],
+ "max": [
+  2.187,
+  1.93,
+  0.88
+ ],
+ "parts": {
+  "root": {
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "hips": {
+   "pivot": [
+    -1.3,
+    1.1,
+    0
+   ],
+   "in": "root"
+  },
+  "spine1": {
+   "pivot": [
+    -1.05,
+    1.25,
+    0
+   ],
+   "in": "hips"
+  },
+  "spine2": {
+   "pivot": [
+    -0.5,
+    1.28,
+    0
+   ],
+   "in": "spine1"
+  },
+  "chest": {
+   "pivot": [
+    0.05,
+    1.16,
+    0
+   ],
+   "in": "spine2"
+  },
+  "neck": {
+   "pivot": [
+    0.62,
+    1.02,
+    0
+   ],
+   "in": "chest"
+  },
+  "head": {
+   "pivot": [
+    1.02,
+    0.98,
+    0
+   ],
+   "in": "neck"
+  },
+  "jaw": {
+   "pivot": [
+    1.42,
+    0.66,
+    0
+   ],
+   "in": "head"
+  },
+  "nose": {
+   "pivot": [
+    1.98,
+    0.7,
+    0
+   ],
+   "in": "head"
+  },
+  "ear_l": {
+   "pivot": [
+    0.98,
+    1.36,
+    -0.24
+   ],
+   "in": "head"
+  },
+  "ear_r": {
+   "pivot": [
+    0.98,
+    1.36,
+    0.24
+   ],
+   "in": "head"
+  },
+  "belly": {
+   "pivot": [
+    -0.35,
+    0.85,
+    0
+   ],
+   "in": "spine2"
+  },
+  "tail1": {
+   "pivot": [
+    -1.98,
+    0.72,
+    0
+   ],
+   "in": "hips"
+  },
+  "tail2": {
+   "pivot": [
+    -2.55,
+    0.42,
+    0
+   ],
+   "in": "tail1"
+  },
+  "tail3": {
+   "pivot": [
+    -3.15,
+    0.3,
+    0
+   ],
+   "in": "tail2"
+  },
+  "tail4": {
+   "pivot": [
+    -3.8,
+    0.22,
+    0
+   ],
+   "in": "tail3"
+  },
+  "tail5": {
+   "pivot": [
+    -4.45,
+    0.16,
+    0
+   ],
+   "in": "tail4"
+  },
+  "tail6": {
+   "pivot": [
+    -5.15,
+    0.1,
+    0
+   ],
+   "in": "tail5"
+  },
+  "thigh_l": {
+   "pivot": [
+    -1.32,
+    1,
+    -0.4
+   ],
+   "in": "hips"
+  },
+  "shin_l": {
+   "pivot": [
+    -0.9,
+    0.56,
+    -0.6
+   ],
+   "in": "thigh_l"
+  },
+  "foot_l": {
+   "pivot": [
+    -1.33,
+    0.14,
+    -0.47
+   ],
+   "in": "shin_l"
+  },
+  "arm_l": {
+   "pivot": [
+    0.5,
+    0.9,
+    -0.34
+   ],
+   "in": "chest"
+  },
+  "fore_l": {
+   "pivot": [
+    0.24,
+    0.4,
+    -0.5
+   ],
+   "in": "arm_l"
+  },
+  "paw_l": {
+   "pivot": [
+    0.7,
+    0.11,
+    -0.36
+   ],
+   "in": "fore_l"
+  },
+  "thigh_r": {
+   "pivot": [
+    -1.32,
+    1,
+    0.4
+   ],
+   "in": "hips"
+  },
+  "shin_r": {
+   "pivot": [
+    -0.9,
+    0.56,
+    0.6
+   ],
+   "in": "thigh_r"
+  },
+  "foot_r": {
+   "pivot": [
+    -1.33,
+    0.14,
+    0.47
+   ],
+   "in": "shin_r"
+  },
+  "arm_r": {
+   "pivot": [
+    0.5,
+    0.9,
+    0.34
+   ],
+   "in": "chest"
+  },
+  "fore_r": {
+   "pivot": [
+    0.24,
+    0.4,
+    0.5
+   ],
+   "in": "arm_r"
+  },
+  "paw_r": {
+   "pivot": [
+    0.7,
+    0.11,
+    0.36
+   ],
+   "in": "fore_r"
+  },
+  "rat": {
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "clips": [
+  "run",
+  "sniff",
+  "rear"
+ ],
+ "mats": [
+  "rat"
+ ],
+ "tris": 6168,
+ "kb": 534,
+ "notes": "Skinned street rat, faces +x, feet on y=0, body centred on x=0: nose +2.19, tail base -2.0, tail tip -5.97, height 1.86, width 1.76. Bones: root, hips, spine1, spine2, chest, neck, head, jaw, nose, ear_l, ear_r, belly, tail1..tail6, thigh/shin/foot_l/r, arm/fore/paw_l/r (l is z<0). Clips at 30 fps: run 0.42 s loop, treadmill in place, feet match about 8 units a second at speed 1; sniff 2.5 s loop; rear 2.0 s, up on the hind legs and down again, starts and ends in the rest pose, about 3.7 high from 0.7 to 1.3 s. Blend over 0.12 s."
+}

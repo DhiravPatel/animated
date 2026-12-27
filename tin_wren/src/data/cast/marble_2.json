@@ -1,0 +1,43 @@
+{
+ "size": [
+  0.9,
+  0.9,
+  0.9
+ ],
+ "min": [
+  -0.45,
+  0,
+  -0.45
+ ],
+ "max": [
+  0.45,
+  0.9,
+  0.45
+ ],
+ "parts": {
+  "marble_2": {
+   "pivot": [
+    0,
+    0.45,
+    0
+   ]
+  }
+ },
+ "clips": [],
+ "mats": [
+  "marble_2"
+ ],
+ "tris": 768,
+ "kb": 25,
+ "notes": "Glass marble, cobalt and smoky white. Pivot is its centre, radius 0.45.",
+ "axes": {
+  "marble": {
+   "roll": [
+    0,
+    0,
+    1
+   ],
+   "radius": 0.45
+  }
+ }
+}

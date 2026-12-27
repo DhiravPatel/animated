@@ -1,0 +1,43 @@
+{
+ "size": [
+  0.9,
+  0.9,
+  0.9
+ ],
+ "min": [
+  -0.45,
+  0,
+  -0.45
+ ],
+ "max": [
+  0.45,
+  0.9,
+  0.45
+ ],
+ "parts": {
+  "marble_3": {
+   "pivot": [
+    0,
+    0.45,
+    0
+   ]
+  }
+ },
+ "clips": [],
+ "mats": [
+  "marble_3"
+ ],
+ "tris": 768,
+ "kb": 28,
+ "notes": "Brown glazed clay marble with kiln marks. Pivot is its centre, radius 0.45.",
+ "axes": {
+  "marble": {
+   "roll": [
+    0,
+    0,
+    1
+   ],
+   "radius": 0.45
+  }
+ }
+}

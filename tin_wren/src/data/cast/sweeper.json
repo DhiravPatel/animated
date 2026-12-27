@@ -1,0 +1,68 @@
+{
+ "size": [
+  6.92,
+  1.908,
+  7.003
+ ],
+ "min": [
+  -3.42,
+  0,
+  -3.498
+ ],
+ "max": [
+  3.5,
+  1.908,
+  3.505
+ ],
+ "parts": {
+  "body": {
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "brush_r": {
+   "pivot": [
+    2.28,
+    0.105,
+    2.28
+   ]
+  },
+  "brush_l": {
+   "pivot": [
+    2.28,
+    0.105,
+    -2.28
+   ]
+  },
+  "lamp": {
+   "pivot": [
+    0,
+    1.6,
+    0
+   ]
+  }
+ },
+ "clips": [],
+ "mats": [
+  "sweeper",
+  "lamp"
+ ],
+ "tris": 5568,
+ "kb": 219,
+ "notes": "Robot vacuum cleaner, faces +x, 7 wide, wheels at y=0, 0.2 clearance, top deck at 1.55, turret top 1.91. brush_r (near front corner) and brush_l spin about y in opposite senses and reach 4.4 from the middle. lamp: light ring round the turret, own material lamp for the game to light.",
+ "axes": {
+  "brush_r": [
+   0,
+   1,
+   0
+  ],
+  "brush_l": [
+   0,
+   -1,
+   0
+  ],
+  "lamp": "material \"lamp\": set emissive"
+ }
+}

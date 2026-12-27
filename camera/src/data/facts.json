@@ -1,0 +1,441 @@
+{
+ "about": "Copy for Ostra 35. Every fact was checked against source_url in December 2026; source_says is the line it rests on. Numbers for focus travel, rangefinder angle, depth of field and slit width come from src/optics.js. The specification describes a fictional camera: its figures are invented but agree with each other and with optics.js.",
+ "facts": [
+  {
+   "topic": "rangefinder",
+   "title": "Coincidence focusing",
+   "fact": "The camera looks at your subject through two windows a few centimetres apart and lays one view over the other. Turn the focus ring until the double image in the middle becomes one, and the lens is set to that distance.",
+   "numbers": {
+    "base_mm": 68.6,
+    "angle_deg": {
+     "0.7 m": 5.6,
+     "1 m": 3.92,
+     "2 m": 1.96,
+     "5 m": 0.79,
+     "infinity": 0
+    }
+   },
+   "source_url": "https://leica-camera.com/en-GB/blog/photography/the-leica-rangefinder-explained",
+   "source_says": "superimposing a second image section at the centre of the frame, which is only perfectly aligned if the focus is correct"
+  },
+  {
+   "topic": "rangefinder",
+   "title": "Triangulation",
+   "fact": "It is a triangle. The two windows are the short side, your subject is the far point, and the focus ring turns a small mirror until the lines meet.",
+   "numbers": {
+    "base_mm": 68.6
+   },
+   "source_url": "https://leica-camera.com/en-GB/blog/photography/the-leica-rangefinder-explained",
+   "source_says": "transferred via a 'control cam' to a roll in the camera, which then turns a mirror"
+  },
+  {
+   "topic": "rangefinder-base",
+   "title": "Base length",
+   "fact": "The further apart the two windows are, the smaller the difference in distance the rangefinder can tell. What counts is that spacing multiplied by the magnification of the finder.",
+   "numbers": {
+    "base_mm": 68.6,
+    "finder_magnification": 0.72,
+    "effective_base_mm": 49.4
+   },
+   "source_url": "http://camera-wiki.org/wiki/Rangefinder_base",
+   "source_says": "it is the actual rangefinder base multiplied by the magnification of the viewfinder"
+  },
+  {
+   "topic": "finder",
+   "title": "A window, not a screen",
+   "fact": "You look through a plain glass window beside the lens, not through the lens itself. Nothing you do to the lens, closing the aperture or fitting a dark filter, dims the view.",
+   "numbers": {},
+   "source_url": "https://en.wikipedia.org/wiki/Rangefinder_camera",
+   "source_says": "the image through a rangefinder viewfinder is unaffected"
+  },
+  {
+   "topic": "finder",
+   "title": "Frame lines",
+   "fact": "A bright outline floating in the finder marks what the film will record. A window of its own on the front of the camera lights it.",
+   "numbers": {
+    "frame_lines_mm": 50
+   },
+   "source_url": "https://leica-camera.com/en-GB/blog/photography/the-leica-rangefinder-explained",
+   "source_says": "In the analogue models, the bright-line frame is illuminated through an additional window"
+  },
+  {
+   "topic": "finder",
+   "title": "Outside the frame",
+   "fact": "The finder shows more than the film will get, so you can see somebody coming before they walk into the picture.",
+   "numbers": {},
+   "source_url": "https://en.wikipedia.org/wiki/Rangefinder_camera",
+   "source_says": "see what is going on outside of the frame, and therefore better anticipate the action"
+  },
+  {
+   "topic": "finder",
+   "title": "Parallax",
+   "fact": "The finder sits a little above and to one side of the lens, so the two see slightly different pictures. At a distance it makes no difference; close up, the frame lines shift as you focus to make up for it.",
+   "numbers": {},
+   "source_url": "https://en.wikipedia.org/wiki/Rangefinder_camera",
+   "source_says": "project into the viewfinder a brightline frame that moves as the lens is focused"
+  },
+  {
+   "topic": "no-mirror",
+   "title": "No blackout",
+   "fact": "There is no mirror in the way of the film, so nothing has to swing up when you press the release. You see the moment you are photographing.",
+   "numbers": {},
+   "source_url": "https://en.wikipedia.org/wiki/Rangefinder_camera",
+   "source_says": "Since there is no moving mirror, as used in SLRs, there is no momentary blackout of the subject being photographed"
+  },
+  {
+   "topic": "shutter",
+   "title": "Two cloth curtains",
+   "fact": "Two cloth curtains run sideways across the film. The first one uncovers the frame, the second follows and covers it again; the shutter speed is the head start the first one gets.",
+   "numbers": {
+    "curtain_travel_ms": 18,
+    "curtain_speed_m_per_s": 2,
+    "frame_width_mm": 36
+   },
+   "source_url": "https://en.wikipedia.org/wiki/Focal-plane_shutter",
+   "source_says": "traverse the 36 millimeter wide film gate in 18 milliseconds (at 2 meters per second)"
+  },
+  {
+   "topic": "shutter",
+   "title": "The travelling slit",
+   "fact": "The curtains always run at the same speed and need about 18 milliseconds to cross. At anything faster than about 1/50 s the second sets off before the first has arrived, and the picture is wiped on by a moving slit.",
+   "numbers": {
+    "travel_ms": 18,
+    "slit_mm": {
+     "1/60": 33.3,
+     "1/125": 16,
+     "1/250": 8,
+     "1/500": 4,
+     "1/1000": 2
+    },
+    "whole_frame_open_up_to_s": "1/50"
+   },
+   "source_url": "https://en.wikipedia.org/wiki/Focal-plane_shutter",
+   "source_says": "in reality, a 40 mm slit to allow for variance gives 1/50 s"
+  },
+  {
+   "topic": "shutter",
+   "title": "One thousandth of a second",
+   "fact": "At 1/1000 s the slit is about 2 mm wide. Each point of the film gets one thousandth of a second, but one edge of the frame is exposed almost a fiftieth of a second before the other.",
+   "numbers": {
+    "slit_mm": 2,
+    "edge_to_edge_ms": 18
+   },
+   "source_url": "https://en.wikipedia.org/wiki/Focal-plane_shutter",
+   "source_says": "A minimum 2 mm wide slit produces a maximum 1/1000 s effective shutter speed"
+  },
+  {
+   "topic": "aperture",
+   "title": "What a stop is",
+   "fact": "One stop is a factor of two in light. Each number on the aperture ring lets in half the light of the one before it.",
+   "numbers": {
+    "full_stops": [
+     1.4,
+     2,
+     2.8,
+     4,
+     5.6,
+     8,
+     11,
+     16
+    ],
+    "light_relative_to_f16": {
+     "f/1.4": 128,
+     "f/2": 64,
+     "f/2.8": 32,
+     "f/4": 16,
+     "f/5.6": 8,
+     "f/8": 4,
+     "f/11": 2,
+     "f/16": 1
+    }
+   },
+   "source_url": "https://en.wikipedia.org/wiki/F-number",
+   "source_says": "each added stop meaning a factor of two, and each subtracted stop meaning a factor of one-half"
+  },
+  {
+   "topic": "aperture",
+   "title": "What the number means",
+   "fact": "The f-number is the focal length divided by the width of the opening you see from the front. For a 50 mm lens at f/1.4 that is a circle about 36 mm across; at f/16 it is about 3 mm.",
+   "numbers": {
+    "entrance_pupil_mm": {
+     "f/1.4": 35.7,
+     "f/2": 25,
+     "f/4": 12.5,
+     "f/8": 6.25,
+     "f/16": 3.1
+    }
+   },
+   "source_url": "https://en.wikipedia.org/wiki/F-number",
+   "source_says": "It is defined as the ratio of the system's focal length to the diameter of the entrance pupil"
+  },
+  {
+   "topic": "aperture",
+   "title": "Depth of field",
+   "fact": "Focus on a face one metre away and at f/1.4 about three centimetres are sharp. Close down to f/16 and it becomes about a third of a metre.",
+   "numbers": {
+    "focus_m": 1,
+    "f/1.4_m": [
+     0.986,
+     1.015
+    ],
+    "f/16_m": [
+     0.86,
+     1.2
+    ],
+    "circle_of_confusion_mm": 0.03
+   },
+   "source_url": "https://en.wikipedia.org/wiki/F-number",
+   "source_says": "key in determining the depth of field"
+  },
+  {
+   "topic": "focusing",
+   "title": "Four millimetres",
+   "fact": "To focus from the horizon down to 0.7 m the whole lens moves forward by about four millimetres. The last half millimetre covers everything from five metres to infinity.",
+   "numbers": {
+    "travel_mm": {
+     "0.7 m": 4.15,
+     "1 m": 2.77,
+     "2 m": 1.31,
+     "5 m": 0.51,
+     "infinity": 0
+    }
+   },
+   "source_url": "https://patents.google.com/patent/US3291553A/en",
+   "note": "Calculated for a 50 mm lens with optics.js; the source is the published lens design it uses."
+  },
+  {
+   "topic": "film",
+   "title": "The frame",
+   "fact": "The picture on the film is 24 by 36 millimetres. The film moves on by eight perforations, 38 mm, which leaves a 2 mm gap between frames.",
+   "numbers": {
+    "frame_mm": [
+     24,
+     36
+    ],
+    "perforations_per_frame": 8,
+    "pitch_mm": 38,
+    "gap_mm": 2
+   },
+   "source_url": "https://en.wikipedia.org/wiki/135_film",
+   "source_says": "For each frame, the film advances 8 perforations. This is specified as 38.00 mm. This allows for 2 mm gaps between frames"
+  },
+  {
+   "topic": "film",
+   "title": "Thirty-six exposures",
+   "fact": "A roll of thirty-six is about 1.6 metres of film. The pictures take up 1.37 metres of it, and the rest is there for loading the camera.",
+   "numbers": {
+    "exposures": 36,
+    "min_length_mm": 1605.5,
+    "pictures_mm": 1368
+   },
+   "source_url": "https://cdn.standards.iteh.ai/samples/5471/7a0511be7f66486ea22ffd527fa3c945/ISO-1007-1979.pdf",
+   "note": "ISO 1007:1979, table 1 (public preview): 36 exposures, minimum total film length 1605.5 mm."
+  },
+  {
+   "topic": "film",
+   "title": "A third of a second",
+   "fact": "Shoot a whole roll at 1/125 s and all thirty-six pictures together add up to less than a third of a second.",
+   "numbers": {
+    "exposures": 36,
+    "seconds": 0.288
+   },
+   "source_url": "https://en.wikipedia.org/wiki/135_film",
+   "source_says": "The standard full-length roll has always been 36 exposures",
+   "note": "Arithmetic: 36 x 1/125 s = 0.288 s."
+  },
+  {
+   "topic": "exposure",
+   "title": "Sunny 16",
+   "fact": "No meter? In full sun set f/16 and use the film speed as the shutter speed: 1/200 s for ISO 200 film.",
+   "numbers": {
+    "example": {
+     "iso": 200,
+     "f": 16,
+     "seconds": "1/200",
+     "nearest_marked_speed": "1/250"
+    },
+    "scene_ev_iso100": 15
+   },
+   "source_url": "https://en.wikipedia.org/wiki/Sunny_16_rule",
+   "source_says": "On a sunny day set aperture to f/16 and shutter speed to the [reciprocal of the] ISO film speed"
+  },
+  {
+   "topic": "exposure",
+   "title": "Reciprocity",
+   "fact": "Twice the light for half the time gives the same exposure. f/8 at 1/125 s, f/5.6 at 1/250 s and f/4 at 1/500 s all put the same amount of light on the film.",
+   "numbers": {
+    "equivalent": [
+     [
+      "f/8",
+      "1/125"
+     ],
+     [
+      "f/5.6",
+      "1/250"
+     ],
+     [
+      "f/4",
+      "1/500"
+     ],
+     [
+      "f/2.8",
+      "1/1000"
+     ]
+    ]
+   },
+   "source_url": "https://en.wikipedia.org/wiki/Reciprocity_(photography)",
+   "source_says": "the same response (for example, the optical density of the developed film) can result from reducing duration and increasing light intensity, and vice versa"
+  },
+  {
+   "topic": "exposure",
+   "title": "Where reciprocity fails",
+   "fact": "In very dim light the bargain breaks down. Beyond about one second film responds less than the arithmetic says, and long exposures have to be made longer still.",
+   "numbers": {
+    "significant_beyond_s": 1
+   },
+   "source_url": "https://en.wikipedia.org/wiki/Reciprocity_(photography)",
+   "source_says": "Reciprocity failure generally becomes significant at exposures of longer than about 1 second for film"
+  },
+  {
+   "topic": "development",
+   "title": "The latent image",
+   "fact": "An exposed film looks exactly like an unexposed one. The picture is already there as specks of silver, some no more than a handful of atoms, in crystals of silver halide.",
+   "numbers": {
+    "min_silver_atoms": 4
+   },
+   "source_url": "https://en.wikipedia.org/wiki/Latent_image",
+   "source_says": "at least four silver atoms are necessary"
+  },
+  {
+   "topic": "development",
+   "title": "Developer",
+   "fact": "Developer turns the crystals that caught light into black metallic silver and mostly leaves the others alone. It multiplies what the light did up to several billion times.",
+   "numbers": {
+    "gain": "up to several billion"
+   },
+   "source_url": "https://en.wikipedia.org/wiki/Latent_image",
+   "source_says": "a chemical amplifier with a gain factor up to several billion"
+  },
+  {
+   "topic": "development",
+   "title": "Fixer",
+   "fact": "Fixer dissolves the silver halide that saw no light. After that the negative can be taken out into the daylight.",
+   "numbers": {},
+   "source_url": "https://en.wikipedia.org/wiki/Photographic_processing",
+   "source_says": "The fixer makes the image permanent and light-resistant by dissolving remaining silver halide"
+  },
+  {
+   "topic": "contact-sheet",
+   "title": "Contact sheet",
+   "fact": "Cut the negatives into strips, lay them straight on the paper and switch on the light. Every frame prints at its real size, a whole roll on one sheet, and you choose from there.",
+   "numbers": {
+    "frame_mm": [
+     24,
+     36
+    ],
+    "layout": "6 strips of 6 frames",
+    "strips_cover_mm": [
+     228,
+     210
+    ]
+   },
+   "source_url": "https://en.wikipedia.org/wiki/Contact_print",
+   "source_says": "Contact printing is used to produce proof sheets of entire rolls"
+  }
+ ],
+ "specification": [
+  {
+   "label": "Type",
+   "value": "Mechanical 35 mm rangefinder camera"
+  },
+  {
+   "label": "Film",
+   "value": "35 mm in standard cassettes, 24 × 36 mm frames, up to 36 exposures"
+  },
+  {
+   "label": "Lens",
+   "value": "50 mm f/1.4, seven elements in five groups"
+  },
+  {
+   "label": "Aperture",
+   "value": "f/1.4 to f/16, ten blades"
+  },
+  {
+   "label": "Angle of view",
+   "value": "47° across the diagonal"
+  },
+  {
+   "label": "Focusing",
+   "value": "Coupled rangefinder, 0.7 m to infinity, 4.1 mm of travel"
+  },
+  {
+   "label": "Closest picture",
+   "value": "43 × 29 cm at 0.7 m"
+  },
+  {
+   "label": "Finder",
+   "value": "Direct view, 0.72×, bright frame for 50 mm that shifts for parallax"
+  },
+  {
+   "label": "Rangefinder base",
+   "value": "68.6 mm between the windows, 49.4 mm effective"
+  },
+  {
+   "label": "Shutter",
+   "value": "Cloth focal-plane curtains running sideways, mechanically timed"
+  },
+  {
+   "label": "Speeds",
+   "value": "1 s to 1/1000 s and B"
+  },
+  {
+   "label": "Flash",
+   "value": "Sockets for electronic flash and bulbs, synchronised to 1/50 s"
+  },
+  {
+   "label": "Self-timer",
+   "value": "Clockwork, about ten seconds"
+  },
+  {
+   "label": "Film advance",
+   "value": "Lever, one stroke per frame, cocks the shutter; double exposures are locked out"
+  },
+  {
+   "label": "Rewind",
+   "value": "By hand, with a release lever on the front"
+  },
+  {
+   "label": "Exposure meter",
+   "value": "None"
+  },
+  {
+   "label": "Battery",
+   "value": "None"
+  },
+  {
+   "label": "Filter thread",
+   "value": "46 mm"
+  },
+  {
+   "label": "Body",
+   "value": "Brass top and base plates under black paint"
+  },
+  {
+   "label": "Size",
+   "value": "137 × 77 × 35 mm without the lens"
+  },
+  {
+   "label": "Weight",
+   "value": "About 580 g, or 900 g with the lens"
+  }
+ ],
+ "lens_design": {
+  "source": "US patent 3,291,553, W. Mandler, granted 13 December 1966, expired 1983. Scaled to 50 mm.",
+  "source_url": "https://patents.google.com/patent/US3291553A/en",
+  "elements": 7,
+  "groups": 5,
+  "focal_length_mm": 50,
+  "back_focus_mm": 27.62,
+  "front_glass_to_film_mm": 68.62
+ }
+}
